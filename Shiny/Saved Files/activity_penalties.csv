@@ -1,4 +1,14 @@
 season,week,team,penalty,slot,started,started_projection,started_points,reason,bench,bench_projection,bench_points,decided
+2026,12,Arvs,QB,FLEX,Antonio Williams,9.61,7.2,3.2 below his bench option,Ollie Gordon,12.84,18.3,TRUE
+2026,12,SFOControl,QB,TE,Mark Andrews,8.04,4,5.5 below his bench option,Mike Evans,13.51,5.9,FALSE
+2026,12,TheJandyStock,ERS,WR,Wan'Dale Robinson,0,0,not active,Rashee Rice,11.92,3.9,FALSE
+2026,12,TheJandyStock,QB,RB,MarShawn Lloyd,6.36,2.6,9.3 below his bench option,Saquon Barkley,15.63,0.7,FALSE
+2026,12,TheJandyStock,QB,TE,Harold Fannin,10.62,10.9,2.3 below his bench option,Sam LaPorta,12.91,14.4,FALSE
+2026,12,akondratieff,ERS,QB,(empty),0,0,empty slot,NA,NA,NA,FALSE
+2026,12,akondratieff,ERS,SUPER_FLEX,Denzel Boston,0,0,not active,Hunter Henry,10.2,8.8,FALSE
+2026,12,akondratieff,QB,FLEX,Michael Pittman Jr.,5.3,1.7,10 below his bench option,Rhamondre Stevenson,15.28,42,FALSE
+2026,12,akondratieff,QB,WR,Jaylen Waddle,10.08,10.3,4.4 below his bench option,Joe Milton,14.49,31.74,FALSE
+2026,12,jzeigboi,QB,FLEX,Jaylen Warren,13.06,5.6,2.9 below his bench option,Chris Rodriguez Jr.,16,21.8,FALSE
 2026,11,Arvs,ERS,DEF,Seattle Seahawks,0,0,bye week,NA,NA,NA,FALSE
 2026,11,SFOControl,QB,RB,Devin Singletary,4.46,2,3.9 below his bench option,J.K. Dobbins,8.39,0,FALSE
 2026,11,TheJandyStock,ERS,QB,Jordan Love,0,0,bye week,Baker Mayfield,15.4,19.08,TRUE
