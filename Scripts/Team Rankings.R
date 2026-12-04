@@ -22,7 +22,8 @@ users <- read_csv(here("Shiny/Saved Files/users.csv"), show_col_types = FALSE) |
 weekly_elo <- read_csv(here("Shiny/Saved Files/weekly_elo.csv"), show_col_types = FALSE)
 
 # peak and low ratings and the week each happened, and the composite rating: the average
-# distance from 1500 after each played week (the week 0 starting ratings are left out).
+# rating (its distance from the league average of 0) after each played week (the week 0
+# starting ratings are left out).
 # peak_order and low_order (the week's position on the Elo chart) let the app sort the
 # week columns by when they happened; the app hides them.
 when <- function(date) {
@@ -31,7 +32,7 @@ when <- function(date) {
 
 total_success <- weekly_elo |>
   summarize(
-    composite_rating = round(mean(elo[!str_detect(date, "w0$")] - 1500), digits = 2),
+    composite_rating = round(mean(elo[!str_detect(date, "w0$")]), digits = 2),
     peak = round(max(elo), 1),
     peak_week = when(date[which.max(elo)]),
     low = round(min(elo), 1),

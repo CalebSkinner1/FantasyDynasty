@@ -66,10 +66,12 @@ team_records_df <- matchups_table |>
 #         larger for bigger wins, damped when the favorite wins (538's NFL Elo)
 # and a team's weekly change is the average over its opponents. A team that wins as
 # expected gains little and an upset moves both ratings a lot, so ratings settle around
-# each team's true strength. At the start of each season ratings regress toward 1500.
+# each team's true strength. Ratings start at the league average, elo_mean (0, so a rating
+# reads as points above or below average), and at the start of each season regress toward it.
 
 elo_k <- 20 # how fast ratings move
-elo_carryover <- .75 # share of a team's distance from 1500 kept into the next season
+elo_carryover <- .75 # share of a team's distance from the average kept into the next season
+elo_mean <- 0 # the league average (only differences between ratings matter)
 
 # one week: ratings is a named vector (names = roster_id); week_points has roster_id, points
 elo_week <- function(ratings, week_points, K) {
@@ -114,7 +116,7 @@ compute_elo <- function(
   history <- list()
   for (s in sort(unique(c(team_weeks$season, seasons)))) {
     if (length(history) > 0) {
-      ratings <- lambda * ratings + (1 - lambda) * 1500 # new season: regress toward 1500
+      ratings <- lambda * ratings + (1 - lambda) * elo_mean # new season: regress toward the average
     }
     history <- c(history, list(snapshot(ratings, s, 0)))
 
@@ -128,7 +130,7 @@ compute_elo <- function(
   bind_rows(history)
 }
 
-elo_init <- users |> transmute(roster_id, elo = 1500)
+elo_init <- users |> transmute(roster_id, elo = elo_mean)
 
 # every season on the schedule gets its week 0 rating, even before its first game, so the
 # ratings going into any week are known (the Current Matchups win probability)

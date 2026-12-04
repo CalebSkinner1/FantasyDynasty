@@ -1521,7 +1521,7 @@ ui <- dashboardPage(
           p(
             "Elo is a simple rating system developed by physicist Dr. Arpad Elo. Each result is compared with what the ratings
             expected: beating a weaker team earns little, an upset earns a lot, and bigger margins of victory count more.
-            The average Elo is 1500 and ratings are discounted by 25% at the end of each season. Elo gives more weight to recent games,
+            The average Elo is 0 and ratings are discounted by 25% at the end of each season. Elo gives more weight to recent games,
             but all games have non-zero impact on the rating. Elo is simple to compute and interpret, but it is not a
             perfect fit for Fantasy sports. Teams have no direct impact on their opponent's score, but their 'Points Against' are factored
             into the score. For this reason, each week, I compute the adjustments as if each fantasy team had played
@@ -1588,9 +1588,8 @@ ui <- dashboardPage(
           p(
             style = "margin-top: 1rem;",
             strong("Composite rating"),
-            "is a team's average Elo rating, measured as points above or below the league average of 1500,
-            over every week since the league began. A team that has hovered around 1550 has a composite
-            rating near +50, and a team that has hovered around 1450 is near -50. While the peak and low show a team's best
+            "is a team's average Elo rating, measured as points above or below the league average of 0,
+            over every week since the league began. While the peak and low show a team's best
             and worst moments, the composite rating rewards a team with continued success."
           )
         )

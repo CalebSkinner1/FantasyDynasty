@@ -2129,7 +2129,7 @@ best_available_players <- function(enter_position) {
     filter(position %in% positions)
 }
 
-# the table: rest-of-season (or next season's) value first, then the rest
+# the table, sorted by future value
 best_available_table <- function(enter_position) {
   df <- best_available_players(enter_position)
   value_label <- str_c(first(best_available$value_label, default = "Rest of season"), " value")
@@ -2137,7 +2137,7 @@ best_available_table <- function(enter_position) {
   projection_label <- if (is.na(week)) "Next week projection" else str_c("Week ", week, " projection")
 
   df |>
-    arrange(desc(value), desc(future_value)) |>
+    arrange(desc(future_value)) |>
     transmute(
       Player = name,
       Position = position,

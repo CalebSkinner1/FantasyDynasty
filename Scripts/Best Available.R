@@ -139,7 +139,7 @@ best_available <- player_total_value |>
     name, player_id, position, age, value, value_label, projection, projection_week,
     recent_points, recent_games, future_value, change_7, change_30
   ) |>
-  arrange(desc(value), desc(future_value))
+  arrange(desc(future_value))
 
 # dfs to save -------------------------------------------------------------
 
