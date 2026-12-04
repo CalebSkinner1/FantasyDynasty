@@ -37,7 +37,7 @@ player_id,name,headshot_url
 11616,Jacob Cowing,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6"
 5965,Miles Boykin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v83sulqxwqmk6sp9qnqr"
 2125,Andrew Peacock,https://sleepercdn.com/content/nfl/players/2125.jpg
-13064,Dorian Singer,https://sleepercdn.com/content/nfl/players/13064.jpg
+13064,Dorian Singer,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eyentkbtrjiidryafgfh"
 4992,Dante Pettis,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xz70t2ahl2ak2q9mqtia"
 3620,Bralon Addison,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/otwc8iuqmogqjh2j8zow"
 11155,Christian Sims,https://sleepercdn.com/content/nfl/players/11155.jpg
@@ -314,7 +314,7 @@ player_id,name,headshot_url
 194,Reggie Wayne,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/xcs1zrjpz03nualfwfts"
 1953,Travis Labhart,https://sleepercdn.com/content/nfl/players/1953.jpg
 4330,JoJo Natson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ctmojzcskxm2rhyotsxo"
-6072,Bruce Anderson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wwchizim9jmo8zvg2fdn"
+6072,Bruce Anderson,https://sleepercdn.com/content/nfl/players/6072.jpg
 12532,Ja'Corey Brooks,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lnncmzqomxihtw73wasv"
 2202,Je'Ron Hamm,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/dcfsyc5n4pyryy9sftny"
 11008,Anders Carlson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hier2cwevwkhkpgoxvb2"
@@ -415,7 +415,7 @@ player_id,name,headshot_url
 394,Darrius Heyward-Bey,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/d5otkkbb0z2rdd2bjatd"
 2824,Donteea Dye,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/fsdl4ssnmvwdec6uoafu"
 13047,Jacardia Wright,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tp3d97gujpw7fkvn7gno"
-4508,Gabe Marks,https://sleepercdn.com/content/nfl/players/4508.jpg
+4508,Gabe Marks,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/xdngc3ykqm3mv6z0l98s"
 12820,Landon Parker,https://sleepercdn.com/content/nfl/players/12820.jpg
 11505,David Durden,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ansijfkhb0bshyppdw0r"
 13318,Noah Thomas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kafm8ce25xilrai8zsrz"
@@ -565,7 +565,7 @@ player_id,name,headshot_url
 7102,Mason Fine,https://sleepercdn.com/content/nfl/players/7102.jpg
 8430,Player Invalid,https://sleepercdn.com/content/nfl/players/8430.jpg
 6018,Zach Gentry,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/a8vddwqiybkx41wwtjy4"
-4289,Ishmael Zamora,https://sleepercdn.com/content/nfl/players/4289.jpg
+4289,Ishmael Zamora,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/lbghs34ktvg9nkrdbe5f"
 6586,Moral Stephens,https://sleepercdn.com/content/nfl/players/6586.jpg
 5569,Johnny Stanton,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/fick0qg9xwij9svv1rxk"
 5138,Martez Carter,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/n1utsnyvzysgojvdf0l8"
@@ -595,9 +595,9 @@ player_id,name,headshot_url
 6019,Johnnie Dixon,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ubo4gqmoe6ooexj82jly"
 2583,Tyrell Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/qixhze7yidydtc1vyeih"
 10232,Michael Wilson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hm2b9z4zujjmbiyldh8n"
-1237,Dominique Davis,https://sleepercdn.com/content/nfl/players/1237.jpg
+1237,Dominique Davis,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/gdsdeixrmlrdstbxmhcb"
 8575,Erik Krommenhoek,https://sleepercdn.com/content/nfl/players/8575.jpg
-12810,Elijhah Badger,https://sleepercdn.com/content/nfl/players/12810.jpg
+12810,Elijhah Badger,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmrhfw1qjcltao9ol4iy"
 1071,Mohamed Sanu,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/a6loroqhta6g65aqnsrk"
 12435,Geor'Quarius Spivey,https://sleepercdn.com/content/nfl/players/12435.jpg
 13916,Xavier Loyd,https://sleepercdn.com/content/nfl/players/13916.jpg
@@ -716,7 +716,7 @@ player_id,name,headshot_url
 1560,Mike James,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wurn2arjq72gyjcyzgo9"
 13128,Rushawn Baker,https://sleepercdn.com/content/nfl/players/13128.jpg
 9507,Titus Swen,https://sleepercdn.com/content/nfl/players/9507.jpg
-1939,Derel Walker,https://sleepercdn.com/content/nfl/players/1939.jpg
+1939,Derel Walker,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/deads6yy7egurqwyn51w"
 12434,Kairee Robinson,https://sleepercdn.com/content/nfl/players/12434.jpg
 8205,Isiah Pacheco,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl"
 2713,Josh Harper,https://sleepercdn.com/content/nfl/players/2713.jpg
@@ -863,7 +863,7 @@ player_id,name,headshot_url
 8921,Maurice Alexander,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pazurakagfrtauxfbi8v"
 13271,Mark Fletcher,https://sleepercdn.com/content/nfl/players/13271.jpg
 1755,Keavon Milton,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/xff7v0n517cv5oldwdjw"
-12546,Marcus Yarns,https://sleepercdn.com/content/nfl/players/12546.jpg
+12546,Marcus Yarns,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jyos3chvfts7wzuqbafw"
 6661,Joseph Parker,https://sleepercdn.com/content/nfl/players/6661.jpg
 2534,Kenny Hilliard,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/gab34sjmlnjpkluufejb"
 11633,Jamari Thrash,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byihyhwwpltzyetas85a"
@@ -891,7 +891,7 @@ player_id,name,headshot_url
 2785,Gus Johnson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/sng4g1wbmwdvuepbrmja"
 4443,Pharaoh Brown,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/om7ua44xh4sxa41ncwjk"
 11237,Jacob Saylors,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wunm6abfmikwaewmwkp7"
-13088,Quali Conley,https://sleepercdn.com/content/nfl/players/13088.jpg
+13088,Quali Conley,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hvfsuo2ur0y7zefpvfkz"
 7078,Tony Brown,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/f5hpofcsui0p4nvlodfr"
 6448,Darrin Hall,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wxcjozl3gi1lib4r2p9j"
 2399,Ty Montgomery,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/eagn4fvhnc9cp3wxeqoz"
@@ -1106,8 +1106,8 @@ player_id,name,headshot_url
 8218,Max Borghi,https://sleepercdn.com/content/nfl/players/8218.jpg
 13292,Lake McRee,https://sleepercdn.com/content/nfl/players/13292.jpg
 12791,Ryan Coe,https://sleepercdn.com/content/nfl/players/12791.jpg
-7435,Cameron Scarlett,https://sleepercdn.com/content/nfl/players/7435.jpg
-11077,Jack Podlesny,https://sleepercdn.com/content/nfl/players/11077.jpg
+7435,Cameron Scarlett,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/s8evwbomkzw2l6f4wyel"
+11077,Jack Podlesny,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/yxhus8fiuutapddv1ifa"
 1891,Ryan Hewitt,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/egbpiaml7idnpcxa1x8q"
 13255,Shane Watts,https://sleepercdn.com/content/nfl/players/13255.jpg
 6317,Jacob Dolegala,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/gsmnsog5mltia36gir43"
@@ -1550,7 +1550,7 @@ player_id,name,headshot_url
 275,Josh Scobee,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/a7c7yefpjtfv41lcvhum"
 8240,BJ Baylor,https://sleepercdn.com/content/nfl/players/8240.jpg
 7591,Justin Fields,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/npjrombgxkc5vjkctcgy"
-8824,Samson Nacua,https://sleepercdn.com/content/nfl/players/8824.jpg
+8824,Samson Nacua,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/avdsedoumnhpjqznlusu"
 6460,Cole Herdman,https://sleepercdn.com/content/nfl/players/6460.jpg
 5714,Tim Wilson,https://sleepercdn.com/content/nfl/players/5714.jpg
 12173,Jaxon Janke,https://sleepercdn.com/content/nfl/players/12173.jpg
@@ -1575,7 +1575,7 @@ player_id,name,headshot_url
 12370,Praise Olatoke,https://sleepercdn.com/content/nfl/players/12370.jpg
 474,Hakeem Nicks,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/nbgeeeuhd0n4zrctfxce"
 8170,James Mitchell,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ga51e9cwxd1eswlnfwey"
-12488,Kobe Hudson,https://sleepercdn.com/content/nfl/players/12488.jpg
+12488,Kobe Hudson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cenik8jjcopcqcidbics"
 1833,Damien Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ga4vusnfwfvhp2ksqw7x"
 5787,Bryce Bobo,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/scaz19cy4fosxasixqan"
 523,Joe McKnight,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/jnac4mfjo8givee9h2nz"
@@ -1591,7 +1591,7 @@ player_id,name,headshot_url
 3579,Marshall Morgan,https://sleepercdn.com/content/nfl/players/3579.jpg
 4929,Ahmad Fulwood,https://sleepercdn.com/content/nfl/players/4929.jpg
 507,C.J. Spiller,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/jqbnrdpq9c2nbchzntxt"
-4825,Freddie Brown,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/mhliemgapsomkhcmdvtl"
+4825,Freddie Brown,https://sleepercdn.com/content/nfl/players/4825.jpg
 1244,Josh Gordon,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wwqz2ujrj7wp86tyaxof"
 1596,Christine Michael,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/qlysbozgkexeoohnqrvz"
 5119,Jason Sanders,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t8xrcrcuttghirqbc1bu"
@@ -1725,7 +1725,7 @@ player_id,name,headshot_url
 11,Garrett Hartley,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wfp1lgubds4wo8kmgpsu"
 11111,Sy Barnett,https://sleepercdn.com/content/nfl/players/11111.jpg
 2375,Jaelen Strong,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/eakjj5fee8ctysjrqhxj"
-3148,Anthony Dable,https://sleepercdn.com/content/nfl/players/3148.jpg
+3148,Anthony Dable,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/uw6pjamjvoxmrbga8pfg"
 2898,Cameron Clear,https://sleepercdn.com/content/nfl/players/2898.jpg
 108,Steve Johnson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/vlyzq1v53slatimy6v5q"
 6362,Dredrick Snelson,https://sleepercdn.com/content/nfl/players/6362.jpg
@@ -2058,7 +2058,7 @@ player_id,name,headshot_url
 240,Calvin Johnson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/z6dxib9sientn4m9cljh"
 449,Kellen Winslow,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/pw3hoatll5kkuc9v2gva"
 2845,Tevin Westbrook,https://sleepercdn.com/content/nfl/players/2845.jpg
-4373,Stanley Williams,https://sleepercdn.com/content/nfl/players/4373.jpg
+4373,Stanley Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/kfftabgkk7bzw9taxbdj"
 3475,Keyarris Garrett,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/msbu9iigra36qqd957fy"
 6049,Tyre Brady,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/k9wpcg3kd8ky0srcpkhf"
 8212,Dustin Crum,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/jnc4jxppaf4v2gl2wpw1"
@@ -2074,7 +2074,7 @@ player_id,name,headshot_url
 13113,Dante Wright,https://sleepercdn.com/content/nfl/players/13113.jpg
 2687,Chandler Worthy,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/o3c106jnwvyu7bjqnm1e"
 8438,Corey Sutton,https://sleepercdn.com/content/nfl/players/8438.jpg
-13001,Mario Williams,https://sleepercdn.com/content/nfl/players/13001.jpg
+13001,Mario Williams,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r7tur9xcolejune4ao6h"
 6021,Nick Brossette,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ftnt32syzwbm2sd6poqw"
 9512,DeWayne McBride,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwahzi0jwkg2rag8rvcz"
 2749,Raheem Mostert,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fas5rkweusx2hl7abtzh"
@@ -2099,7 +2099,7 @@ player_id,name,headshot_url
 11169,Dresser Winn,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bebtktnxlirbg8fs8fcy"
 8246,Bryant Koback,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/yay4st8ox4rr8rtj1jij"
 1336,Matthew Tucker,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/pbjexkiiv3bmi48d3ys3"
-12824,Maddux Trujillo,https://sleepercdn.com/content/nfl/players/12824.jpg
+12824,Maddux Trujillo,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fuomcz15ppjckfbemz5e"
 11371,Julian Hill,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntrsoupvy1agk1yq2iaf"
 8250,Tay Martin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ttdp5v9tl0zqmb0dmmuv"
 6598,Trenton Irwin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xqipuwaysjsl9xhtqblt"
@@ -2121,7 +2121,7 @@ player_id,name,headshot_url
 8624,Changa Hodge,https://sleepercdn.com/content/nfl/players/8624.jpg
 7915,Landen Akers,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/a3htstn0d8p9s0wcndvy"
 11543,Lachlan Pitts,https://sleepercdn.com/content/nfl/players/11543.jpg
-13139,Taylor Morin,https://sleepercdn.com/content/nfl/players/13139.jpg
+13139,Taylor Morin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sgia5ddcmerv9fcqo0ua"
 10227,Payne Durham,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/emibbexzjbzvopbvo1at"
 10214,Davis Allen,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iweydtcrfchsl3mt6jtd"
 8153,Isaiah Spiller,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msdwytjm5qjxe336lmnv"
@@ -2204,7 +2204,7 @@ player_id,name,headshot_url
 13776,Hank Beatty,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ainu7jvyjyjnsa8tdahf"
 14041,Anderson Castle,https://sleepercdn.com/content/nfl/players/14041.jpg
 1303,James Develin,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ryhocvpml27otxnncc2h"
-2578,John Harris,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/zxdy79wathkz1sfpxxh1"
+2578,John Harris,https://sleepercdn.com/content/nfl/players/2578.jpg
 1568,Stedman Bailey,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ms0eoj89otvarobbw14r"
 5985,Foster Moreau,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/strg9nzj8mw9xnzwbfcv"
 11158,Jalen Sample,https://sleepercdn.com/content/nfl/players/11158.jpg
@@ -2367,7 +2367,7 @@ player_id,name,headshot_url
 1792,Kadron Boone,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/vkndam6tlbs8gaub8lle"
 13545,Trey Smack,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zierx6p09ilfe0o0ckj7"
 13117,Qualan Jones,https://sleepercdn.com/content/nfl/players/13117.jpg
-4839,Mitch Leidner,https://sleepercdn.com/content/nfl/players/4839.jpg
+4839,Mitch Leidner,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/bmkbyx0ms5vkimav94he"
 11808,Jha'Quan Jackson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f4oqjj2aez3lnnt2wego"
 1406,Reggie Dunn,https://sleepercdn.com/content/nfl/players/1406.jpg
 218,Jonathan Stewart,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/dzvxfj3xrgnzc3jbag2n"
@@ -2399,7 +2399,7 @@ player_id,name,headshot_url
 10865,Travis Dye,https://sleepercdn.com/content/nfl/players/10865.jpg
 145,Rashard Mendenhall,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/hkk7loy0zbc6crlhkbmq"
 492,Tyler Thigpen,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/t5hyo9kscmesf9ymrsnd"
-12815,Stevo Klotz,https://sleepercdn.com/content/nfl/players/12815.jpg
+12815,Stevo Klotz,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h1bb0pm0j41xfu65xi9v"
 4309,Scott Orndoff,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/tw8pehglm2utemhc6h6d"
 11653,Charlie Smyth,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fim3qvizom5q4y8uk6nf"
 8183,Brock Purdy,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri"
@@ -2604,7 +2604,7 @@ player_id,name,headshot_url
 13726,Camden Brown,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvoztpalnmmattxhdaoa"
 5566,Julian Allen,https://sleepercdn.com/content/nfl/players/5566.jpg
 6973,J.J. Taylor,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m8en6noemyviirgtxlgd"
-5548,Elijah Marks,https://sleepercdn.com/content/nfl/players/5548.jpg
+5548,Elijah Marks,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/nrbwi2ztgzbkbnq5cyww"
 272,Chris Johnson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ryf9nc84eovvdbf0cz79"
 1512,Marquess Wilson,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/gtmp1bvlbgxnadkq3w7e"
 6585,Tony Brooks-James,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/zn6yi45uu1wgpm8x08ph"
@@ -2731,7 +2731,7 @@ player_id,name,headshot_url
 4803,Nate Iese,https://sleepercdn.com/content/nfl/players/4803.jpg
 5863,J.J. Arcega-Whiteside,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ybukzc2rvl0mqfnn387e"
 11260,Robert Burns,https://sleepercdn.com/content/nfl/players/11260.jpg
-13844,Coleman Bennett,https://sleepercdn.com/content/nfl/players/13844.jpg
+13844,Coleman Bennett,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mxu81fxs1x2xeb2pn0ws"
 949,Jacquizz Rodgers,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ztmescfueap5glplyf7w"
 6873,Austin Mack,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b0qw4yrgtryeikt4fypi"
 479,Jalen Parmele,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ydji0ejwwenwyafxufgg"
@@ -3146,7 +3146,7 @@ player_id,name,headshot_url
 6730,Jordan Ta'amu,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ygqbbs2dtzidaezfdfy7"
 7395,Rashad Medaris,https://sleepercdn.com/content/nfl/players/7395.jpg
 8103,Ryan Willis,https://sleepercdn.com/content/nfl/players/8103.jpg
-13065,Ben Wooldridge,https://sleepercdn.com/content/nfl/players/13065.jpg
+13065,Ben Wooldridge,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzrmfrzsbjg5zhiew6nd"
 491,Danny Amendola,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/etz06w7s0ardf49mnayz"
 5154,Trent Sherfield,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zj7p55nlwhufrxycpvoq"
 6735,Duplicate Player,https://sleepercdn.com/content/nfl/players/6735.jpg
@@ -3167,7 +3167,7 @@ player_id,name,headshot_url
 5094,Ryan Izzo,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/mrgkhzunyljetpkfadkt"
 4914,Glen Coffee,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/berychx1m7cowcm4nxwz"
 71,Jason Avant,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/nnis5ib42eoeu8bjjpdc"
-6169,James Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/hbik7by5uwxbf8fudnrk"
+6169,James Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/rkbdjxy9l4wn8nvn8nuh"
 12479,Ja'Quinden Jackson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zuxvf9yfajqwllmu06rh"
 5265,Nic Shimonek,https://sleepercdn.com/content/nfl/players/5265.jpg
 5012,Mark Andrews,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u4xzz7tclch0tpzm9hhz"
@@ -3217,7 +3217,7 @@ player_id,name,headshot_url
 2381,Chris Conley,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mr4h7vx02uwpr7xlfk6y"
 4557,Freddie Stevenson,https://sleepercdn.com/content/nfl/players/4557.jpg
 11600,Ja'Tavion Sanders,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/le2akm1cbou170ioctxl"
-4475,Sefo Liufau,https://sleepercdn.com/content/nfl/players/4475.jpg
+4475,Sefo Liufau,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wvyghiux8apnatwvahnc"
 3532,Kenneth Farrow,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/xcdjk9e3ikf4gnxzvx1p"
 673,Jason Campbell,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/z8bqudw5oqygrc6wumbh"
 2917,Brian Vogler,https://sleepercdn.com/content/nfl/players/2917.jpg
@@ -3343,7 +3343,7 @@ player_id,name,headshot_url
 12907,Quentin Skinner,https://sleepercdn.com/content/nfl/players/12907.jpg
 650,Nick Folk,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wyxpq0sdnno4p7hi5igm"
 3595,Alan Cross,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/flcn8rvasatcy4cuoe1k"
-4328,Jerome Lane,https://sleepercdn.com/content/nfl/players/4328.jpg
+4328,Jerome Lane,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/pk5itsikeudtklhhgw8a"
 947,Julio Jones,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/omrddf2phtyztzx2nup1"
 1937,Bishop Sankey,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/igga9u3pw5h2rlcgs80c"
 1957,Tom Savage,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ovqvn8ei0thwn7si83n8"
@@ -3424,7 +3424,7 @@ player_id,name,headshot_url
 6853,Van Jefferson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/inwxk1xlvzculj8m3pah"
 8775,Andrew Mevis,https://sleepercdn.com/content/nfl/players/8775.jpg
 6557,Jeff Smith,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nrlg2m2ohbrp0duq1g3b"
-910,Henry Hynoski,https://sleepercdn.com/content/nfl/players/910.jpg
+910,Henry Hynoski,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/u8ejhco2crpocjxnys3h"
 3168,Christian Hackenberg,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/lpq0emntudfmgycvqyu9"
 13293,Ja'Kobi Lane,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gjezd2a8imfrxyv16wuj"
 11537,Wayne Taulapapa,https://sleepercdn.com/content/nfl/players/11537.jpg
@@ -3463,7 +3463,7 @@ player_id,name,headshot_url
 2567,Bryan Bennett,https://sleepercdn.com/content/nfl/players/2567.jpg
 11528,Garett Maag,https://sleepercdn.com/content/nfl/players/11528.jpg
 11946,Marcus Rosemy-Jacksaint,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f60l6jegh70tolyxlipd"
-4823,Keevan Lucas,https://sleepercdn.com/content/nfl/players/4823.jpg
+4823,Keevan Lucas,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/rjhvwklatjqsww58uwvw"
 5045,Courtland Sutton,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqwmqcrlrwmqcvfuguhs"
 11388,Nolan Henderson,https://sleepercdn.com/content/nfl/players/11388.jpg
 9497,Jalin Hyatt,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7"
@@ -3576,7 +3576,7 @@ player_id,name,headshot_url
 8915,Drew Plitt,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/vyjxnbi0aw3eozooxp2y"
 9482,Michael Mayer,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twnkr9uq1phvukxb5jmh"
 264,Greg Jennings,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/jiemkcfkc893pfova8xv"
-2639,Tony Jones,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/zp3a27tkjt4val81gw7q"
+2639,Tony Jones,https://sleepercdn.com/content/nfl/players/2639.jpg
 8191,Slade Bolden,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/um2t3reh9ye4foctspim"
 1256,Michael Egnew,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/vknvijavjf44itiqcdkh"
 138,Ben Roethlisberger,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/vziogpnyp9d0xtpiuqhr"
@@ -3733,7 +3733,7 @@ player_id,name,headshot_url
 13222,Montana Lemonious-Craig,https://sleepercdn.com/content/nfl/players/13222.jpg
 1223,Garrett Celek,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/hin5nyuakhpbngjhepty"
 936,Matt Asiata,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/zrj90d9ej6ubrnpjbewn"
-3460,Ross Martin,https://sleepercdn.com/content/nfl/players/3460.jpg
+3460,Ross Martin,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/igk1fql6phmzfdudveks"
 11435,Emanuel Wilson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uorruvczsxzvffpbxu8z"
 333,Ryan Fitzpatrick,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/pkhhxwplsawnhln9rsun"
 12746,JP Richardson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nuddjnokkbmgelwautbg"
@@ -3840,7 +3840,7 @@ player_id,name,headshot_url
 3515,K.J. Maye,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/wfjl0avaooeczesqmudn"
 1967,Seth Lobato,https://sleepercdn.com/content/nfl/players/1967.jpg
 8214,Cole Turner,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/potcxmyyjwfsdgdg6eoy"
-13145,ShunDerrick Powell,https://sleepercdn.com/content/nfl/players/13145.jpg
+13145,ShunDerrick Powell,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/g4fvloybpnbmxuptqivj"
 5270,Riley Ferguson,https://sleepercdn.com/content/nfl/players/5270.jpg
 8039,Jibri Blount,https://sleepercdn.com/content/nfl/players/8039.jpg
 1520,Michael Williams,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ozmy8cykkhdsxad0854a"
@@ -4131,7 +4131,7 @@ player_id,name,headshot_url
 6819,Michael Pittman Jr.,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1ythn05kwcmdr4mwzll"
 3300,DeAndre Washington,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/r89dcprs99qahleja3mz"
 11575,Ray Davis,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o1pjw2vvag9cz7bw1kte"
-7334,Earnest Edwards,https://sleepercdn.com/content/nfl/players/7334.jpg
+7334,Earnest Edwards,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/kucgatl2xipanx2plgp0"
 3917,Kendal Thompson,https://sleepercdn.com/content/nfl/players/3917.jpg
 11245,Patrick Murtagh,https://sleepercdn.com/content/nfl/players/11245.jpg
 1263,Bernard Pierce,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/fpkdvnu4uzvwxhwaryzm"
@@ -4236,7 +4236,7 @@ player_id,name,headshot_url
 4779,Bra'Lon Cherry,https://sleepercdn.com/content/nfl/players/4779.jpg
 958,Joe Morgan,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/xbylwiooxrpv38gourpe"
 6828,A.J. Dillon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/imxxt8yrbrxptoxr1hw5"
-804,Clyde Gates,https://sleepercdn.com/content/nfl/players/804.jpg
+804,Clyde Gates,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/z5scsuahpatlxg9kykgt"
 8840,Cole Fotheringham,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/stshlkkfc995vk5tuhtd"
 7545,Marlon Williams,https://sleepercdn.com/content/nfl/players/7545.jpg
 5873,Riley Ridley,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/n6m8thpdvx8hejkfehnp"
@@ -4318,7 +4318,7 @@ player_id,name,headshot_url
 8721,De'Montre Tuggle,https://sleepercdn.com/content/nfl/players/8721.jpg
 5697,Zach Olstad,https://sleepercdn.com/content/nfl/players/5697.jpg
 13412,Kendrick Law,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/progttkuaumows8eeqsq"
-4787,Jordan Westerkamp,https://sleepercdn.com/content/nfl/players/4787.jpg
+4787,Jordan Westerkamp,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/eml8cdtu4pkvzhhw5ejg"
 278,Kevin Kolb,"https://static.www.nfl.com/image/private/f_auto,q_auto/league/ebtp5o1rj5hosmncg7iz"
 6978,Reggie Corbin,https://sleepercdn.com/content/nfl/players/6978.jpg
 6700,Marcelias Sutton,https://sleepercdn.com/content/nfl/players/6700.jpg
