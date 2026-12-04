@@ -957,6 +957,32 @@ if (!is.null(upcoming_proj)) {
   )
 }
 
+# each day's copy of them, kept for the Activity Rating, which judges lineups by the last
+# copy taken before each game: Sleeper later drops a player hurt during a game to 0, so
+# the projections saved after the week can't be used for that (today's replaces today's)
+pregame_path <- here(str_c("Data/raw/projections/pregame_projections", current_season %% 100, ".csv"))
+if (!is.null(upcoming_proj)) {
+  bind_rows(
+    if (file.exists(pregame_path)) {
+      read_csv(pregame_path, col_types = cols(date = col_date(), player_id = col_character(), .default = col_double())) |>
+        filter(date != today())
+    },
+    upcoming_proj |>
+      transmute(date = today(), week = as.numeric(week), player_id = as.character(player_id), projection)
+  ) |>
+    write_csv(pregame_path)
+}
+
+# this season's NFL schedule (game days and kickoff times), for the same purpose
+schedule_path <- here(str_c("Data/raw/projections/schedule", current_season %% 100, ".csv"))
+tryCatch(
+  nflreadr::load_schedules(seasons = current_season) |>
+    filter(game_type == "REG") |>
+    transmute(season, week, gameday, gametime, away_team, home_team) |>
+    write_csv(schedule_path),
+  error = function(e) message("no NFL schedule: ", conditionMessage(e))
+)
+
 # older seasons' projections (Data/raw/projections/projections24.csv, ...) are read directly by
 # Player Value Added.R
 
@@ -1498,6 +1524,8 @@ rm(
       "upcoming_week",
       "upcoming_proj",
       "saved_week",
+      "pregame_path",
+      "schedule_path",
       "min_projected",
       "scraped",
       "n_players",

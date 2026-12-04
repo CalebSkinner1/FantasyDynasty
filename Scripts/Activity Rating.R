@@ -9,12 +9,13 @@
 #                 was on bye, or a starter who wasn't active for his team's game (inactive,
 #                 on reserve, or on no team; late scratches included). A starter who was
 #                 active but recorded no stats isn't one.
-#   - 3 * QB      questionable benchings: a starter compared with the slot he would leave
-#                 open, as in Player Value Added.R (a third starting RB competes for the
-#                 FLEX), and a bench player eligible for it projected higher by more than
-#                 qb_threshold for the starter's position. Each bench player counts against
-#                 one starter at most, and a starter already counted as an ERS isn't
-#                 counted again.
+#   - 3 * QB      questionable benchings: against the best lineup by projection, after each
+#                 ERS is filled from the bench, a starter it leaves out paired with a bench
+#                 player it puts in who was projected higher by more than qb_threshold for
+#                 the starter's position (the pairing with the most such pairs). Projections
+#                 are the last copy from before the game where Scraping.R kept one; otherwise
+#                 a starter who played with a projection of 0 (hurt during the game) can't be
+#                 one. A starter already counted as an ERS isn't counted again.
 #   - 2 * ODN     outcome determined: the game was lost, and filling each penalized slot
 #                 with the bench player behind the penalty (for an ERS, the best-projected
 #                 eligible bench player) would have won it, by actual points. Also an
@@ -232,29 +233,73 @@ lineups <- lineups |>
   ) |>
   mutate(inactive = coalesce(inactive, FALSE) & !starter)
 
-# Empty roster spots ----------------------------------------------------------------
-# a starter's NFL team that week: his team in the box score, or on the game-day roster, or
+# Pregame projections -------------------------------------------------------------------
+# a player's NFL team that week: his team in the box score, or on the game-day roster, or
 # else in the nearest week he played that season. A defense's team is its id.
 
 player_teams <- lineups |>
-  filter(starter, player_id != "0", position != "DST") |>
+  filter(player_id != "0", !is.na(position), position != "DST") |>
   distinct(season, player_id) |>
   inner_join(distinct(team_games, season, week), by = join_by(season), relationship = "many-to-many") |>
   left_join(played_box, by = join_by(season, week, player_id)) |>
   mutate(played = !is.na(team)) |>
+  left_join(weekly_rosters, by = join_by(season, week, player_id)) |>
+  mutate(team = coalesce(team, roster_team)) |>
   arrange(player_id, season, week) |>
   group_by(player_id, season) |>
   fill(team, .direction = "downup") |>
-  ungroup()
+  ungroup() |>
+  select(season, week, player_id, team, played, active)
+
+lineups <- lineups |>
+  left_join(player_teams, by = join_by(season, week, player_id)) |>
+  mutate(team = if_else(position %in% "DST", player_id, team))
+
+# Sleeper drops a player hurt during a game to a projection of 0, and the saved projections
+# are taken after the week, so where Scraping.R has kept a copy from before his game
+# (pregame_projections<yy>.csv, the last one taken by game day, or the day before for a
+# game starting before 11 ET) it is used instead
+pregame <- map(seasons, \(s) {
+  snapshots <- here(str_c("Data/raw/projections/pregame_projections", s %% 100, ".csv"))
+  schedule <- here(str_c("Data/raw/projections/schedule", s %% 100, ".csv"))
+  if (!file.exists(snapshots) || !file.exists(schedule)) {
+    return(NULL)
+  }
+  games <- read_csv(schedule, col_types = cols(gametime = col_character(), .default = col_guess())) |>
+    pivot_longer(c(away_team, home_team), values_to = "team") |>
+    transmute(
+      season, week, team = recode(team, "LA" = "LAR"),
+      cutoff = as_date(gameday) - (str_sub(gametime, 1, 5) < "11:00") # kickoff, ET
+    )
+  read_csv(snapshots, col_types = cols(date = col_date(), player_id = col_character(), .default = col_double())) |>
+    mutate(season = s) |>
+    inner_join(lineups |> distinct(season, week, player_id, team), by = join_by(season, week, player_id)) |>
+    inner_join(games, by = join_by(season, week, team)) |>
+    filter(date <= cutoff) |>
+    slice_max(date, n = 1, with_ties = FALSE, by = c(season, week, player_id)) |>
+    select(season, week, player_id, pregame_projection = projection)
+}) |>
+  bind_rows()
+if (nrow(pregame) == 0) {
+  pregame <- tibble(season = double(), week = double(), player_id = character(), pregame_projection = double())
+}
+
+lineups <- lineups |>
+  left_join(pregame, by = join_by(season, week, player_id)) |>
+  mutate(
+    pregame = !is.na(pregame_projection),
+    projection = coalesce(pregame_projection, projection)
+  ) |>
+  select(-pregame_projection)
+
+# Empty roster spots ----------------------------------------------------------------
 
 starters <- lineups |>
   filter(starter) |>
-  left_join(player_teams, by = join_by(season, week, player_id)) |>
-  left_join(weekly_rosters, by = join_by(season, week, player_id)) |>
+  mutate(spot = row_number(), .by = c(season, week, roster_id)) |>
   mutate(
-    team = case_when(position == "DST" ~ player_id, played ~ team, .default = coalesce(roster_team, team)),
     team_played = paste(season, week, team) %in% paste(team_games$season, team_games$week, team_games$team),
-    played = coalesce(played, FALSE) | points != 0 | (position == "DST" & team_played),
+    played = coalesce(played, FALSE) | points != 0 | (position %in% "DST" & team_played),
     # on no game-day roster: not active
     active = played | coalesce(active, FALSE),
     reason = case_when(
@@ -263,99 +308,143 @@ starters <- lineups |>
       !is.na(team) & !team_played ~ "bye week",
       active ~ NA, # dressed, no stats
       .default = "not active"
-    )
+    ),
+    # a starter who played but whose saved projection is 0 was hurt during the game (where
+    # no copy from before it was kept): he can't be a questionable benching
+    hurt_in_game = played & !pregame & projection <= 0
   )
 
 # Questionable benching -----------------------------------------------------------------
-# the slot a starter would leave open, as in Player Value Added.R: one beyond his
-# position's dedicated slots competes for the FLEX, or the SUPER_FLEX unless the team's QBs
-# already fill it
-
-dedicated <- map(seasons, \(s) {
-  starting <- league_settings[[as.character(s)]]$starting
-  tibble(season = s, position = c("QB", "RB", "WR", "TE", "K", "DST")) |>
-    mutate(n_dedicated = map_int(position, \(p) sum(starting == p)))
-}) |>
-  bind_rows()
-
-starters <- starters |>
-  left_join(dedicated, by = join_by(season, position)) |>
-  mutate(n_pos = n(), .by = c(season, week, roster_id, position)) |>
-  mutate(n_qb = sum(position == "QB", na.rm = TRUE), .by = c(season, week, roster_id)) |>
-  left_join(
-    dedicated |> filter(position == "QB") |> select(season, n_qb_slots = n_dedicated),
-    by = join_by(season)
-  ) |>
-  mutate(
-    open_slot = case_when(
-      player_id == "0" ~ slot,
-      position == "QB" & n_qb > n_qb_slots ~ "super_flex",
-      position %in% c("RB", "WR", "TE") & n_pos > n_dedicated & n_qb <= n_qb_slots ~ "super_flex",
-      position %in% c("RB", "WR", "TE") & n_pos > n_dedicated ~ "flex",
-      .default = position
-    )
-  )
+# each team-week against its best lineup by projection (from the starters who aren't an
+# ERS and the bench players not on IR or the taxi squad; a starter hurt during the game
+# keeps his place). First each ERS is filled, with the best-projected bench player eligible
+# for its slot (one in the best lineup first). Then the starters left out of the best
+# lineup are paired with the bench players in it, choosing the pairing with the most pairs
+# whose bench player was projected higher by more than the starter's qb_threshold: each of
+# those pairs is a questionable benching. A bench player can take a starter's place if he
+# can play the starter's slot, or if a starter in the FLEX or SUPER_FLEX could move into it
+# and he can play that slot (a bench RB for a starting WR, when a WR started at FLEX).
 
 bench <- lineups |>
   filter(!starter, !inactive, !is.na(position))
 
-# each team-week's benchings: pairs of a starter (not an ERS) and an eligible bench player
-# projected higher by more than the threshold, taken largest gap first, each player once
-questionable <- starters |>
-  filter(is.na(reason)) |>
-  select(season, week, roster_id, player_id, position, open_slot, projection, points) |>
-  inner_join(slot_map, by = join_by(open_slot == slot), suffix = c("", "_eligible"), relationship = "many-to-many") |>
-  inner_join(
-    bench |> select(season, week, roster_id, bench_id = player_id, position_eligible = position, bench_projection = projection, bench_points = points),
-    by = join_by(season, week, roster_id, position_eligible),
-    relationship = "many-to-many"
-  ) |>
-  mutate(gap = bench_projection - projection) |>
-  filter(gap > qb_threshold[position]) |>
-  arrange(desc(gap)) |>
-  group_by(season, week, roster_id) |>
-  group_modify(\(pairs, key) {
-    used_starters <- character()
-    used_bench <- character()
-    keep <- logical(nrow(pairs))
-    for (i in seq_len(nrow(pairs))) {
-      if (!pairs$player_id[i] %in% used_starters && !pairs$bench_id[i] %in% used_bench) {
-        keep[i] <- TRUE
-        used_starters <- c(used_starters, pairs$player_id[i])
-        used_bench <- c(used_bench, pairs$bench_id[i])
-      }
-    }
-    pairs[keep, ]
-  }) |>
-  ungroup()
+# the player_ids of the best lineup by projection: each position's dedicated slots, then
+# the FLEX, then the SUPER_FLEX
+best_lineup <- function(players, starting) {
+  remaining <- players |> arrange(desc(rank_projection))
+  picked_ids <- character()
+  take <- function(eligible, n) {
+    picked <- remaining |> filter(position %in% eligible) |> slice_head(n = n)
+    remaining <<- remaining |> filter(!player_id %in% picked$player_id)
+    picked_ids <<- c(picked_ids, picked$player_id)
+  }
+  for (p in c("QB", "RB", "WR", "TE", "K", "DST")) take(p, sum(starting == p))
+  take(c("RB", "WR", "TE"), sum(starting == "flex"))
+  take(c("QB", "RB", "WR", "TE"), sum(starting == "super_flex"))
+  picked_ids
+}
 
-# for each ERS, the best-projected eligible bench player not already behind a benching
-ers_fill <- starters |>
-  filter(!is.na(reason)) |>
-  select(season, week, roster_id, player_id, slot, points) |>
-  inner_join(slot_map, by = join_by(slot), relationship = "many-to-many") |>
-  inner_join(
-    bench |> select(season, week, roster_id, bench_id = player_id, position, bench_projection = projection, bench_points = points),
-    by = join_by(season, week, roster_id, position),
-    relationship = "many-to-many"
-  ) |>
-  anti_join(questionable |> select(season, week, roster_id, bench_id), by = join_by(season, week, roster_id, bench_id)) |>
-  arrange(desc(bench_projection)) |>
-  group_by(season, week, roster_id) |>
-  group_modify(\(pairs, key) {
-    used_starters <- character()
-    used_bench <- character()
-    keep <- logical(nrow(pairs))
-    for (i in seq_len(nrow(pairs))) {
-      if (!pairs$player_id[i] %in% used_starters && !pairs$bench_id[i] %in% used_bench) {
-        keep[i] <- TRUE
-        used_starters <- c(used_starters, pairs$player_id[i])
-        used_bench <- c(used_bench, pairs$bench_id[i])
+# the most pairs (left i, right j) with ok[i, j] TRUE, each side used once (augmenting
+# paths); returns the right index matched to each left one (NA: unmatched)
+max_pairs <- function(ok) {
+  match_right <- rep(NA_integer_, ncol(ok))
+  try_left <- function(i, seen) {
+    for (j in which(ok[i, ])) {
+      if (seen[j]) next
+      seen[j] <- TRUE
+      if (is.na(match_right[j])) {
+        match_right[j] <<- i
+        return(list(TRUE, seen))
+      }
+      result <- try_left(match_right[j], seen)
+      seen <- result[[2]]
+      if (result[[1]]) {
+        match_right[j] <<- i
+        return(list(TRUE, seen))
       }
     }
-    pairs[keep, ]
+    list(FALSE, seen)
+  }
+  for (i in seq_len(nrow(ok))) try_left(i, rep(FALSE, ncol(ok)))
+  map_int(seq_len(nrow(ok)), \(i) first(which(match_right == i), default = NA))
+}
+
+no_pairs <- tibble(kind = character(), spot = integer(), bench_id = character(), gap = double())
+
+lineup_penalties <- function(team_starters, team_bench, starting) {
+  ers <- team_starters |> filter(!is.na(reason))
+  kept <- team_starters |>
+    filter(is.na(reason), !is.na(position)) |>
+    mutate(rank_projection = if_else(hurt_in_game, Inf, projection))
+  pool <- bind_rows(kept, team_bench |> mutate(rank_projection = projection))
+  best <- best_lineup(pool, starting)
+  incoming <- team_bench |>
+    filter(player_id %in% best) |>
+    arrange(desc(projection))
+  left_out <- kept |>
+    filter(!player_id %in% best)
+
+  # each ERS: the best eligible bench player, one in the best lineup first
+  fills <- no_pairs
+  used <- character()
+  for (k in seq_len(nrow(ers))) {
+    eligible <- slot_map$position[slot_map$slot == ers$slot[k]]
+    options <- team_bench |>
+      filter(position %in% eligible, !player_id %in% used) |>
+      arrange(desc(player_id %in% best), desc(projection))
+    if (nrow(options) > 0) {
+      used <- c(used, options$player_id[1])
+      fills <- bind_rows(fills, tibble(kind = "ERS", spot = ers$spot[k], bench_id = options$player_id[1], gap = NA))
+    }
+  }
+
+  # the rest of the best lineup's bench players against the starters it leaves out
+  incoming <- incoming |> filter(!player_id %in% used)
+  benchings <- no_pairs
+  if (nrow(left_out) > 0 && nrow(incoming) > 0) {
+    gaps <- outer(left_out$projection, incoming$projection, \(s, b) b - s)
+    flex_starters <- kept |> filter(slot %in% c("flex", "super_flex"))
+    fits <- outer(seq_len(nrow(left_out)), seq_len(nrow(incoming)), Vectorize(\(i, j) {
+      plays <- \(position, slot) position %in% slot_map$position[slot_map$slot == slot]
+      plays(incoming$position[j], left_out$slot[i]) ||
+        any(map2_lgl(flex_starters$position, flex_starters$slot, \(p, sl) {
+          plays(p, left_out$slot[i]) && plays(incoming$position[j], sl)
+        }))
+    }))
+    ok <- gaps > qb_threshold[left_out$position] & fits
+    matched <- max_pairs(ok)
+    pairs <- which(!is.na(matched))
+    benchings <- tibble(
+      kind = "QB",
+      spot = left_out$spot[pairs],
+      bench_id = incoming$player_id[matched[pairs]],
+      gap = gaps[cbind(pairs, matched[pairs])]
+    )
+  }
+  bind_rows(fills, benchings)
+}
+
+lineup_calls <- starters |>
+  group_by(season, week, roster_id) |>
+  group_modify(\(team_starters, key) {
+    lineup_penalties(
+      team_starters,
+      bench |> filter(season == key$season, week == key$week, roster_id == key$roster_id),
+      league_settings[[as.character(key$season)]]$starting
+    )
   }) |>
-  ungroup()
+  ungroup() |>
+  left_join(
+    starters |> select(season, week, roster_id, spot, player_id, slot, projection, points),
+    by = join_by(season, week, roster_id, spot)
+  ) |>
+  left_join(
+    bench |> select(season, week, roster_id, bench_id = player_id, bench_projection = projection, bench_points = points),
+    by = join_by(season, week, roster_id, bench_id)
+  )
+
+questionable <- lineup_calls |> filter(kind == "QB")
+ers_fill <- lineup_calls |> filter(kind == "ERS")
 
 # Max points -----------------------------------------------------------------------------
 # the best lineup by actual points: each position's dedicated slots, then the FLEX, then
@@ -501,8 +590,8 @@ activity_penalties <- bind_rows(
   starters |>
     filter(!is.na(reason)) |>
     left_join(
-      ers_fill |> select(season, week, roster_id, player_id, bench_id, bench_projection, bench_points),
-      by = join_by(season, week, roster_id, player_id)
+      ers_fill |> select(season, week, roster_id, spot, bench_id, bench_projection, bench_points),
+      by = join_by(season, week, roster_id, spot)
     ) |>
     transmute(
       season, week, roster_id, penalty = "ERS", slot = slot_label[slot], started = name_of(player_id),
@@ -510,7 +599,6 @@ activity_penalties <- bind_rows(
       bench = if_else(is.na(bench_id), NA, name_of(bench_id)), bench_projection, bench_points
     ),
   questionable |>
-    left_join(starters |> select(season, week, roster_id, player_id, slot), by = join_by(season, week, roster_id, player_id)) |>
     transmute(
       season, week, roster_id, penalty = "QB", slot = slot_label[slot], started = name_of(player_id),
       started_projection = projection, started_points = points,
