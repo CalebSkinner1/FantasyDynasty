@@ -547,51 +547,23 @@ season,week,round,roster_id,points,opponent_id,opp_points
 2026,13,regular season,8,153.82,10,87.42
 2026,13,regular season,7,97.34,11,36.5
 2026,13,regular season,9,111.9,12,54.16
-2026,14,regular season,11,74.7,1,111.78
+2026,14,regular season,11,86.4,1,111.78
 2026,14,regular season,9,135.08,2,111.4
-2026,14,regular season,10,135.42,3,144.3
-2026,14,regular season,12,63.18,4,139.22
-2026,14,regular season,7,168.34,5,114.32
+2026,14,regular season,10,135.42,3,155.3
+2026,14,regular season,12,68.18,4,148.42
+2026,14,regular season,7,176.54,5,123.32
 2026,14,regular season,8,171.06,6,133.58
-2026,14,regular season,5,114.32,7,168.34
+2026,14,regular season,5,123.32,7,176.54
 2026,14,regular season,6,133.58,8,171.06
 2026,14,regular season,2,111.4,9,135.08
-2026,14,regular season,3,144.3,10,135.42
-2026,14,regular season,1,111.78,11,74.7
-2026,14,regular season,4,139.22,12,63.18
-2026,15,playoffs (not played),2,0,1,0
-2026,15,playoffs (not played),1,0,2,0
-2026,15,playoffs (not played),11,0,3,0
-2026,15,playoffs (not played),10,0,4,0
-2026,15,playoffs (not played),8,0,5,0
-2026,15,playoffs (not played),9,0,6,0
-2026,15,playoffs (not played),12,0,7,0
-2026,15,playoffs (not played),5,0,8,0
-2026,15,playoffs (not played),6,0,9,0
-2026,15,playoffs (not played),4,0,10,0
-2026,15,playoffs (not played),3,0,11,0
-2026,15,playoffs (not played),7,0,12,0
-2026,16,playoffs (not played),12,0,1,0
-2026,16,playoffs (not played),7,0,2,0
-2026,16,playoffs (not played),5,0,3,0
-2026,16,playoffs (not played),6,0,4,0
-2026,16,playoffs (not played),3,0,5,0
-2026,16,playoffs (not played),4,0,6,0
-2026,16,playoffs (not played),2,0,7,0
-2026,16,playoffs (not played),11,0,8,0
-2026,16,playoffs (not played),10,0,9,0
-2026,16,playoffs (not played),9,0,10,0
-2026,16,playoffs (not played),8,0,11,0
-2026,16,playoffs (not played),1,0,12,0
-2026,17,playoffs (not played),10,0,1,0
-2026,17,playoffs (not played),5,0,2,0
-2026,17,playoffs (not played),9,0,3,0
-2026,17,playoffs (not played),8,0,4,0
-2026,17,playoffs (not played),2,0,5,0
-2026,17,playoffs (not played),7,0,6,0
-2026,17,playoffs (not played),6,0,7,0
-2026,17,playoffs (not played),4,0,8,0
-2026,17,playoffs (not played),3,0,9,0
-2026,17,playoffs (not played),1,0,10,0
-2026,17,playoffs (not played),12,0,11,0
-2026,17,playoffs (not played),11,0,12,0
+2026,14,regular season,3,155.3,10,135.42
+2026,14,regular season,1,111.78,11,86.4
+2026,14,regular season,4,148.42,12,68.18
+2026,15,playoffs (not played),6,0,1,0
+2026,15,playoffs (not played),10,0,2,0
+2026,15,playoffs (not played),1,0,6,0
+2026,15,playoffs (not played),8,0,7,0
+2026,15,playoffs (not played),7,0,8,0
+2026,15,playoffs (not played),12,0,9,0
+2026,15,playoffs (not played),2,0,10,0
+2026,15,playoffs (not played),9,0,12,0

@@ -1,4 +1,21 @@
 season,week,team,penalty,slot,started,started_projection,started_points,reason,bench,bench_projection,bench_points,decided
+2026,14,Arvs,QB,SUPER_FLEX,Keenan Allen,6.66,5.9,3.1 below his bench option,Jordan Mason,9.79,11,FALSE
+2026,14,ElatedBroncosFan,QB,RB,Kyren Williams,10.31,3.5,3 below his bench option,Parker Washington,13.27,0,FALSE
+2026,14,Gretsch0401,QB,RB,Alvin Kamara,3.75,1.5,7.6 below his bench option,Quinshon Judkins,11.3,0,FALSE
+2026,14,SFOControl,QB,TE,Mark Andrews,7.3,1.9,1.6 below his bench option,Deebo Samuel Sr.,8.89,14.2,FALSE
+2026,14,TheJandyStock,ERS,RB,MarShawn Lloyd,1.54,0,not active,Saquon Barkley,13.09,6.1,FALSE
+2026,14,TheJandyStock,ERS,WR,George Pickens,0,0,bye week,Rashee Rice,13.3,5.5,FALSE
+2026,14,TheJandyStock,ERS,WR,Wan'Dale Robinson,0,0,not active,Tre Harris,7.55,0,FALSE
+2026,14,TheJandyStock,ERS,SUPER_FLEX,Tyler Shough,0,0,not active,Baker Mayfield,14.92,28.24,FALSE
+2026,14,TheJandyStock,ERS,K,Harrison Butker,0,0,not active,NA,NA,NA,FALSE
+2026,14,TheJandyStock,QB,TE,Harold Fannin,10.23,16.5,2.6 below his bench option,Sam LaPorta,12.87,5.8,FALSE
+2026,14,akondratieff,ERS,QB,(empty),0,0,empty slot,Joe Milton,15.74,2.96,FALSE
+2026,14,akondratieff,ERS,RB,Kimani Vidal,0,0,not active,Rhamondre Stevenson,15.3,7.5,FALSE
+2026,14,akondratieff,QB,FLEX,Michael Pittman Jr.,6.35,1.7,5.6 below his bench option,Dylan Sampson,11.93,16.1,FALSE
+2026,14,joeburrowmvp,QB,DEF,Houston Texans,6.61,5,1.9 below his bench option,Cleveland Browns,8.48,7,FALSE
+2026,14,jzeigboi,QB,FLEX,Khalil Shakir,9.22,21.3,16.4 below his bench option,Jahmyr Gibbs,25.57,0,FALSE
+2026,14,lukestip,QB,DEF,Tampa Bay Buccaneers,6.38,14,2 below his bench option,Minnesota Vikings,8.36,11,FALSE
+2026,14,ngernenz,QB,QB,J.J. McCarthy,11.81,13.14,5 below his bench option,Geno Smith,16.85,13.44,FALSE
 2026,13,SFOControl,QB,TE,Juwan Johnson,7.55,1.3,9.5 below his bench option,Mike Evans,17.09,9.4,FALSE
 2026,13,TheJandyStock,ERS,RB,Derrick Henry,0,0,bye week,Josh Jacobs,12.78,10.7,TRUE
 2026,13,TheJandyStock,ERS,RB,MarShawn Lloyd,2.12,0,not active,Saquon Barkley,10.67,23.8,TRUE
