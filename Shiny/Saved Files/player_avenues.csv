@@ -1,390 +1,390 @@
 roster_id,player_id,name,position,future_value,avenue
-1,10222,Jayden Reed,WR,30.36940292876136,2024 W8 trade
-1,11560,Caleb Williams,QB,429.427275985005,2026 W1 trade
-1,12524,Shedeur Sanders,QB,120.6591756387737,2025 rookie draft pick 22
-1,13337,Emmett Johnson,RB,273.2316945523318,2026 rookie draft pick 22
-1,13402,Skyler Bell,WR,25.38377781611749,2026 rookie draft pick 32
+1,10222,Jayden Reed,WR,30.534332507822665,2024 W8 trade
+1,11560,Caleb Williams,QB,429.4256260651472,2026 W1 trade
+1,12524,Shedeur Sanders,QB,120.99368667433542,2025 rookie draft pick 22
+1,13337,Emmett Johnson,RB,273.22314342040386,2026 rookie draft pick 22
+1,13402,Skyler Bell,WR,25.38040569407961,2026 rookie draft pick 32
 1,13968,Drew Stevens,K,0,2026 W13 transaction
-1,4034,Christian McCaffrey,RB,239.9561425941872,2026 W1 trade
-1,4037,Chris Godwin,WR,7.084553791336143,2026 W8 transaction
-1,4147,Samaje Perine,RB,20.882290294498652,2026 W7 transaction
-1,4972,Mason Rudolph,QB,22.98645335980293,2026 W11 transaction
+1,4034,Christian McCaffrey,RB,250.0562415421814,2026 W1 trade
+1,4037,Chris Godwin,WR,7.134476587807622,2026 W8 transaction
+1,4147,Samaje Perine,RB,20.778859772684175,2026 W7 transaction
+1,4972,Mason Rudolph,QB,23.893938878880206,2026 W11 transaction
 1,4993,Mike Gesicki,TE,19.58215077236252,2026 W1 transaction
 1,5119,Jason Sanders,K,0,2026 W10 transaction
-1,5849,Kyler Murray,QB,44.55476396797193,initial draft pick 23
-1,7525,DeVonta Smith,WR,129.39721158710438,2024 W2 trade
-1,7564,Ja'Marr Chase,WR,366.1361375632366,2024 W9 trade
-1,7569,Nico Collins,WR,146.85902821666588,2025 W3 trade
-1,8154,Brian Robinson Jr.,RB,45.24604912749221,2025 W9 transaction
-1,8210,Chigoziem Okonkwo,TE,50.09016655265856,2026 W11 transaction
-1,9482,Michael Mayer,TE,80.1795903114692,2026 W8 transaction
-1,9509,Bijan Robinson,RB,574.8226735786541,2026 W1 trade
-1,96,Aaron Rodgers,QB,2.115719366906992,initial draft pick 119
+1,5849,Kyler Murray,QB,44.416366245870655,initial draft pick 23
+1,7525,DeVonta Smith,WR,129.41051574146297,2024 W2 trade
+1,7564,Ja'Marr Chase,WR,367.2926463897869,2024 W9 trade
+1,7569,Nico Collins,WR,146.92353269056204,2025 W3 trade
+1,8154,Brian Robinson Jr.,RB,44.1804286510208,2025 W9 transaction
+1,8210,Chigoziem Okonkwo,TE,45.9968931403114,2026 W11 transaction
+1,9482,Michael Mayer,TE,80.67153540812727,2026 W8 transaction
+1,9509,Bijan Robinson,RB,574.7768607301874,2026 W1 trade
+1,96,Aaron Rodgers,QB,2.113293273598686,initial draft pick 119
 1,CLE,Cleveland Browns,DST,0,2026 W12 transaction
 1,HOU,Houston Texans,DST,0,2025 W1 transaction
-2,13274,Germie Bernard,WR,63.46609375155775,2026 rookie draft pick 19
-2,2216,Mike Evans,WR,42.62429157382404,initial draft pick 83
-2,4046,Patrick Mahomes,QB,290.9937157301155,2024 W8 trade
-2,4663,Austin Ekeler,RB,12.868782254206096,2026 W13 transaction
-2,5012,Mark Andrews,TE,19.200509943713747,2026 W8 transaction
+2,13274,Germie Bernard,WR,62.59201922548431,2026 rookie draft pick 19
+2,2216,Mike Evans,WR,42.41443299922376,initial draft pick 83
+2,4046,Patrick Mahomes,QB,290.98072182675435,2024 W8 trade
+2,4663,Austin Ekeler,RB,12.870917924815592,2026 W13 transaction
+2,5012,Mark Andrews,TE,19.08330993252867,2026 W8 transaction
 2,5189,Eddy Pineiro,K,0,2025 W5 transaction
-2,5872,Deebo Samuel Sr.,WR,15.570512989788988,initial draft pick 62
-2,6130,Devin Singletary,RB,19.769791884331813,2025 W12 transaction
-2,6786,CeeDee Lamb,WR,250.50452819412345,initial draft pick 14
-2,6803,Brandon Aiyuk,WR,15.006682174356085,2026 W9 transaction
-2,6806,J.K. Dobbins,RB,29.97868161288946,2024 W8 trade
-2,7002,Juwan Johnson,TE,23.34642390844994,2025 W3 trade
+2,5872,Deebo Samuel Sr.,WR,15.527028541607338,initial draft pick 62
+2,6130,Devin Singletary,RB,19.753838986315607,2025 W12 transaction
+2,6786,CeeDee Lamb,WR,250.52352043794076,initial draft pick 14
+2,6803,Brandon Aiyuk,WR,14.993549191267498,2026 W9 transaction
+2,6806,J.K. Dobbins,RB,30.956496812430895,2024 W8 trade
+2,7002,Juwan Johnson,TE,23.250827356451843,2025 W3 trade
 2,7042,Tyler Bass,K,0,2024 W16 transaction
-2,8112,Drake London,WR,215.03922110345417,initial draft pick 59
-2,8122,Bam Knight,RB,43.43082882727655,2025 W12 transaction
-2,8131,Isaiah Likely,TE,197.04165328055717,initial draft pick 134
-2,8183,Brock Purdy,QB,333.71727142673217,initial draft pick 11
-2,9226,De'Von Achane,RB,330.1858212209095,initial draft pick 35
+2,8112,Drake London,WR,221.08795492400816,initial draft pick 59
+2,8122,Bam Knight,RB,43.42549107251953,2025 W12 transaction
+2,8131,Isaiah Likely,TE,205.47763681118732,initial draft pick 134
+2,8183,Brock Purdy,QB,335.1630700180416,initial draft pick 11
+2,9226,De'Von Achane,RB,330.15999498502146,initial draft pick 35
 2,BUF,Buffalo Bills,DST,0,2024 W1 transaction
 2,DET,Detroit Lions,DST,0,2024 W14 transaction
 2,SF,San Francisco 49ers,DST,0,2026 W6 transaction
-3,11604,Brock Bowers,TE,354.9784036363329,2024 rookie draft pick 5
-3,11625,Adonai Mitchell,WR,45.09742790613179,2025 W12 transaction
-3,11630,Roman Wilson,WR,30.609706861567993,2026 W4 transaction
-3,11646,Jalen Coker,WR,124.94081776847028,2025 W9 transaction
-3,11655,Tyrone Tracy Jr.,RB,37.199428185956855,2024 W1 transaction
-3,12483,Jack Bech,WR,44.89299999310909,2025 rookie draft pick 19
-3,12492,Pat Bryant,WR,53.85382109491708,2026 W1 transaction
-3,12501,Matthew Golden,WR,272.43393198009295,2025 rookie draft pick 7
-3,13269,Fernando Mendoza,QB,323.5951632836682,2026 rookie draft pick 2
-3,13317,Ted Hurst,WR,49.67965990870639,2026 rookie draft pick 26
-3,13345,Jonah Coleman,RB,340.6214993011755,2026 rookie draft pick 14
+3,11604,Brock Bowers,TE,354.9777384402075,2024 rookie draft pick 5
+3,11625,Adonai Mitchell,WR,45.29420468859111,2025 W12 transaction
+3,11630,Roman Wilson,WR,30.60091162220962,2026 W4 transaction
+3,11646,Jalen Coker,WR,124.93927654897992,2025 W9 transaction
+3,11655,Tyrone Tracy Jr.,RB,37.22524538642214,2024 W1 transaction
+3,12483,Jack Bech,WR,43.20244244181119,2025 rookie draft pick 19
+3,12492,Pat Bryant,WR,54.40991267443816,2026 W1 transaction
+3,12501,Matthew Golden,WR,271.1270054742944,2025 rookie draft pick 7
+3,13269,Fernando Mendoza,QB,318.2995827294668,2026 rookie draft pick 2
+3,13317,Ted Hurst,WR,49.59411787802755,2026 rookie draft pick 26
+3,13345,Jonah Coleman,RB,340.4747015705778,2026 rookie draft pick 14
 3,1945,Chris Boswell,K,0,2026 W10 transaction
-3,3294,Dak Prescott,QB,238.0378787756889,initial draft pick 20
-3,4017,Deshaun Watson,QB,21.176941254956542,2026 W3 transaction
-3,4943,Sam Darnold,QB,123.34641444148374,2024 W1 transaction
-3,4983,D.J. Moore,WR,38.02072547484867,initial draft pick 53
-3,6794,Justin Jefferson,WR,218.18265279805223,initial draft pick 5
-3,7588,Javonte Williams,RB,250.80286637881005,initial draft pick 68
-3,8111,Cade Otton,TE,35.83490059384092,2026 W12 transaction
-3,8142,Alec Pierce,WR,39.69610578328762,2025 W7 transaction
-3,8151,Kenneth Walker III,RB,387.7238263940666,initial draft pick 44
+3,3294,Dak Prescott,QB,237.8266186523673,initial draft pick 20
+3,4017,Deshaun Watson,QB,21.201773926680072,2026 W3 transaction
+3,4943,Sam Darnold,QB,123.40156297024248,2024 W1 transaction
+3,4983,D.J. Moore,WR,44.08011365375728,initial draft pick 53
+3,6794,Justin Jefferson,WR,218.26612132535317,initial draft pick 5
+3,7588,Javonte Williams,RB,248.7974906323308,initial draft pick 68
+3,8111,Cade Otton,TE,35.90462929264631,2026 W12 transaction
+3,8142,Alec Pierce,WR,39.052335179444945,2025 W7 transaction
+3,8151,Kenneth Walker III,RB,386.1641171332242,initial draft pick 44
 3,MIN,Minnesota Vikings,DST,0,2025 W14 transaction
 3,TB,Tampa Bay Buccaneers,DST,0,2026 W9 transaction
-4,11576,Braelon Allen,RB,226.35083543362373,2026 W1 transaction
-4,11638,Ricky Pearsall,WR,28.11561217290662,2024 rookie draft pick 23
-4,11729,Sione Vaki,RB,50.30018152142301,2026 W11 transaction
-4,12522,Cameron Ward,QB,257.0744926571445,2026 W1 trade
-4,12526,Tetairoa McMillan,WR,237.30731452328823,2025 rookie draft pick 5
-4,13289,Drew Allar,QB,110.877305329928,2026 W2 transaction
-4,13349,Eli Stowers,TE,95.94959312527882,2026 rookie draft pick 11
-4,13405,Kaytron Allen,RB,65.69862405439908,2026 rookie draft pick 29
-4,13414,Kaelon Black,RB,107.5140119226472,2026 W1 transaction
-4,421,Matthew Stafford,QB,119.90066207014316,initial draft pick 113
-4,5022,Dallas Goedert,TE,19.75578944916413,2025 W13 transaction
-4,5846,DK Metcalf,WR,20.555219333378687,2026 W14 transaction
-4,5927,Terry McLaurin,WR,13.602867784073135,2024 W10 trade
-4,6770,Joe Burrow,QB,326.3598207083698,initial draft pick 8
-4,6790,D'Andre Swift,RB,195.60922349922885,2026 W11 trade
-4,6801,Tee Higgins,WR,148.1346280961092,2026 W11 trade
-4,7527,Mac Jones,QB,63.70373210646049,2026 W11 transaction
-4,7547,Amon-Ra St. Brown,WR,244.29438851396057,initial draft pick 17
-4,7600,Pat Freiermuth,TE,33.69924070809285,2026 W13 transaction
+4,11576,Braelon Allen,RB,226.35483633127328,2026 W1 transaction
+4,11638,Ricky Pearsall,WR,29.177201518089102,2024 rookie draft pick 23
+4,11729,Sione Vaki,RB,50.60343526575753,2026 W11 transaction
+4,12522,Cameron Ward,QB,260.8537299089972,2026 W1 trade
+4,12526,Tetairoa McMillan,WR,237.60520816518087,2025 rookie draft pick 5
+4,13289,Drew Allar,QB,107.562462599591,2026 W2 transaction
+4,13349,Eli Stowers,TE,96.10759257716036,2026 rookie draft pick 11
+4,13405,Kaytron Allen,RB,65.69464180989955,2026 rookie draft pick 29
+4,13414,Kaelon Black,RB,107.51886638742836,2026 W1 transaction
+4,421,Matthew Stafford,QB,120.12135756207256,initial draft pick 113
+4,5022,Dallas Goedert,TE,19.758215829300298,2025 W13 transaction
+4,5846,DK Metcalf,WR,20.561705548497667,2026 W14 transaction
+4,5927,Terry McLaurin,WR,14.017421744480846,2024 W10 trade
+4,6770,Joe Burrow,QB,326.3817801729817,initial draft pick 8
+4,6790,D'Andre Swift,RB,195.61336632040752,2026 W11 trade
+4,6801,Tee Higgins,WR,147.08635087742286,2026 W11 trade
+4,7527,Mac Jones,QB,67.54946858302856,2026 W11 transaction
+4,7547,Amon-Ra St. Brown,WR,244.30305755301492,initial draft pick 17
+4,7600,Pat Freiermuth,TE,34.37301401365318,2026 W13 transaction
 4,7839,Evan McPherson,K,0,2026 W8 transaction
-4,8130,Trey McBride,TE,319.3509505202603,initial draft pick 41
-4,8138,James Cook,RB,322.00749165977334,initial draft pick 60
-4,9224,Chase Brown,RB,201.8819279415339,2025 W5 trade
-4,9225,Tank Bigsby,RB,83.47979823628958,2025 W15 transaction
+4,8130,Trey McBride,TE,318.3596789624444,initial draft pick 41
+4,8138,James Cook,RB,317.8259397205843,initial draft pick 60
+4,9224,Chase Brown,RB,202.17850934223677,2025 W5 trade
+4,9225,Tank Bigsby,RB,83.38804318772831,2025 W15 transaction
 4,NYJ,New York Jets,DST,0,2026 W14 transaction
-5,11565,J.J. McCarthy,QB,153.7579968430129,2024 rookie draft pick 7
-5,11579,Audric Estime,RB,88.88045716353389,2026 W12 transaction
-5,11584,Bucky Irving,RB,388.47150098841246,2024 rookie draft pick 31
+5,11565,J.J. McCarthy,QB,150.47427577304902,2024 rookie draft pick 7
+5,11579,Audric Estime,RB,88.93732526705585,2026 W12 transaction
+5,11584,Bucky Irving,RB,267.4375837369873,2024 rookie draft pick 31
 5,11610,Malik Washington,WR,36.25232089660076,2026 W1 transaction
-5,11635,Ladd McConkey,WR,116.66865421803452,2024 W11 trade
-5,11783,Ryan Flournoy,WR,24.08029762848946,2026 W1 transaction
+5,11635,Ladd McConkey,WR,116.3487252174726,2024 W11 trade
+5,11783,Ryan Flournoy,WR,23.57356876154881,2026 W1 transaction
 5,11786,Cam Little,K,0,2026 W1 transaction
-5,12484,Jayden Higgins,WR,49.10905228442298,2025 rookie draft pick 14
-5,12491,Corey Kiner,RB,56.79296282312198,2026 W8 transaction
-5,12498,Mason Taylor,TE,102.0681092304677,2026 W7 transaction
-5,12502,Gunnar Helm,TE,73.70235167423486,2025 W11 trade
-5,12514,Emeka Egbuka,WR,123.80251473150616,2025 rookie draft pick 6
-5,13264,Dohnte Meyers,WR,17.057543281747964,2026 W10 transaction
-5,13272,Carson Beck,QB,102.56347977671018,2026 W7 trade
-5,13296,Caleb Douglas,WR,71.12463552857392,2026 W1 transaction
-5,13311,Chris Bell,WR,51.4626124600357,2026 rookie draft pick 17
+5,12484,Jayden Higgins,WR,49.234204583387786,2025 rookie draft pick 14
+5,12491,Corey Kiner,RB,56.88148158388303,2026 W8 transaction
+5,12498,Mason Taylor,TE,101.9866145885844,2026 W7 transaction
+5,12502,Gunnar Helm,TE,71.73732408982868,2025 W11 trade
+5,12514,Emeka Egbuka,WR,124.28394530015396,2025 rookie draft pick 6
+5,13264,Dohnte Meyers,WR,17.164183554031016,2026 W10 transaction
+5,13272,Carson Beck,QB,102.7672441871914,2026 W7 trade
+5,13296,Caleb Douglas,WR,71.57274076558254,2026 W1 transaction
+5,13311,Chris Bell,WR,50.35497797342053,2026 rookie draft pick 17
 5,13411,Zavion Thomas,WR,48.9671933556282,2026 W1 transaction
-5,13424,Seth McGowan,RB,84.84818398327712,2026 W7 transaction
-5,1373,Geno Smith,QB,81.33044056332363,2026 W6 transaction
-5,6797,Justin Herbert,QB,221.15369816556105,2026 W2 trade
-5,7543,Travis Etienne,RB,83.75980412177466,initial draft pick 34
-5,8172,Greg Dulcich,TE,32.67058911953775,2026 W9 transaction
-5,9500,Josh Downs,WR,118.98993465161034,initial draft pick 106
+5,13424,Seth McGowan,RB,83.83120122553115,2026 W7 transaction
+5,1373,Geno Smith,QB,81.39580714250599,2026 W6 transaction
+5,6797,Justin Herbert,QB,221.24364532096524,2026 W2 trade
+5,7543,Travis Etienne,RB,83.51963852194635,initial draft pick 34
+5,8172,Greg Dulcich,TE,32.663526337430646,2026 W9 transaction
+5,9500,Josh Downs,WR,118.8501096856672,initial draft pick 106
 5,NYG,New York Giants,DST,0,2026 W14 transaction
-6,10219,Chris Rodriguez Jr.,RB,54.50831170813688,2026 W9 transaction
-6,11435,Emanuel Wilson,RB,36.05833667572341,2026 W13 transaction
-6,11564,Drake Maye,QB,352.8926618515569,2026 W4 trade
-6,11603,AJ Barner,TE,86.62366555972234,2026 W4 trade
-6,11632,Malik Nabers,WR,287.63342227826257,2026 W1 trade
-6,1166,Kirk Cousins,QB,126.31447409853703,2026 W7 trade
+6,10219,Chris Rodriguez Jr.,RB,54.450243886222,2026 W9 transaction
+6,11435,Emanuel Wilson,RB,35.82569772238286,2026 W13 transaction
+6,11564,Drake Maye,QB,353.10168113620125,2026 W4 trade
+6,11603,AJ Barner,TE,86.66046708544934,2026 W4 trade
+6,11632,Malik Nabers,WR,287.15106129760676,2026 W1 trade
+6,1166,Kirk Cousins,QB,126.76585182924887,2026 W7 trade
 6,12185,Spencer Shrader,K,0,2026 W3 transaction
-6,12517,Colston Loveland,TE,229.4555484265827,2025 rookie draft pick 11
-6,12527,Ashton Jeanty,RB,442.8977272119803,2026 W4 trade
-6,12534,Kyle Monangai,RB,185.4598936268849,2026 W1 trade
-6,13268,Elijah Sarratt,WR,40.96868206714771,2026 rookie draft pick 15
-6,13413,Cyrus Allen,WR,47.4491010868236,2026 W1 trade
-6,3163,Jared Goff,QB,227.6680391628379,2026 W11 trade
-6,7553,Kyle Pitts,TE,73.11518946487551,2026 W9 trade
-6,7694,Tommy Tremble,TE,32.17730957402339,2026 W14 transaction
-6,8110,Jake Ferguson,TE,40.07085764098299,2026 W14 transaction
-6,8134,Khalil Shakir,WR,34.24906640051477,2025 W11 trade
-6,8228,Jaylen Warren,RB,137.62384235854915,2026 W11 trade
-6,9221,Jahmyr Gibbs,RB,586.4143404010587,initial draft pick 24
-6,9501,DeMario Douglas,WR,28.92777298155425,2026 W14 transaction
-6,9997,Zay Flowers,WR,186.040340332578,2025 W11 trade
+6,12517,Colston Loveland,TE,234.11601640807433,2025 rookie draft pick 11
+6,12527,Ashton Jeanty,RB,442.8956544939051,2026 W4 trade
+6,12534,Kyle Monangai,RB,182.0116682697539,2026 W1 trade
+6,13268,Elijah Sarratt,WR,40.9622194739224,2026 rookie draft pick 15
+6,13413,Cyrus Allen,WR,47.3513144531604,2026 W1 trade
+6,3163,Jared Goff,QB,227.62782629031224,2026 W11 trade
+6,7553,Kyle Pitts,TE,76.2402712766712,2026 W9 trade
+6,7694,Tommy Tremble,TE,32.22303658926278,2026 W14 transaction
+6,8110,Jake Ferguson,TE,39.31064128781816,2026 W14 transaction
+6,8134,Khalil Shakir,WR,33.59297552366897,2025 W11 trade
+6,8228,Jaylen Warren,RB,137.1562936180132,2026 W11 trade
+6,9221,Jahmyr Gibbs,RB,586.4135382218194,initial draft pick 24
+6,9501,DeMario Douglas,WR,28.93766007384221,2026 W14 transaction
+6,9997,Zay Flowers,WR,190.91621631216816,2025 W11 trade
 6,KC,Kansas City Chiefs,DST,0,2026 W12 transaction
-7,10213,Tre Tucker,WR,36.00097097258397,2026 W2 transaction
-7,11586,Blake Corum,RB,266.70812459640194,2026 W4 trade
+7,10213,Tre Tucker,WR,34.62792365363833,2026 W2 transaction
+7,11586,Blake Corum,RB,267.36389362734457,2026 W4 trade
 7,11792,Will Reichard,K,0,2026 W6 transaction
-7,12472,Raheim Sanders,RB,52.99881911290373,2026 W14 transaction
-7,12487,Terrance Ferguson,TE,105.40776242055144,2026 W2 transaction
-7,12490,Bhayshul Tuten,RB,325.7988975631478,2026 W6 trade
-7,12718,Konata Mumpfield,WR,36.81328989016355,2026 W9 transaction
-7,13319,Oscar Delp,TE,59.02228822601648,2026 rookie draft pick 36
+7,12472,Raheim Sanders,RB,52.6193066730655,2026 W14 transaction
+7,12487,Terrance Ferguson,TE,105.32105754969658,2026 W2 transaction
+7,12490,Bhayshul Tuten,RB,327.1221546071491,2026 W6 trade
+7,12718,Konata Mumpfield,WR,36.81423124138626,2026 W9 transaction
+7,13319,Oscar Delp,TE,59.03074709133144,2026 rookie draft pick 36
 7,13320,Zachariah Branch,WR,48.337987523319605,2026 rookie draft pick 16
-7,13330,Kenyon Sadiq,TE,158.63116259491213,2026 rookie draft pick 7
-7,13670,Harrison Wallace,WR,47.66112198345107,2026 W13 transaction
-7,1466,Travis Kelce,TE,103.70870230466296,2026 W2 trade
-7,4984,Josh Allen,QB,436.8188900567933,2026 W4 trade
-7,5859,A.J. Brown,WR,22.989281117038413,2025 W4 trade
-7,5967,Tony Pollard,RB,86.00457871560184,2026 W9 trade
-7,7523,Trevor Lawrence,QB,308.3336610788608,2026 W2 trade
-7,8150,Kyren Williams,RB,208.93381978071207,2025 W11 trade
-7,8161,Malik Willis,QB,85.15855841541872,2025 W17 transaction
-7,8188,Tyquan Thornton,WR,17.159312920553567,2026 W6 transaction
-7,9480,Brenton Strange,TE,86.54577576945323,2026 W4 trade
-7,9487,Parker Washington,WR,208.16224360458375,2025 W9 transaction
-7,9488,Jaxon Smith-Njigba,WR,409.60670197969137,2025 W5 trade
-7,9502,Tank Dell,WR,28.131498765911033,2026 W9 transaction
-7,9506,Sean Tucker,RB,49.21206367251631,2026 W15 transaction
+7,13330,Kenyon Sadiq,TE,166.90561925350426,2026 rookie draft pick 7
+7,13670,Harrison Wallace,WR,47.67141009607567,2026 W13 transaction
+7,1466,Travis Kelce,TE,113.7164437426613,2026 W2 trade
+7,4984,Josh Allen,QB,436.81502376946105,2026 W4 trade
+7,5859,A.J. Brown,WR,22.947405422084675,2025 W4 trade
+7,5967,Tony Pollard,RB,86.98368863235137,2026 W9 trade
+7,7523,Trevor Lawrence,QB,301.45056239337737,2026 W2 trade
+7,8150,Kyren Williams,RB,209.48304766627456,2025 W11 trade
+7,8161,Malik Willis,QB,85.54936009683372,2025 W17 transaction
+7,8188,Tyquan Thornton,WR,17.750148426601832,2026 W6 transaction
+7,9480,Brenton Strange,TE,84.33515157423591,2026 W4 trade
+7,9487,Parker Washington,WR,212.6415798173991,2025 W9 transaction
+7,9488,Jaxon Smith-Njigba,WR,409.60599349987353,2025 W5 trade
+7,9502,Tank Dell,WR,28.138179241167087,2026 W9 transaction
+7,9506,Sean Tucker,RB,77.1779498363882,2026 W15 transaction
 7,GB,Green Bay Packers,DST,0,2026 W14 transaction
-8,10232,Michael Wilson,WR,92.49003784770564,2025 W11 transaction
-8,10236,Dalton Kincaid,TE,70.17050764623146,2025 W11 trade
+8,10232,Michael Wilson,WR,92.46983294760184,2025 W11 transaction
+8,10236,Dalton Kincaid,TE,70.05950054790439,2025 W11 trade
 8,11539,Jake Bates,K,0,2026 W1 transaction
-8,11562,Spencer Rattler,QB,64.76592153524096,2026 W13 transaction
-8,11563,Bo Nix,QB,190.79327553726935,2024 W9 trade
-8,11648,Kedon Slovis,QB,79.8234896673591,2026 W13 transaction
-8,11834,Devaughn Vele,WR,15.541404749698795,2026 W14 transaction
-8,12489,RJ Harvey,RB,111.37322526059272,2025 rookie draft pick 12
-8,12507,Omarion Hampton,RB,285.80388020318145,2025 rookie draft pick 4
-8,12508,Jaxson Dart,QB,257.1963290388554,2025 W2 transaction
-8,12519,Luther Burden,WR,201.4012608200612,2025 rookie draft pick 18
-8,12533,Jacory Croskey-Merritt,RB,106.8871883322568,2025 W11 trade
-8,13276,Omar Cooper Jr.,WR,143.65456637680046,2026 rookie draft pick 12
-8,13279,Carnell Tate,WR,279.54618901257805,2026 rookie draft pick 3
-8,13293,Ja'Kobi Lane,WR,58.30122350552382,2026 rookie draft pick 27
-8,13294,Makai Lemon,WR,142.14713295557237,2026 rookie draft pick 8
-8,13421,Eli Raridon,TE,120.2920840646645,2026 W1 transaction
-8,3257,Jacoby Brissett,QB,40.136633850595544,2025 W9 transaction
-8,5844,T.J. Hockenson,TE,46.170256505959365,initial draft pick 43
-8,7594,Chuba Hubbard,RB,276.3233843469371,initial draft pick 126
-8,8132,Tyler Allgeier,RB,76.60990553679721,initial draft pick 163
-8,9229,Anthony Richardson,QB,117.99845086414668,initial draft pick 19
-8,9753,Zach Charbonnet,RB,232.8486401877923,initial draft pick 102
-8,9756,Jordan Addison,WR,55.91548454283978,initial draft pick 67
+8,11562,Spencer Rattler,QB,64.7898038192928,2026 W13 transaction
+8,11563,Bo Nix,QB,190.80025433374055,2024 W9 trade
+8,11648,Kedon Slovis,QB,79.7935160885599,2026 W13 transaction
+8,11834,Devaughn Vele,WR,15.42865485160765,2026 W14 transaction
+8,12489,RJ Harvey,RB,111.37844346422384,2025 rookie draft pick 12
+8,12507,Omarion Hampton,RB,293.6264341339531,2025 rookie draft pick 4
+8,12508,Jaxson Dart,QB,252.76352600045328,2025 W2 transaction
+8,12519,Luther Burden,WR,201.4030813708483,2025 rookie draft pick 18
+8,12533,Jacory Croskey-Merritt,RB,107.20613842009722,2025 W11 trade
+8,13276,Omar Cooper Jr.,WR,142.8905339777727,2026 rookie draft pick 12
+8,13279,Carnell Tate,WR,279.55778398159094,2026 rookie draft pick 3
+8,13293,Ja'Kobi Lane,WR,58.26635188952422,2026 rookie draft pick 27
+8,13294,Makai Lemon,WR,142.13109736863672,2026 rookie draft pick 8
+8,13421,Eli Raridon,TE,120.34231682281164,2026 W1 transaction
+8,3257,Jacoby Brissett,QB,39.46549402286084,2025 W9 transaction
+8,5844,T.J. Hockenson,TE,53.52461949839772,initial draft pick 43
+8,7594,Chuba Hubbard,RB,276.3395886838871,initial draft pick 126
+8,8132,Tyler Allgeier,RB,77.38218861385488,initial draft pick 163
+8,9229,Anthony Richardson,QB,118.8031523451308,initial draft pick 19
+8,9753,Zach Charbonnet,RB,232.8416266327166,initial draft pick 102
+8,9756,Jordan Addison,WR,54.779175124040165,initial draft pick 67
 8,DEN,Denver Broncos,DST,0,2024 W8 trade
-9,11559,Michael Penix Jr.,QB,89.6333576429552,2025 W11 trade
-9,11620,Rome Odunze,WR,146.30951337496532,2026 W1 trade
-9,11624,Xavier Worthy,WR,52.363411436778634,2025 W11 trade
-9,12474,Woody Marks,RB,101.28371853401757,2025 W11 trade
-9,12481,Cam Skattebo,RB,196.02046798198455,2025 rookie draft pick 13
-9,12495,Ollie Gordon,RB,180.08807914298956,2026 W3 transaction
-9,12518,Tyler Warren,TE,202.56980687855173,2026 W8 trade
-9,13275,Ty Simpson,QB,149.60317924999288,2026 W1 trade
-9,13281,Jordyn Tyson,WR,140.03281115611077,2026 rookie draft pick 4
-9,13301,Antonio Williams,WR,120.84850787360804,2026 W8 trade
-9,13417,De'Zhaun Stribling,WR,60.016311703873015,2026 rookie draft pick 28
-9,1479,Keenan Allen,WR,9.26077639144065,2026 W14 transaction
+9,11559,Michael Penix Jr.,QB,87.0341806357262,2025 W11 trade
+9,11620,Rome Odunze,WR,146.55369333417627,2026 W1 trade
+9,11624,Xavier Worthy,WR,51.92454834760008,2025 W11 trade
+9,12474,Woody Marks,RB,103.02227985008008,2025 W11 trade
+9,12481,Cam Skattebo,RB,188.6225778132757,2025 rookie draft pick 13
+9,12495,Ollie Gordon,RB,180.02797035244222,2026 W3 transaction
+9,12518,Tyler Warren,TE,204.84813139204377,2026 W8 trade
+9,13275,Ty Simpson,QB,150.67462718593643,2026 W1 trade
+9,13281,Jordyn Tyson,WR,140.687937914442,2026 rookie draft pick 4
+9,13301,Antonio Williams,WR,126.10585109371269,2026 W8 trade
+9,13417,De'Zhaun Stribling,WR,59.94796432827069,2026 rookie draft pick 28
+9,1479,Keenan Allen,WR,9.262939500857804,2026 W14 transaction
 9,3451,Ka'imi Fairbairn,K,0,2025 W11 transaction
-9,4066,Evan Engram,TE,10.555592579618128,2026 W12 transaction
-9,4199,Aaron Jones,RB,38.45005604829527,2025 W11 trade
-9,5995,Justice Hill,RB,34.79885807622361,2026 W12 transaction
-9,6813,Jonathan Taylor,RB,275.34824842474274,2026 W11 trade
-9,6904,Jalen Hurts,QB,180.41088861680797,2026 W11 trade
-9,8146,Garrett Wilson,WR,161.4841231314598,2025 W11 trade
-9,8408,Jordan Mason,RB,63.39924945472484,2025 W1 transaction
+9,4066,Evan Engram,TE,10.55851827646764,2026 W12 transaction
+9,4199,Aaron Jones,RB,38.2939688919496,2025 W11 trade
+9,5995,Justice Hill,RB,34.41208939729154,2026 W12 transaction
+9,6813,Jonathan Taylor,RB,275.1366337100919,2026 W11 trade
+9,6904,Jalen Hurts,QB,179.18833997576812,2026 W11 trade
+9,8146,Garrett Wilson,WR,161.4369322044543,2025 W11 trade
+9,8408,Jordan Mason,RB,63.198643256649646,2025 W1 transaction
 9,8676,Rashid Shaheed,WR,17.61260154770302,2025 W11 trade
-9,9228,Bryce Young,QB,248.47053138671345,2026 W1 trade
-9,9754,Quentin Johnston,WR,33.804041279036504,2026 W11 trade
+9,9228,Bryce Young,QB,248.88589598273015,2026 W1 trade
+9,9754,Quentin Johnston,WR,33.849543818638,2026 W11 trade
 9,SEA,Seattle Seahawks,DST,0,2025 W9 transaction
 10,11533,Brandon Aubrey,K,0,initial draft pick 76
-10,11566,Jayden Daniels,QB,304.8505403799361,2024 rookie draft pick 4
-10,12499,Elic Ayomanor,WR,49.47641050048198,2025 rookie draft pick 34
-10,12512,Quinshon Judkins,RB,288.88738175231066,2025 rookie draft pick 10
-10,13278,Max Klare,TE,86.60852255305736,2026 rookie draft pick 35
-10,13285,Malachi Fields,WR,72.25150050780996,2026 rookie draft pick 33
-10,13288,Nicholas Singleton,RB,118.75966927261328,2026 rookie draft pick 21
-10,13298,KC Concepcion,WR,140.786705718495,2026 rookie draft pick 9
-10,2133,Davante Adams,WR,46.04240185320776,initial draft pick 69
-10,2307,Marcus Mariota,QB,19.256969692288703,2025 W3 transaction
-10,2505,Darren Waller,TE,13.878606605611846,2026 W8 transaction
+10,11566,Jayden Daniels,QB,308.00812115152155,2024 rookie draft pick 4
+10,12499,Elic Ayomanor,WR,49.4607774279001,2025 rookie draft pick 34
+10,12512,Quinshon Judkins,RB,288.865507659683,2025 rookie draft pick 10
+10,13278,Max Klare,TE,86.45163010025142,2026 rookie draft pick 35
+10,13285,Malachi Fields,WR,72.25867722905006,2026 rookie draft pick 33
+10,13288,Nicholas Singleton,RB,119.2975971349464,2026 rookie draft pick 21
+10,13298,KC Concepcion,WR,137.8344865948842,2026 rookie draft pick 9
+10,2133,Davante Adams,WR,45.50235047376763,initial draft pick 69
+10,2307,Marcus Mariota,QB,19.262548473482315,2025 W3 transaction
+10,2505,Darren Waller,TE,14.085667930733688,2026 W8 transaction
 10,2747,Jason Myers,K,0,2025 W10 transaction
-10,3321,Tyreek Hill,WR,2.11718883190605,initial draft pick 21
-10,4035,Alvin Kamara,RB,19.91966156639961,2024 W11 trade
-10,4217,George Kittle,TE,202.53974936213623,initial draft pick 52
-10,5947,Jakobi Meyers,WR,17.512844234817372,initial draft pick 148
-10,7567,Kenny Gainwell,RB,46.34587520830407,2025 W9 transaction
-10,8121,Romeo Doubs,WR,29.385493728598597,2025 W1 transaction
-10,8135,Treylon Burks,WR,17.90610186883206,2026 W7 transaction
-10,8144,Chris Olave,WR,174.39448474132195,2025 W5 trade
-10,8167,Christian Watson,WR,157.52832699993957,initial draft pick 93
-10,8205,Isiah Pacheco,RB,25.35153648300327,initial draft pick 45
-10,9758,C.J. Stroud,QB,300.9592403527959,initial draft pick 4
+10,3321,Tyreek Hill,WR,2.1142247537265733,initial draft pick 21
+10,4035,Alvin Kamara,RB,19.847877031150148,2024 W11 trade
+10,4217,George Kittle,TE,202.7744693498101,initial draft pick 52
+10,5947,Jakobi Meyers,WR,18.021456076428738,initial draft pick 148
+10,7567,Kenny Gainwell,RB,46.34539951665725,2025 W9 transaction
+10,8121,Romeo Doubs,WR,29.329179383572946,2025 W1 transaction
+10,8135,Treylon Burks,WR,17.934346122677077,2026 W7 transaction
+10,8144,Chris Olave,WR,177.39926179664303,2025 W5 trade
+10,8167,Christian Watson,WR,159.5127298717255,initial draft pick 93
+10,8205,Isiah Pacheco,RB,25.33482684952728,initial draft pick 45
+10,9758,C.J. Stroud,QB,300.8911809821112,initial draft pick 4
 10,CIN,Cincinnati Bengals,DST,0,2026 W11 transaction
-11,11557,Joe Milton,QB,97.22192149199992,2026 W10 transaction
-11,11631,Brian Thomas Jr.,WR,42.15293965322677,2024 rookie draft pick 12
-11,11647,Kimani Vidal,RB,51.003856934043746,2026 W6 trade
-11,12469,Dylan Sampson,RB,131.58354384363508,2025 W12 transaction
-11,13286,Jadarian Price,RB,234.3337671074783,2026 rookie draft pick 5
-11,13287,Jeremiyah Love,RB,446.9488534809533,2026 rookie draft pick 1
-11,13346,Denzel Boston,WR,157.02122734864324,2026 rookie draft pick 13
+11,11557,Joe Milton,QB,98.78087294980448,2026 W10 transaction
+11,11631,Brian Thomas Jr.,WR,42.43937446287865,2024 rookie draft pick 12
+11,11647,Kimani Vidal,RB,50.81564547827743,2026 W6 trade
+11,12469,Dylan Sampson,RB,130.90717734161657,2025 W12 transaction
+11,13286,Jadarian Price,RB,234.3285685059409,2026 rookie draft pick 5
+11,13287,Jeremiyah Love,RB,456.8487994918704,2026 rookie draft pick 1
+11,13346,Denzel Boston,WR,153.79388514515875,2026 rookie draft pick 13
 11,2020,Cairo Santos,K,0,2025 W10 transaction
-11,3214,Hunter Henry,TE,21.80440636447829,2025 W1 trade
-11,3271,Tyler Higbee,TE,14.119594549459146,2026 W5 transaction
+11,3214,Hunter Henry,TE,21.887793650253272,2025 W1 trade
+11,3271,Tyler Higbee,TE,14.115705403766746,2026 W5 transaction
 11,4039,Cooper Kupp,WR,5.49398995487076,2026 W7 transaction
-11,4881,Lamar Jackson,QB,257.3964086991683,initial draft pick 9
-11,6819,Michael Pittman Jr.,WR,13.274538067576849,initial draft pick 40
-11,7526,Jaylen Waddle,WR,36.93443904281517,initial draft pick 33
-11,7611,Rhamondre Stevenson,RB,100.42864299692268,initial draft pick 105
-11,8148,Jameson Williams,WR,116.30069538411644,initial draft pick 112
-11,8155,Breece Hall,RB,249.08003613644095,initial draft pick 16
-11,9484,Tucker Kraft,TE,183.0858536203411,initial draft pick 177
-11,9493,Puka Nacua,WR,256.0095716767795,2026 W6 trade
+11,4881,Lamar Jackson,QB,259.9082964340117,initial draft pick 9
+11,6819,Michael Pittman Jr.,WR,13.264229124588734,initial draft pick 40
+11,7526,Jaylen Waddle,WR,30.411120668828456,initial draft pick 33
+11,7611,Rhamondre Stevenson,RB,95.2235816774658,initial draft pick 105
+11,8148,Jameson Williams,WR,116.35376597542056,initial draft pick 112
+11,8155,Breece Hall,RB,249.08483852629155,initial draft pick 16
+11,9484,Tucker Kraft,TE,157.38896495971406,initial draft pick 177
+11,9493,Puka Nacua,WR,256.57897254067433,2026 W6 trade
 11,JAX,Jacksonville Jaguars,DST,0,2026 W5 transaction
 11,LAR,Los Angeles Rams,DST,0,2025 W1 transaction
-12,10229,Rashee Rice,WR,111.51394258748844,initial draft pick 42
-12,10859,Sam LaPorta,TE,183.25933748690005,initial draft pick 7
-12,11581,MarShawn Lloyd,RB,44.81760603997767,2026 W3 trade
+12,10229,Rashee Rice,WR,111.15094859639365,initial draft pick 42
+12,10859,Sam LaPorta,TE,183.4511373497133,initial draft pick 7
+12,11581,MarShawn Lloyd,RB,44.796852683437706,2026 W3 trade
 12,11583,Jonathon Brooks,RB,108.44661018299392,2024 rookie draft pick 10
-12,11628,Marvin Harrison Jr.,WR,49.68359304535363,2026 W3 trade
-12,12506,Harold Fannin,TE,241.94847965611464,2025 rookie draft pick 33
-12,12509,Tre Harris,WR,41.62199874986797,2026 W1 transaction
+12,11628,Marvin Harrison Jr.,WR,51.61676230989038,2026 W3 trade
+12,12506,Harold Fannin,TE,237.470823948522,2025 rookie draft pick 33
+12,12509,Tre Harris,WR,41.46422450307007,2026 W1 transaction
 12,12529,TreVeyon Henderson,RB,126.0767714288803,2025 rookie draft pick 9
-12,12545,Tyler Shough,QB,184.1126578861622,2025 rookie draft pick 21
-12,13305,Mike Washington Jr.,RB,129.73201232380916,2026 rookie draft pick 30
-12,13394,Josh Cameron,WR,48.8413250531827,2026 rookie draft pick 6
-12,13401,Michael Trigg,TE,21.790859368667615,2026 rookie draft pick 18
-12,2449,Stefon Diggs,WR,17.29952481697347,2025 W1 trade
-12,3198,Derrick Henry,RB,100.84144448248136,initial draft pick 90
+12,12545,Tyler Shough,QB,179.73082431783027,2025 rookie draft pick 21
+12,13305,Mike Washington Jr.,RB,130.41881091078628,2026 rookie draft pick 30
+12,13394,Josh Cameron,WR,48.696332775204056,2026 rookie draft pick 6
+12,13401,Michael Trigg,TE,22.00428736568548,2026 rookie draft pick 18
+12,2449,Stefon Diggs,WR,16.248186306118974,2025 W1 trade
+12,3198,Derrick Henry,RB,100.53257854336252,initial draft pick 90
 12,4227,Harrison Butker,K,0,2025 W1 transaction
-12,4866,Saquon Barkley,RB,117.01408559992063,initial draft pick 31
-12,4892,Baker Mayfield,QB,118.36057593943542,initial draft pick 79
-12,4981,Calvin Ridley,WR,2.63779107796583,initial draft pick 103
+12,4866,Saquon Barkley,RB,116.5614213529363,initial draft pick 31
+12,4892,Baker Mayfield,QB,121.52252126745287,initial draft pick 79
+12,4981,Calvin Ridley,WR,2.633758637391045,initial draft pick 103
 12,5850,Josh Jacobs,RB,84.3177473317909,initial draft pick 55
-12,6804,Jordan Love,QB,264.1872301370107,initial draft pick 18
-12,8126,Wan'Dale Robinson,WR,35.6079209631915,initial draft pick 162
-12,8137,George Pickens,WR,171.43329085647298,initial draft pick 66
-12,8180,Jalen Nailor,WR,12.431986884591169,2026 W1 transaction
+12,6804,Jordan Love,QB,257.55548477881064,initial draft pick 18
+12,8126,Wan'Dale Robinson,WR,34.277743900188064,initial draft pick 162
+12,8137,George Pickens,WR,171.9065602167048,initial draft pick 66
+12,8180,Jalen Nailor,WR,12.381105407649594,2026 W1 transaction
 12,PIT,Pittsburgh Steelers,DST,0,2024 W2 transaction
-1,NA,2027 1R Draft Pick,ElatedBroncosFan,165.28225198538678,2026 W8 trade
-1,NA,2027 1R Draft Pick,caskinner,155.785495816879,2026 W8 trade
-1,NA,2027 1R Draft Pick,SFOControl,229.63687224191997,2025 W3 trade
-3,NA,2027 1R Draft Pick,lukestip,158.90785140401007,own pick
-5,NA,2027 1R Draft Pick,ngernenz,303.7853384018184,own pick
-5,NA,2027 1R Draft Pick,akondratieff,350.755688875377,2026 W1 trade
-5,NA,2027 1R Draft Pick,obiwanginobiIi,193.67951895677183,2026 W3 trade
-5,NA,2027 1R Draft Pick,joeburrowmvp,174.2683056190625,2025 W11 trade
-6,NA,2027 1R Draft Pick,jzeigboi,179.85649301011344,own pick
-8,NA,2027 1R Draft Pick,TheJandyStock,274.3000752787766,2024 W9 trade
-9,NA,2027 1R Draft Pick,Arvs,213.69745858247543,2026 W11 trade
-10,NA,2027 1R Draft Pick,Gretsch0401,252.69070754694937,own pick
-1,NA,2027 2R Draft Pick,ElatedBroncosFan,90.27282222535018,2026 W1 trade
-2,NA,2027 2R Draft Pick,SFOControl,110.1432944877531,own pick
-3,NA,2027 2R Draft Pick,lukestip,87.63283552392669,own pick
-4,NA,2027 2R Draft Pick,caskinner,86.87915524652276,own pick
-4,NA,2027 2R Draft Pick,joeburrowmvp,93.29057950010866,2026 W11 trade
-5,NA,2027 2R Draft Pick,ngernenz,127.04902516252524,own pick
-5,NA,2027 2R Draft Pick,obiwanginobiIi,98.4469456782713,2026 W2 trade
-10,NA,2027 2R Draft Pick,Gretsch0401,119.3919400076998,own pick
-11,NA,2027 2R Draft Pick,akondratieff,136.06780381560364,own pick
-12,NA,2027 2R Draft Pick,TheJandyStock,124.4186287063983,own pick
-12,NA,2027 2R Draft Pick,Arvs,107.91981887656507,2026 W3 trade
-12,NA,2027 2R Draft Pick,jzeigboi,95.15521979655183,2026 W3 trade
-2,NA,2027 3R Draft Pick,SFOControl,72.44834824668244,own pick
-3,NA,2027 3R Draft Pick,lukestip,65.71419860808699,own pick
-4,NA,2027 3R Draft Pick,caskinner,66.07718285461627,own pick
-6,NA,2027 3R Draft Pick,jzeigboi,67.44576339432878,own pick
-6,NA,2027 3R Draft Pick,ElatedBroncosFan,66.50244992534897,2025 W4 trade
-6,NA,2027 3R Draft Pick,ngernenz,77.63407355912881,2026 W7 trade
-7,NA,2027 3R Draft Pick,Arvs,70.32995275385174,2024 W11 trade
-7,NA,2027 3R Draft Pick,joeburrowmvp,66.89037748856029,2026 W1 trade
-9,NA,2027 3R Draft Pick,obiwanginobiIi,68.05940785197137,2026 W1 trade
-10,NA,2027 3R Draft Pick,Gretsch0401,75.4146384277956,own pick
-11,NA,2027 3R Draft Pick,akondratieff,79.807540944806,own pick
-12,NA,2027 3R Draft Pick,TheJandyStock,76.80821161556872,own pick
-3,NA,2028 1R Draft Pick,lukestip,192.3444218534676,own pick
-4,NA,2028 1R Draft Pick,caskinner,180.1730259546292,own pick
-5,NA,2028 1R Draft Pick,ElatedBroncosFan,193.15817449373927,2025 W8 trade
-7,NA,2028 1R Draft Pick,akondratieff,224.9333767077761,2026 W6 trade
-7,NA,2028 1R Draft Pick,Arvs,218.83824631425364,2025 W11 trade
-7,NA,2028 1R Draft Pick,ngernenz,221.25105814745817,2025 W8 trade
-7,NA,2028 1R Draft Pick,SFOControl,242.85333902275175,2025 W3 trade
-8,NA,2028 1R Draft Pick,obiwanginobiIi,204.36063111963196,own pick
-9,NA,2028 1R Draft Pick,jzeigboi,183.69051006315487,2026 W11 trade
-9,NA,2028 1R Draft Pick,joeburrowmvp,194.83088832037168,2026 W1 trade
-10,NA,2028 1R Draft Pick,Gretsch0401,235.6080183696694,own pick
-12,NA,2028 1R Draft Pick,TheJandyStock,227.97206446665976,own pick
-1,NA,2028 2R Draft Pick,joeburrowmvp,96.90088799709198,own pick
-2,NA,2028 2R Draft Pick,SFOControl,109.89657758271882,own pick
-3,NA,2028 2R Draft Pick,lukestip,96.1543674061896,own pick
-4,NA,2028 2R Draft Pick,caskinner,92.45546273411226,own pick
-5,NA,2028 2R Draft Pick,ngernenz,104.43425312958364,own pick
-5,NA,2028 2R Draft Pick,Arvs,103.69903054539049,2026 W7 trade
-5,NA,2028 2R Draft Pick,ElatedBroncosFan,96.4154884450558,2025 W11 trade
-6,NA,2028 2R Draft Pick,jzeigboi,93.58452690219912,own pick
-8,NA,2028 2R Draft Pick,TheJandyStock,106.15015594407276,2025 W1 trade
-10,NA,2028 2R Draft Pick,Gretsch0401,108.192709462776,own pick
-11,NA,2028 2R Draft Pick,akondratieff,105.29329829447714,own pick
-12,NA,2028 2R Draft Pick,obiwanginobiIi,99.6579071322451,2025 W1 trade
-1,NA,2028 3R Draft Pick,joeburrowmvp,66.30543351984275,own pick
-2,NA,2028 3R Draft Pick,SFOControl,70.15067875569281,own pick
-3,NA,2028 3R Draft Pick,lukestip,66.10112607039177,own pick
-4,NA,2028 3R Draft Pick,caskinner,65.0896416542972,own pick
-5,NA,2028 3R Draft Pick,ngernenz,68.49480066566097,own pick
-5,NA,2028 3R Draft Pick,ElatedBroncosFan,66.16863806173903,2025 W11 trade
-6,NA,2028 3R Draft Pick,jzeigboi,65.37329567887942,own pick
-6,NA,2028 3R Draft Pick,TheJandyStock,69.01158619679714,2025 W11 trade
-9,NA,2028 3R Draft Pick,Arvs,68.28181507866707,own pick
-10,NA,2028 3R Draft Pick,Gretsch0401,69.6366114407371,own pick
-11,NA,2028 3R Draft Pick,akondratieff,68.7707891197938,own pick
-12,NA,2028 3R Draft Pick,obiwanginobiIi,67.09112214470959,2025 W1 trade
-2,NA,2029 1R Draft Pick,SFOControl,240.7827313274886,own pick
-3,NA,2029 1R Draft Pick,lukestip,188.74165321102143,own pick
-4,NA,2029 1R Draft Pick,caskinner,178.3692060928556,own pick
-5,NA,2029 1R Draft Pick,ngernenz,194.3406952643184,own pick
-6,NA,2029 1R Draft Pick,jzeigboi,182.7310109801611,own pick
-7,NA,2029 1R Draft Pick,ElatedBroncosFan,176.84237456344755,own pick
-7,NA,2029 1R Draft Pick,akondratieff,217.49989011405984,2026 W6 trade
-7,NA,2029 1R Draft Pick,joeburrowmvp,194.3591226943597,2026 W1 trade
-8,NA,2029 1R Draft Pick,obiwanginobiIi,188.68150420396591,own pick
-9,NA,2029 1R Draft Pick,Arvs,202.59949351100283,own pick
-10,NA,2029 1R Draft Pick,Gretsch0401,215.86507528852945,own pick
-12,NA,2029 1R Draft Pick,TheJandyStock,213.20030984067455,own pick
-1,NA,2029 2R Draft Pick,joeburrowmvp,94.69084432031644,own pick
-2,NA,2029 2R Draft Pick,SFOControl,106.81010080923508,own pick
-3,NA,2029 2R Draft Pick,lukestip,93.08655573145204,own pick
-4,NA,2029 2R Draft Pick,caskinner,89.97941286047282,own pick
-5,NA,2029 2R Draft Pick,ngernenz,94.86943006013443,own pick
-6,NA,2029 2R Draft Pick,jzeigboi,91.357419450833,own pick
-7,NA,2029 2R Draft Pick,akondratieff,101.007385233404,2026 W6 trade
-8,NA,2029 2R Draft Pick,obiwanginobiIi,93.08198669538322,own pick
-9,NA,2029 2R Draft Pick,Arvs,97.05228948472,own pick
-10,NA,2029 2R Draft Pick,Gretsch0401,100.66960412631369,own pick
-11,NA,2029 2R Draft Pick,ElatedBroncosFan,89.61249862078022,2026 W6 trade
-12,NA,2029 2R Draft Pick,TheJandyStock,99.975404904072093,own pick
-1,NA,2029 3R Draft Pick,obiwanginobiIi,63.30075406927724,2026 W1 trade
-2,NA,2029 3R Draft Pick,SFOControl,67.37859083178098,own pick
-3,NA,2029 3R Draft Pick,lukestip,63.301757744021565,own pick
-4,NA,2029 3R Draft Pick,joeburrowmvp,63.75975910104524,2026 W1 trade
-5,NA,2029 3R Draft Pick,ngernenz,63.76841158629149,own pick
-6,NA,2029 3R Draft Pick,caskinner,62.42359448403118,2026 W1 trade
-7,NA,2029 3R Draft Pick,ElatedBroncosFan,62.313887151112816,own pick
-8,NA,2029 3R Draft Pick,jzeigboi,62.8095874384719,2026 W1 trade
-9,NA,2029 3R Draft Pick,Arvs,64.44374928055701,own pick
-10,NA,2029 3R Draft Pick,Gretsch0401,65.51906363786672,own pick
-11,NA,2029 3R Draft Pick,akondratieff,65.62740241903366,own pick
-12,NA,2029 3R Draft Pick,TheJandyStock,65.30520372435834,own pick
+1,NA,2027 1R Draft Pick,ElatedBroncosFan,170.2734636655034,2026 W8 trade
+1,NA,2027 1R Draft Pick,caskinner,155.81333176364132,2026 W8 trade
+1,NA,2027 1R Draft Pick,SFOControl,229.63687224192,2025 W3 trade
+3,NA,2027 1R Draft Pick,lukestip,159.0642962224485,own pick
+5,NA,2027 1R Draft Pick,ngernenz,303.7853384018185,own pick
+5,NA,2027 1R Draft Pick,akondratieff,350.7556888753771,2026 W1 trade
+5,NA,2027 1R Draft Pick,obiwanginobiIi,187.8640490202034,2026 W3 trade
+5,NA,2027 1R Draft Pick,joeburrowmvp,177.46476371201422,2025 W11 trade
+6,NA,2027 1R Draft Pick,jzeigboi,177.3000124084129,own pick
+8,NA,2027 1R Draft Pick,TheJandyStock,274.30007527877666,2024 W9 trade
+9,NA,2027 1R Draft Pick,Arvs,213.69745858247552,2026 W11 trade
+10,NA,2027 1R Draft Pick,Gretsch0401,252.6907075469494,own pick
+1,NA,2027 2R Draft Pick,ElatedBroncosFan,91.9923018553914,2026 W1 trade
+2,NA,2027 2R Draft Pick,SFOControl,110.14329448775312,own pick
+3,NA,2027 2R Draft Pick,lukestip,87.70597490895703,own pick
+4,NA,2027 2R Draft Pick,caskinner,86.88465038614471,own pick
+4,NA,2027 2R Draft Pick,joeburrowmvp,94.15186249907538,2026 W11 trade
+5,NA,2027 2R Draft Pick,ngernenz,127.04902516252528,own pick
+5,NA,2027 2R Draft Pick,obiwanginobiIi,96.85575411713292,2026 W2 trade
+10,NA,2027 2R Draft Pick,Gretsch0401,119.39194000769982,own pick
+11,NA,2027 2R Draft Pick,akondratieff,136.06780381560367,own pick
+12,NA,2027 2R Draft Pick,TheJandyStock,124.41862870639832,own pick
+12,NA,2027 2R Draft Pick,Arvs,107.9198188765651,2026 W3 trade
+12,NA,2027 2R Draft Pick,jzeigboi,94.08701420403004,2026 W3 trade
+2,NA,2027 3R Draft Pick,SFOControl,72.44834824668246,own pick
+3,NA,2027 3R Draft Pick,lukestip,65.74357823296658,own pick
+4,NA,2027 3R Draft Pick,caskinner,66.07240458950879,own pick
+6,NA,2027 3R Draft Pick,jzeigboi,67.19997470828616,own pick
+6,NA,2027 3R Draft Pick,ElatedBroncosFan,66.80163866178938,2025 W4 trade
+6,NA,2027 3R Draft Pick,ngernenz,77.63407355912882,2026 W7 trade
+7,NA,2027 3R Draft Pick,Arvs,70.32995275385176,2024 W11 trade
+7,NA,2027 3R Draft Pick,joeburrowmvp,67.21452790286774,2026 W1 trade
+9,NA,2027 3R Draft Pick,obiwanginobiIi,67.65725602749406,2026 W1 trade
+10,NA,2027 3R Draft Pick,Gretsch0401,75.41463842779561,own pick
+11,NA,2027 3R Draft Pick,akondratieff,79.80754094480601,own pick
+12,NA,2027 3R Draft Pick,TheJandyStock,76.80821161556874,own pick
+3,NA,2028 1R Draft Pick,lukestip,192.21429467300135,own pick
+4,NA,2028 1R Draft Pick,caskinner,179.64015387938736,own pick
+5,NA,2028 1R Draft Pick,ElatedBroncosFan,190.90482403776448,2025 W8 trade
+7,NA,2028 1R Draft Pick,akondratieff,226.11271764677477,2026 W6 trade
+7,NA,2028 1R Draft Pick,Arvs,218.41846969102087,2025 W11 trade
+7,NA,2028 1R Draft Pick,ngernenz,227.82520432814877,2025 W8 trade
+7,NA,2028 1R Draft Pick,SFOControl,241.37242333348635,2025 W3 trade
+8,NA,2028 1R Draft Pick,obiwanginobiIi,203.76786188541325,own pick
+9,NA,2028 1R Draft Pick,jzeigboi,183.9619597049078,2026 W11 trade
+9,NA,2028 1R Draft Pick,joeburrowmvp,193.5698408632068,2026 W1 trade
+10,NA,2028 1R Draft Pick,Gretsch0401,234.2190790158444,own pick
+12,NA,2028 1R Draft Pick,TheJandyStock,228.00692577460728,own pick
+1,NA,2028 2R Draft Pick,joeburrowmvp,96.54473576403724,own pick
+2,NA,2028 2R Draft Pick,SFOControl,109.52397749486347,own pick
+3,NA,2028 2R Draft Pick,lukestip,96.12285350780736,own pick
+4,NA,2028 2R Draft Pick,caskinner,92.31049300440914,own pick
+5,NA,2028 2R Draft Pick,ngernenz,106.20121336330178,own pick
+5,NA,2028 2R Draft Pick,Arvs,103.5858132602466,2026 W7 trade
+5,NA,2028 2R Draft Pick,ElatedBroncosFan,95.77315179915438,2025 W11 trade
+6,NA,2028 2R Draft Pick,jzeigboi,93.67625845237116,own pick
+8,NA,2028 2R Draft Pick,TheJandyStock,106.16210315676662,2025 W1 trade
+10,NA,2028 2R Draft Pick,Gretsch0401,107.83070017743036,own pick
+11,NA,2028 2R Draft Pick,akondratieff,105.6071041915687,own pick
+12,NA,2028 2R Draft Pick,obiwanginobiIi,99.496261403956,2025 W1 trade
+1,NA,2028 3R Draft Pick,joeburrowmvp,66.19764971938675,own pick
+2,NA,2028 3R Draft Pick,SFOControl,70.04105539160312,own pick
+3,NA,2028 3R Draft Pick,lukestip,66.08868374722036,own pick
+4,NA,2028 3R Draft Pick,caskinner,65.04584136086348,own pick
+5,NA,2028 3R Draft Pick,ngernenz,69.02705690556954,own pick
+5,NA,2028 3R Draft Pick,ElatedBroncosFan,65.9845753729919,2025 W11 trade
+6,NA,2028 3R Draft Pick,jzeigboi,65.39258592517017,own pick
+6,NA,2028 3R Draft Pick,TheJandyStock,69.01724552926926,2025 W11 trade
+9,NA,2028 3R Draft Pick,Arvs,68.24743782682185,own pick
+10,NA,2028 3R Draft Pick,Gretsch0401,69.52812901953088,own pick
+11,NA,2028 3R Draft Pick,akondratieff,68.86171557100357,own pick
+12,NA,2028 3R Draft Pick,obiwanginobiIi,67.0435620177778,2025 W1 trade
+2,NA,2029 1R Draft Pick,SFOControl,239.82212117542016,own pick
+3,NA,2029 1R Draft Pick,lukestip,188.49665719408577,own pick
+4,NA,2029 1R Draft Pick,caskinner,177.9870087149092,own pick
+5,NA,2029 1R Draft Pick,ngernenz,198.42378029808705,own pick
+6,NA,2029 1R Draft Pick,jzeigboi,183.1162863939233,own pick
+7,NA,2029 1R Draft Pick,ElatedBroncosFan,175.07922306785733,own pick
+7,NA,2029 1R Draft Pick,akondratieff,218.4199510993665,2026 W6 trade
+7,NA,2029 1R Draft Pick,joeburrowmvp,193.2217810054954,2026 W1 trade
+8,NA,2029 1R Draft Pick,obiwanginobiIi,188.59078996997897,own pick
+9,NA,2029 1R Draft Pick,Arvs,202.44851297801435,own pick
+10,NA,2029 1R Draft Pick,Gretsch0401,215.11346689630815,own pick
+12,NA,2029 1R Draft Pick,TheJandyStock,213.2934882984388,own pick
+1,NA,2029 2R Draft Pick,joeburrowmvp,94.3619210482453,own pick
+2,NA,2029 2R Draft Pick,SFOControl,106.56816188280176,own pick
+3,NA,2029 2R Draft Pick,lukestip,93.00983584302683,own pick
+4,NA,2029 2R Draft Pick,caskinner,89.8681434681001,own pick
+5,NA,2029 2R Draft Pick,ngernenz,96.04601450068682,own pick
+6,NA,2029 2R Draft Pick,jzeigboi,91.47953533109556,own pick
+7,NA,2029 2R Draft Pick,akondratieff,101.24886301305692,2026 W6 trade
+8,NA,2029 2R Draft Pick,obiwanginobiIi,93.05435454795948,own pick
+9,NA,2029 2R Draft Pick,Arvs,97.00750601635372,own pick
+10,NA,2029 2R Draft Pick,Gretsch0401,100.46115210934344,own pick
+11,NA,2029 2R Draft Pick,ElatedBroncosFan,89.08764179184676,2026 W6 trade
+12,NA,2029 2R Draft Pick,TheJandyStock,99.99980274460036,own pick
+1,NA,2029 3R Draft Pick,obiwanginobiIi,63.2936356862512,2026 W1 trade
+2,NA,2029 3R Draft Pick,SFOControl,67.30738321086619,own pick
+3,NA,2029 3R Draft Pick,lukestip,63.27856152198596,own pick
+4,NA,2029 3R Draft Pick,joeburrowmvp,63.66569561911064,2026 W1 trade
+5,NA,2029 3R Draft Pick,ngernenz,64.1128073562958,own pick
+6,NA,2029 3R Draft Pick,caskinner,62.38988262368494,2026 W1 trade
+7,NA,2029 3R Draft Pick,ElatedBroncosFan,62.16478331195442,own pick
+8,NA,2029 3R Draft Pick,jzeigboi,62.8402003995205,2026 W1 trade
+9,NA,2029 3R Draft Pick,Arvs,64.42839873876363,own pick
+10,NA,2029 3R Draft Pick,Gretsch0401,65.45826926582545,own pick
+11,NA,2029 3R Draft Pick,akondratieff,65.70065763453496,own pick
+12,NA,2029 3R Draft Pick,TheJandyStock,65.31148609905443,own pick

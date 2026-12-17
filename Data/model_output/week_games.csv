@@ -1,1 +1,5 @@
-season,week,game,a,b,model_a_win,elo_a_win,a_win
+season,week,game,a,b,counts,round,round_order,model_a_win,elo_a_win,a_win
+2026,15,1,1,6,TRUE,First Round,3,0.48143,0.5190976085680818,0.5002638042840409
+2026,15,2,8,7,TRUE,First Round,3,0.40552,0.36973282251370626,0.38762641125685315
+2026,15,3,2,10,FALSE,Toilet Bowl: Round 1,9,0.534242,0.47921942632041137,0.5067307131602057
+2026,15,4,9,12,FALSE,Toilet Bowl: Round 1,9,0.496018,0.7195905078107452,0.6078042539053726

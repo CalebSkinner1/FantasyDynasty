@@ -1,1 +1,9 @@
-season,week,game,side,team,opponent,win,model_win,elo_win,playoffs_now,playoffs_win,playoffs_loss,champion_now,champion_win,champion_loss,pick_now,pick_win,pick_loss,stakes
+season,week,game,side,round,counts,team,opponent,win,model_win,elo_win,playoffs_now,playoffs_win,playoffs_loss,champion_now,champion_win,champion_loss,pick_now,pick_win,pick_loss,stakes
+2026,15,1,a,First Round,TRUE,joeburrowmvp,jzeigboi,50,48.1,51.9,100,100,100,12.5,25,0,9,10.3,7.6,37.9
+2026,15,1,b,First Round,TRUE,jzeigboi,joeburrowmvp,50,51.9,48.1,100,100,100,13,26,0,9,10.3,7.6,37.9
+2026,15,2,a,First Round,TRUE,obiwanginobiIi,ElatedBroncosFan,38.8,40.6,37,100,100,100,6.1,15.8,0,8.2,10,7,32.1
+2026,15,2,b,First Round,TRUE,ElatedBroncosFan,obiwanginobiIi,61.2,59.4,63,100,100,100,14.9,24.3,0,9.5,10.5,8,32.1
+2026,15,3,a,Toilet Bowl: Round 1,FALSE,SFOControl,Gretsch0401,50.7,53.4,47.9,0,0,0,0,0,0,5,5,5,0
+2026,15,3,b,Toilet Bowl: Round 1,FALSE,Gretsch0401,SFOControl,49.3,46.6,52.1,0,0,0,0,0,0,4,4,4,0
+2026,15,4,a,Toilet Bowl: Round 1,FALSE,Arvs,TheJandyStock,60.8,49.6,72,0,0,0,0,0,0,6,6,6,0
+2026,15,4,b,Toilet Bowl: Round 1,FALSE,TheJandyStock,Arvs,39.2,50.4,28,0,0,0,0,0,0,3,3,3,0
