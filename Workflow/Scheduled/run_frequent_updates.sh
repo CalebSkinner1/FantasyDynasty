@@ -1,11 +1,15 @@
 #!/bin/bash
 # Runs Workflow/Frequent Updates.R and logs it. launchd starts this every day at 10:00
 # (see com.fantasydynasty.frequent-updates.plist and install_schedule.sh in this folder).
-# Nothing is committed or pushed to GitHub; review the changes yourself.
+# After a successful run (which ends with the app deployed), everything in the project is
+# committed as "updated app <month>/<day>" (e.g. "updated app 12/17") and pushed to GitHub.
+# A failed run commits nothing, so its partial output can be looked at first. Workflow/logs
+# and the app bundle aren't tracked (.gitignore).
 #
 # Output:
-#   Workflow/logs/frequent_updates_<date>.log   full output of the run
+#   Workflow/logs/frequent_updates_<date>.log   full output of the run, then the git steps
 #   Workflow/logs/last_run.txt                  status of the latest run (success/failed)
+#                                               and what git did
 
 set -u
 
@@ -82,17 +86,39 @@ else
   MESSAGE="Frequent Updates failed (exit $CODE). Check the log."
 fi
 
+# commit and push (only after a successful run). GIT_TERMINAL_PROMPT=0: if GitHub asks
+# for a password, the push fails instead of waiting for an answer nobody will type.
+COMMIT_TITLE="updated app $(date +%m/%d | sed 's|^0||; s|/0|/|')"
+GIT_RESULT="skipped (the update failed)"
+if [ "$CODE" -eq 0 ]; then
+  echo "== git: $COMMIT_TITLE" >> "$LOG"
+  if ! git add -A >> "$LOG" 2>&1; then
+    GIT_RESULT="failed at git add (see the log)"
+  elif git diff --cached --quiet; then
+    GIT_RESULT="nothing to commit"
+  elif ! git commit -q -m "$COMMIT_TITLE" >> "$LOG" 2>&1; then
+    GIT_RESULT="failed at git commit (see the log)"
+  elif ! GIT_TERMINAL_PROMPT=0 git push -q origin HEAD >> "$LOG" 2>&1; then
+    GIT_RESULT="committed \"$COMMIT_TITLE\" but the push failed (see the log)"
+    MESSAGE="$MESSAGE The commit wasn't pushed to GitHub."
+  else
+    GIT_RESULT="committed and pushed \"$COMMIT_TITLE\""
+  fi
+  echo "git: $GIT_RESULT" >> "$LOG"
+fi
+
 {
   printf "status: %s\n" "$RESULT"
   if [ -n "$REASON" ]; then
     printf "reason: %s\n" "$REASON"
   fi
   printf "exit code: %s\n" "$CODE"
+  printf "git: %s\n" "$GIT_RESULT"
   printf "started: %s\n" "$START"
   printf "finished: %s\n" "$END"
   printf "log: %s\n" "$LOG"
   printf "\nlast lines of the log:\n"
-  tail -n 15 "$LOG"
+  tail -n 17 "$LOG"
 } > "$STATUS"
 
 echo "Frequent Updates $RESULT at $END" >> "$LOG"

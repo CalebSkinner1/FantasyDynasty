@@ -105,7 +105,9 @@ app_data <- list(
   # current matchups
   current_matchups = read_saved(
     "current_matchups.csv",
-    col_types = cols(side = "c", team = "c", opponent = "c", .default = "d")
+    col_types = cols(
+      side = "c", round = "c", counts = "l", team = "c", opponent = "c", .default = "d"
+    )
   ),
   matchup_scenarios = read_saved(
     "matchup_scenarios.csv",
@@ -177,8 +179,8 @@ app_data$home_trade <- app_data$trade_grades_time |>
     by = join_by(trade_id)
   )
 
-# this week's game with the most at stake (current_matchups is in that order, see
-# Current Matchups.R; none when no regular-season week is left)
+# this week's game with the most at stake, or in the playoffs the first in bracket order
+# (current_matchups is in that order, see Current Matchups.R; none when no week is left)
 app_data$home_matchup <- app_data$current_matchups |>
   filter(game == first(game))
 

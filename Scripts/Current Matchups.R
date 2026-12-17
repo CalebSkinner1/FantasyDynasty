@@ -4,8 +4,14 @@
 # with a loss; and how the season finishes after each combination of the week's results
 # (the page's Playoff Machine). From
 # Modeling/Future Standings.R's simulations of this week (week_games.csv,
-# week_scenarios.csv), so it runs after it. Both tables are empty when no regular-season
-# week is left.
+# week_scenarios.csv), so it runs after it. Both tables are empty when no week is left
+# (after the championship and in the offseason).
+#
+# In the playoffs each game has a round (First Round, Semifinal, Championship, 3rd Place
+# Game, ...), and only winners bracket games count (counts): the 3rd and 5th place games
+# and the toilet bowl change no team's standing or draft slot, so their teams' odds with a
+# win or a loss are their odds now. The games are shown in bracket order (round_order)
+# instead of by stakes.
 #
 # The chance to win is the blend of the Future Standings model and Elo (Win Probability
 # Blend.R). Each combination of this week's results (a scenario) carries a weight so the
@@ -24,9 +30,10 @@
 # Each swing is divided by its total over this week's games, so a game's stakes are its
 # weighted share of the week's: the stakes of the week's games add to 100.
 #   current_matchups.csv    one row per team: season, week, game, side (a or b; scenario bit
-#                           j is 1 when side a won game j + 1), team, opponent, win (the
-#                           blended chance shown), model_win and elo_win (its two parts),
-#                           playoffs_now, playoffs_win, playoffs_loss, champion_now,
+#                           j is 1 when side a won game j + 1, for a game that counts),
+#                           round (NA in the regular season), counts, team, opponent, win
+#                           (the blended chance shown), model_win and elo_win (its two
+#                           parts), playoffs_now, playoffs_win, playoffs_loss, champion_now,
 #                           champion_win, champion_loss (percents), pick_now, pick_win,
 #                           pick_loss (expected draft slot in each round, 1 = first),
 #                           stakes
@@ -42,8 +49,9 @@ users <- read_csv(here("Shiny/Saved Files/users.csv"), show_col_types = FALSE) |
   select(roster_id, team = display_name)
 week_games <- read_csv(
   here("Data/model_output/week_games.csv"),
-  col_types = cols(.default = col_double())
+  col_types = cols(counts = col_logical(), round = col_character(), .default = col_double())
 )
+playoffs_week <- any(!is.na(week_games$round))
 week_scenarios <- read_csv(
   here("Data/model_output/week_scenarios.csv"),
   col_types = cols(weight = col_double(), .default = col_integer())
@@ -85,13 +93,13 @@ stakes_weights <- c(champion = 0.5, playoffs = 0.3, pick = 0.2)
 sides <- bind_rows(
   week_games |>
     transmute(
-      season, week, game, side = "a", roster_id = a, opponent_id = b,
-      win = a_win, model_win = model_a_win, elo_win = elo_a_win
+      season, week, game, round, round_order, counts, side = "a", roster_id = a,
+      opponent_id = b, win = a_win, model_win = model_a_win, elo_win = elo_a_win
     ),
   week_games |>
     transmute(
-      season, week, game, side = "b", roster_id = b, opponent_id = a,
-      win = 1 - a_win, model_win = 1 - model_a_win, elo_win = 1 - elo_a_win
+      season, week, game, round, round_order, counts, side = "b", roster_id = b,
+      opponent_id = a, win = 1 - a_win, model_win = 1 - model_a_win, elo_win = 1 - elo_a_win
     )
 ) |>
   left_join(users, by = join_by(roster_id)) |>
@@ -101,7 +109,9 @@ sides <- bind_rows(
 # weighted share of simulations in which the team made the playoffs and won the
 # championship, and its expected draft slot and pick value: in all of them, in those it
 # won its game, and in those it lost. A scenario's bit for the game says whether side a
-# won. The draft goes in reverse order of the final finish (the champion picks last).
+# won. The draft goes in reverse order of the final finish (the champion picks last). For a
+# game that doesn't count, every scenario counts as a win, so its odds with a win are its
+# odds now, and with a loss (no simulations) are set to them below.
 
 team_won <- function(scenario, game, side) {
   a_won <- bitwAnd(scenario, 2L^(game - 1)) > 0
@@ -109,9 +119,9 @@ team_won <- function(scenario, game, side) {
 }
 
 playoff_odds <- week_scenarios |>
-  inner_join(sides |> select(team, game, side), by = join_by(team)) |>
+  inner_join(sides |> select(team, game, side, counts), by = join_by(team)) |>
   mutate(
-    won = team_won(scenario, game, side),
+    won = !counts | team_won(scenario, game, side),
     playoffs = finish <= playoff_teams,
     champion = finish == 1,
     slot = n_teams + 1 - finish,
@@ -130,8 +140,16 @@ playoff_odds <- week_scenarios |>
     pick_loss = sum((mass * slot)[!won]) / sum(mass[!won]),
     value_win = sum((mass * value)[won]) / sum(mass[won]),
     value_loss = sum((mass * value)[!won]) / sum(mass[!won]),
+    counts = first(counts),
     .by = team
-  )
+  ) |>
+  mutate(
+    playoffs_loss = if_else(counts, playoffs_loss, playoffs_now),
+    champion_loss = if_else(counts, champion_loss, champion_now),
+    pick_loss = if_else(counts, pick_loss, pick_now),
+    value_loss = if_else(counts, value_loss, value_win)
+  ) |>
+  select(-counts)
 
 # a share of the week's total (none when nothing is at stake anywhere)
 share <- function(x) if (sum(x) > 0) x / sum(x) else 0 * x
@@ -164,6 +182,9 @@ current_matchups <- sides |>
     week,
     game,
     side,
+    round,
+    round_order,
+    counts,
     team,
     opponent,
     # a result no simulation had (0 / 0) is left blank
@@ -177,8 +198,15 @@ current_matchups <- sides |>
     across(c(pick_now, pick_win, pick_loss), \(x) if_else(is.nan(x), NA, round(x, 1)))
   ) |>
   left_join(stakes, by = join_by(game)) |>
-  # games with the most at stake first
-  arrange(desc(stakes), game, side)
+  # games with the most at stake first; in the playoffs, in bracket order
+  arrange(
+    if (playoffs_week) round_order else -stakes,
+    if (playoffs_week) game else 0,
+    desc(stakes),
+    game,
+    side
+  ) |>
+  select(-round_order)
 
 # dfs to save -------------------------------------------------------------
 

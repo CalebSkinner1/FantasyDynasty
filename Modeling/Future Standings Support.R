@@ -281,8 +281,10 @@ sample_team_va <- function(values, owners, num_teams, n_top = 12) {
 # season simulation --------------------------------------------------------
 
 # plays the unplayed games of one season; returns final rank and bye by roster_id, and
-# with watch_week, whether team a won each regular-season game that week (in schedule order)
-simulate_season <- function(schedule, team_va, base, sigma, weeks, fmt, watch_week = NULL) {
+# with watch (the week's games: week, a, b, counts; see this_week_games()), whether team a
+# won each game that counts (a_won) and each that doesn't (other_a_won, a playoff game
+# that changes no standing, played on its own)
+simulate_season <- function(schedule, team_va, base, sigma, weeks, fmt, watch = NULL) {
   n <- fmt$num_teams
   mu <- base + team_va / weeks
 
@@ -302,18 +304,25 @@ simulate_season <- function(schedule, team_va, base, sigma, weeks, fmt, watch_we
   # seeds: wins, then points for (Sleeper's default tiebreaker)
   seed <- order(-wins, -points_for)
 
-  # playoffs: realized result if the game has been played, otherwise simulated
+  # playoffs: realized result if the game has been played, otherwise simulated. Each
+  # game's winner is kept (bracket) for the watched games.
   playoffs <- schedule$playoffs
+  bracket <- matrix(0L, 0, 4, dimnames = list(NULL, c("week", "t1", "t2", "winner")))
   play <- function(t1, t2, wk) {
     i <- which(
       playoffs$week == wk &
         ((playoffs$a == t1 & playoffs$b == t2) | (playoffs$a == t2 & playoffs$b == t1))
     )
-    if (length(i) > 0) {
+    winner <- if (length(i) > 0) {
       i <- i[1]
-      return(if (playoffs$a_points[i] >= playoffs$b_points[i]) playoffs$a[i] else playoffs$b[i])
+      if (playoffs$a_points[i] >= playoffs$b_points[i]) playoffs$a[i] else playoffs$b[i]
+    } else if (rnorm(1, mu[t1], sigma) > rnorm(1, mu[t2], sigma)) {
+      t1
+    } else {
+      t2
     }
-    if (rnorm(1, mu[t1], sigma) > rnorm(1, mu[t2], sigma)) t1 else t2
+    bracket <<- rbind(bracket, c(wk, t1, t2, winner))
+    winner
   }
   other <- function(winner, t1, t2) if (winner == t1) t2 else t1
 
@@ -327,18 +336,41 @@ simulate_season <- function(schedule, team_va, base, sigma, weeks, fmt, watch_we
   champion <- play(w1, w2, wk[3])
   runner_up <- other(champion, w1, w2)
 
-  # final order: champion, runner-up, then everyone else by regular-season record
-  # (the league places the 3rd place game, 5th place game, and losers bracket by record,
-  # so those games don't change the standings or the draft order)
-  final_order <- c(champion, runner_up, setdiff(seed, c(champion, runner_up)))
+  # final order (and the next draft's, in reverse): the champion, the runner-up, the
+  # semifinal losers, the first-round losers, each pair by regular-season record (seed),
+  # then the teams that missed the playoffs by record. Only the winners bracket counts: the
+  # 3rd place game, the 5th place game, and the toilet bowl change nothing.
+  by_seed <- function(teams) teams[order(match(teams, seed))]
+  semifinal_losers <- by_seed(c(other(w1, seed[1], w45), other(w2, seed[2], w36)))
+  first_round_losers <- by_seed(c(other(w36, seed[3], seed[6]), other(w45, seed[4], seed[5])))
+  final_order <- c(
+    champion, runner_up, semifinal_losers, first_round_losers,
+    seed[-seq_len(fmt$playoff_teams)]
+  )
 
   rank <- integer(n)
   rank[final_order] <- seq_len(n)
   bye <- logical(n)
   bye[seed[1:2]] <- TRUE
   out <- list(rank = rank, bye = bye)
-  if (!is.null(watch_week)) {
-    out$a_won <- (a_points > b_points)[reg$week == watch_week]
+  if (!is.null(watch)) {
+    counted <- watch[watch$counts, ]
+    others <- watch[!watch$counts, ]
+    if (watch$week[1] < fmt$playoff_week_start) {
+      # every game of a regular-season week counts, in schedule order
+      out$a_won <- (a_points > b_points)[reg$week == watch$week[1]]
+    } else {
+      out$a_won <- vapply(seq_len(nrow(counted)), \(j) {
+        i <- which(
+          bracket[, "week"] == counted$week[j] &
+            ((bracket[, "t1"] == counted$a[j] & bracket[, "t2"] == counted$b[j]) |
+              (bracket[, "t1"] == counted$b[j] & bracket[, "t2"] == counted$a[j]))
+        )
+        length(i) > 0 && bracket[i[1], "winner"] == counted$a[j]
+      }, logical(1))
+    }
+    out$other_a_won <- rnorm(nrow(others), mu[others$a], sigma) >
+      rnorm(nrow(others), mu[others$b], sigma)
   }
   out
 }
@@ -371,7 +403,7 @@ simulate_future <- function(inputs) {
       model$sigma,
       model$weeks,
       fmt,
-      watch_week = if (i == 1) inputs$watch_week
+      watch = if (i == 1) inputs$watch
     )
     orders[[as.character(seasons[i] + 1)]] <- draft_order_from_rank(results[[i]]$rank, fmt)
   }
@@ -481,17 +513,19 @@ standings_inputs <- function(date, state, sims, league, n_years, n_top) {
 # offseason), simulated n_sims times as the league stood at the end of date: its odds
 # (more precise than future_standings_at()'s, which Future Standings.R keeps for the later
 # seasons) and, for the Current Matchups page, the week being played and how the season
-# finishes after each combination of that week's results. The week is the first
-# regular-season week not finished by date; there is none in the playoffs or the
-# offseason. The simulations run in chunks that each return counts, so memory stays small.
-# A scenario numbers a combination of results: bit j (from 0) is 1 when team a won game
-# j + 1 (with no week, there is one scenario, 0). Returns the counts, which
-# first_season_results() turns into odds (optionally reweighting this week's results,
-# scenario_weights()):
+# finishes after each combination of that week's results. The week is the first week not
+# finished by date, regular season or playoffs (see this_week_games()); there is none after
+# the championship or in the offseason. The simulations run in chunks that each return counts,
+# so memory stays small. A scenario numbers a combination of the results that count (every
+# regular-season game; in the playoffs, the winners bracket games but the 3rd and 5th place
+# games): bit j (from 0) is 1 when team a won game j + 1 (with no week, there is one
+# scenario, 0). The other playoff games change no standing, so they are only won or lost
+# (model_a_win). Returns the counts, which first_season_results() turns into odds
+# (optionally reweighting this week's results, scenario_weights()):
 #   season   the season simulated
 #   n_sims   the number of simulations
-#   games    season, week, game, a, b (roster_ids), model_a_win (share of simulations a
-#            won); NULL with no week
+#   games    this_week_games()'s, with model_a_win (share of simulations a won); NULL with no
+#            week
 #   tally    simulations by scenario, team (roster_id), and final rank
 #   byes     simulations by scenario and team with a first-round bye
 first_season_at <- function(
@@ -507,17 +541,13 @@ first_season_at <- function(
   inputs <- standings_inputs(date, state, sims, league, n_years = 1, n_top = n_top)
   season <- inputs$seasons[1]
   n_teams <- inputs$fmt$num_teams
-  reg <- inputs$schedules[[1]]$regular
 
-  has_week <- season %in% league$matchups_table$season && !all(reg$played)
-  games <- NULL
-  if (has_week) {
-    inputs$watch_week <- min(reg$week[!reg$played])
-    games <- reg |>
-      filter(week == inputs$watch_week) |>
-      transmute(season = season, week, game = row_number(), a, b)
+  games <- this_week_games(inputs$schedules[[1]], league, season, inputs$fmt)
+  if (!is.null(games)) {
+    inputs$watch <- games |> select(week, a, b, counts)
   }
-  n_games <- NROW(games)
+  n_games <- sum(games$counts)
+  n_others <- NROW(games) - n_games
 
   sizes <- diff(c(seq(0, n_sims, by = chunk), n_sims)) |> discard(\(x) x == 0)
   counts <- future_map(
@@ -525,6 +555,7 @@ first_season_at <- function(
     \(size) {
       tally <- array(0L, c(2^n_games, n_teams, n_teams))
       byes <- matrix(0L, 2^n_games, n_teams)
+      other_wins <- numeric(n_others)
       teams <- seq_len(n_teams)
       for (i in seq_len(size)) {
         result <- simulate_future(inputs)[[1]]
@@ -532,8 +563,11 @@ first_season_at <- function(
         cells <- cbind(scenario, teams, result$rank)
         tally[cells] <- tally[cells] + 1L
         byes[scenario, ] <- byes[scenario, ] + result$bye
+        if (n_others > 0) {
+          other_wins <- other_wins + result$other_a_won
+        }
       }
-      list(tally = tally, byes = byes)
+      list(tally = tally, byes = byes, other_wins = other_wins)
     },
     .options = furrr_options(seed = seed)
   )
@@ -545,10 +579,124 @@ first_season_at <- function(
     tally = map(counts, "tally") |> reduce(`+`),
     byes = map(counts, "byes") |> reduce(`+`)
   )
-  if (has_week) {
-    first$games$model_a_win <- game_shares(first, rep(1, 2^n_games))
+  if (!is.null(games)) {
+    first$games$model_a_win <- NA_real_
+    first$games$model_a_win[games$counts] <- game_shares(first, rep(1, 2^n_games))
+    first$games$model_a_win[!games$counts] <- (map(counts, "other_wins") |> reduce(`+`)) / n_sims
   }
   first
+}
+
+# this week's games for first_season_at(): the first week of the season not finished by
+# date (none in the offseason, or once the championship is played), one row per game:
+#   season, week, game (the games that count first; their number j sets scenario bit j - 1)
+#   a, b         roster_ids: in the winners bracket, a is the bracket's first team (t1)
+#   counts       whether the result can change a team's final standing: every
+#                regular-season game; in the playoffs only winners bracket games (not the
+#                3rd and 5th place games), since the toilet bowl changes nothing either
+#   round        the playoff game's name (NA in the regular season): First Round,
+#                Semifinal, Championship, 3rd Place Game, 5th Place Game, and in the toilet
+#                bowl (bracket_round_name())
+#   round_order  the order the Current Matchups page shows the games in during the playoffs
+this_week_games <- function(schedule, league, season, fmt) {
+  if (!season %in% league$matchups_table$season) {
+    return(NULL)
+  }
+  reg <- schedule$regular
+  if (!all(reg$played)) {
+    week <- min(reg$week[!reg$played])
+    return(
+      reg |>
+        filter(week == !!week) |>
+        transmute(
+          season = season, week, game = row_number(), a, b,
+          counts = TRUE, round = NA_character_, round_order = 0
+        )
+    )
+  }
+
+  # the playoffs: the first playoff week without results whose games are set
+  left <- setdiff(seq(fmt$playoff_week_start, fmt$last_week), unique(schedule$playoffs$week))
+  if (length(left) == 0) {
+    return(NULL)
+  }
+  week <- min(left)
+  games <- league$matchups_table |>
+    filter(season == !!season, week == !!week, roster_id < opponent_id) |>
+    transmute(season, week, a = as.integer(roster_id), b = as.integer(opponent_id))
+  if (nrow(games) == 0) {
+    return(NULL)
+  }
+
+  winners <- league$brackets[[as.character(season)]]
+  round_number <- week - fmt$playoff_week_start + 1
+  bracket <- if (is.null(winners)) {
+    tibble(t1 = integer(), t2 = integer(), p = integer())
+  } else {
+    winners |>
+      filter(r == round_number, !is.na(t1), !is.na(t2)) |>
+      transmute(t1 = as.integer(t1), t2 = as.integer(t2), p = as.integer(p))
+  }
+
+  pair <- \(x, y) paste(pmin(x, y), pmax(x, y))
+  games |>
+    # the bracket's first team (t1) as team a
+    mutate(
+      swap = paste(b, a) %in% paste(bracket$t1, bracket$t2),
+      first = if_else(swap, b, a),
+      b = if_else(swap, a, b),
+      a = first
+    ) |>
+    left_join(bracket, by = join_by(a == t1, b == t2)) |>
+    mutate(
+      in_bracket = pair(a, b) %in% pair(bracket$t1, bracket$t2),
+      round = if_else(
+        in_bracket,
+        bracket_round_name(round_number, p),
+        toilet_bowl_name(league$matchups_table, season, week, a, b, round_number)
+      ),
+      counts = in_bracket & (is.na(p) | p == 1)
+    ) |>
+    mutate(round_order = match(
+      str_remove(round, ":.*"),
+      c("Championship", "Semifinal", "First Round", "3rd Place Game", "5th Place Game",
+        "7th Place Game", "9th Place Game", "Toilet Bowl Final", "Toilet Bowl")
+    )) |>
+    arrange(desc(counts), round_order, a) |>
+    transmute(season, week, game = row_number(), a, b, counts, round, round_order)
+}
+
+# a winners bracket game's name, from its round and the place it is for (p: 1 the
+# championship, 3 and 5 the 3rd and 5th place games, NA the others)
+bracket_round_name <- function(round_number, p) {
+  case_when(
+    p %in% 1 ~ "Championship",
+    p %in% 3 ~ "3rd Place Game",
+    p %in% 5 ~ "5th Place Game",
+    round_number == 1 ~ "First Round",
+    .default = "Semifinal"
+  )
+}
+
+# a toilet bowl game's name, from the two teams' toilet bowl results the week before
+# (matchups_table): the losers advance toward the Toilet Bowl Final, and two teams that
+# both won the week before play for 7th place (the second week) or 9th (the third). In the
+# first week: Round 1. The names describe the games only; none changes a standing.
+toilet_bowl_name <- function(matchups_table, season, week, a, b, round_number) {
+  last_week <- matchups_table |>
+    filter(season == !!season, week == !!week - 1, round == "loser's bracket") |>
+    transmute(roster_id, won = points > opp_points)
+  result_of <- \(team) last_week$won[match(team, last_week$roster_id)]
+  won_a <- result_of(a)
+  won_b <- result_of(b)
+  case_when(
+    round_number == 1 ~ "Toilet Bowl: Round 1",
+    won_a %in% TRUE & won_b %in% TRUE & round_number == 2 ~ "7th Place Game",
+    won_a %in% TRUE & won_b %in% TRUE ~ "9th Place Game",
+    won_a %in% FALSE & won_b %in% FALSE & round_number == 3 ~ "Toilet Bowl Final",
+    round_number == 2 ~ "Toilet Bowl: Semifinal",
+    .default = "Toilet Bowl"
+  )
 }
 
 # simulations in each scenario (each simulation has one final rank for team 1)
@@ -556,9 +704,9 @@ scenario_counts <- function(first) {
   apply(first$tally[, 1, , drop = FALSE], 1, sum)
 }
 
-# which scenarios have team a winning each game: a scenario by game matrix
+# which scenarios have team a winning each game that counts: a scenario by game matrix
 scenario_bits <- function(first) {
-  n_games <- NROW(first$games)
+  n_games <- sum(first$games$counts)
   vapply(
     seq_len(n_games),
     \(j) bitwAnd(seq_len(2^n_games) - 1L, 2L^(j - 1)) > 0,
@@ -633,7 +781,8 @@ first_season_results <- function(first, weights = NULL) {
   }
 
   games <- first$games
-  games$a_win <- game_shares(first, weights)
+  games$a_win <- games$model_a_win
+  games$a_win[games$counts] <- game_shares(first, weights)
 
   cells <- which(first$tally > 0, arr.ind = TRUE)
   scenarios <- tibble(
@@ -707,6 +856,18 @@ standings_league <- function(first_season) {
     show_col_types = FALSE
   )
 
+  # the winners brackets (Scraping.R), by season, for naming this week's playoff games
+  bracket_files <- list.files(
+    here("Data/raw/sleeper"),
+    pattern = "^winners_bracket_\\d{4}\\.rds$",
+    full.names = TRUE
+  )
+  brackets <- map(bracket_files, \(path) {
+    bracket <- readRDS(path)
+    as_tibble(bracket$data %||% bracket)
+  }) |>
+    set_names(str_extract(basename(bracket_files), "\\d{4}"))
+
   fmt <- league_format_for(first_season)
   list(
     fmt = fmt,
@@ -714,7 +875,8 @@ standings_league <- function(first_season) {
     rookie = rookie_matrices(rookie_draft_values),
     matchups_table = matchups_table,
     va = va,
-    season_dates = season_dates
+    season_dates = season_dates,
+    brackets = brackets
   )
 }
 

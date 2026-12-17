@@ -113,9 +113,10 @@ team_link <- function(team) {
   tags$a(class = "team-link", href = "#", `data-id` = team, team)
 }
 
-# one game (its two rows of current_matchups): each team's chance to win (the blend of the
-# Future Standings model and Elo: the numbers and the bar, in the teams' colors) and its
-# playoff odds, championship odds, and expected draft pick with a win, now, and with a loss
+# one game (its two rows of current_matchups): in the playoffs its round, then each team's
+# chance to win (the blend of the Future Standings model and Elo: the numbers and the bar,
+# in the teams' colors) and its championship odds, playoff odds (regular season only), and
+# expected draft pick with a win, now, and with a loss
 matchup_card <- function(game) {
   ta <- game[game$side == "a", ]
   tb <- game[game$side == "b", ]
@@ -141,6 +142,7 @@ matchup_card <- function(game) {
 
   div(
     class = "matchup-card",
+    if (!is.na(ta$round)) div(class = "matchup-round", ta$round),
     div(
       class = "matchup-teams",
       div(team_link(ta$team), span(class = "matchup-pct", pct(ta$win))),
@@ -169,7 +171,8 @@ matchup_card <- function(game) {
       )),
       tags$tbody(
         odds_rows("Championship odds", "champion", pct_or_dash),
-        odds_rows("Playoff odds", "playoffs", pct_or_dash),
+        # the playoff field is set once the playoffs start
+        if (is.na(ta$round)) odds_rows("Playoff odds", "playoffs", pct_or_dash),
         odds_rows("Expected draft slot", "pick", pick_or_dash)
       )
     )
@@ -194,6 +197,12 @@ whatif_picker <- function(game) {
     )
   )
 }
+
+# Current Matchups: whether this week is a playoff week (its games have rounds), and the
+# games the Playoff Machine offers, those that count (in the playoffs, the winners bracket
+# games but the 3rd and 5th place games; see Scripts/Current Matchups.R)
+matchups_playoffs <- any(!is.na(current_matchups$round))
+whatif_games <- unique(current_matchups$game[current_matchups$counts %||% TRUE])
 
 ui <- dashboardPage(
   title = "Baylor Seniors Dynasty League",
@@ -377,6 +386,7 @@ ui <- dashboardPage(
           overflow: hidden;
           margin: 0.35rem 0 0.6rem;
         }
+        .matchup-round { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #00a65a; margin-bottom: 0.35rem; }
         table.matchup-odds { width: 100%; font-size: 0.85rem; }
         table.matchup-odds th { font-weight: 600; color: #6c757d; text-align: right; }
         table.matchup-odds td { text-align: right; padding-top: 0.15rem; }
@@ -479,7 +489,11 @@ ui <- dashboardPage(
           # draft pick value; Current Matchups.R), and each team's chance to win
           if (nrow(home_matchup) > 0) {
             home_tile(
-              str_c("Matchup of the Week"),
+              if (is.na(home_matchup$round[1])) {
+                "Matchup of the Week"
+              } else {
+                str_c("Playoffs: ", home_matchup$round[1])
+              },
               str_c(home_matchup$team[1], " vs. ", home_matchup$team[2]),
               tagList(
                 str_c(
@@ -1308,8 +1322,9 @@ ui <- dashboardPage(
           ),
           p(
             "Each team's chance (%) of every final position, with teams in order of their average
-            finish. 1st is the champion and 2nd the runner-up; everyone else is ordered by
-            regular-season record, which also sets the next draft's order. Darker cells are more likely."
+            finish. 1st is the champion and 2nd the runner-up, then the semifinal losers and the
+            first-round losers (each pair by regular-season record), then everyone else by record.
+            This order, reversed, is the next draft's order. Darker cells are more likely."
           ),
           DTOutput("finish_odds")
         )
@@ -1389,7 +1404,7 @@ ui <- dashboardPage(
           panel(
             title = "No Games This Week",
             p(
-              "There are no regular-season games left this season. Future Standings has the
+              "There are no games left this season. Future Standings has the
               championship odds, and the matchups return with Week 1."
             )
           )
@@ -1399,12 +1414,21 @@ ui <- dashboardPage(
               title = str_c(
                 "Week ",
                 current_matchups$week[1],
-                " Matchups"
+                if (matchups_playoffs) " Playoff Matchups" else " Matchups"
               ),
               p(
-                "This week's games, ordered by league impact on championship odds (50%), playoff odds (30%), and the
+                if (matchups_playoffs) {
+                  "This week's playoff games, in bracket order. Only the winners bracket changes the
+                  final standings and the next draft order: the first-round losers pick 7th and 8th
+                  and the semifinal losers 9th and 10th, each pair by regular-season record. The 3rd
+                  and 5th place games and the toilet bowl change nothing, so their teams' odds don't
+                  move. Win probabilities integrate the Future Standings and Elo models. The odds and
+                  draft slots are derived from "
+                } else {
+                  "This week's games, ordered by league impact on championship odds (50%), playoff odds (30%), and the
                 value of the draft position (20%). Win probabilities integrate the Future
-                Standings and Elo models. The odds and draft slots are derived from ",
+                Standings and Elo models. The odds and draft slots are derived from "
+                },
                 format(
                   sum(matchup_scenarios$n) / nrow(users),
                   big.mark = ",",
@@ -1422,11 +1446,15 @@ ui <- dashboardPage(
             panel(
               title = "Playoff Machine",
               p(
-                "Pick winners for this week's games to see how the season may finish."
+                "Pick winners for this week's games to see how the season may finish.",
+                if (matchups_playoffs) {
+                  " The 3rd and 5th place games and the toilet bowl change no team's finish, so they
+                  aren't here."
+                }
               ),
               div(
                 class = "whatif-grid",
-                map(unique(current_matchups$game), \(g) {
+                map(whatif_games, \(g) {
                   whatif_picker(current_matchups[current_matchups$game == g, ])
                 })
               ),
@@ -2926,7 +2954,7 @@ server <- function(input, output, session) {
   # the simulations matching the Playoff Machine picks (each simulation has a row per team)
   whatif_scenarios <- reactive({
     keep <- rep(TRUE, nrow(matchup_scenarios))
-    for (g in unique(current_matchups$game)) {
+    for (g in whatif_games) {
       pick <- input[[str_c("whatif_", g)]]
       if (is.null(pick) || pick == "either") {
         next
@@ -2985,7 +3013,7 @@ server <- function(input, output, session) {
   })
 
   observeEvent(input$whatif_clear, {
-    for (g in unique(current_matchups$game)) {
+    for (g in whatif_games) {
       updateRadioButtons(session, str_c("whatif_", g), selected = "either")
     }
   })

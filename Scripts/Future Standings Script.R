@@ -68,7 +68,9 @@ n1_pick_odds <- final_standings_odds |>
   odds_table()
 
 # chance of every final position (the Future Standings page's grid): finish 1 is the
-# champion, then the runner-up, then everyone else by regular-season record
+# champion, then the runner-up, the semifinal losers, and the first-round losers (each pair
+# by regular-season record), then the teams that missed the playoffs by record, the
+# reverse of the next draft's order (Future Standings Support.R's simulate_season())
 finish_odds <- final_standings_odds |>
   filter(type == "rank") |>
   complete(season, team, result = seq_len(num_teams), fill = list(perc = 0)) |>

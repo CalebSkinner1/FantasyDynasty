@@ -82,8 +82,9 @@ plan(multisession, workers = max(1, parallelly::availableCores(omit = 1)))
 # first_season_at()'s (the later seasons still follow each simulation's first season, for
 # its draft order). This week's games are won at the blended chance shown in the app (w *
 # this model + (1 - w) * Elo): the first season's simulations are reweighted to match
-# (scenario_weights()), so its odds follow; later weeks use this model alone, since Elo
-# isn't known for them.
+# (scenario_weights(), over the games that count; in the playoffs the others change no
+# standing), so its odds follow; later weeks use this model alone, since Elo isn't known
+# for them.
 
 today_state <- list(roster = current_roster, picks = future_draft_picks)
 
@@ -116,7 +117,7 @@ this_week <- NULL
 weights <- NULL
 if (!is.null(first_counts$games)) {
   this_week <- blend_games(first_counts$games, weekly_elo, blend_w)
-  weights <- scenario_weights(first_counts, this_week$blend_a_win)
+  weights <- scenario_weights(first_counts, this_week$blend_a_win[this_week$counts])
 }
 first_season <- first_season_results(first_counts, weights)
 
@@ -128,22 +129,28 @@ final_standings_odds <- bind_rows(
 write_csv(final_standings_odds, here("Data/model_output/final_standings_odds.csv"))
 
 # This week -----------------------------------------------------------------
-# the week being played and how the first season finishes after each combination of its
-# results (see first_season_at()). Written empty when no regular-season week is left (the
-# playoffs and the offseason), and the Current Matchups page says so.
-#   week_games.csv      season, week, game, a, b (roster_ids), and the chance team a wins:
-#                       model_a_win (this model), elo_a_win, a_win (the blend shown)
+# the week being played, regular season or playoffs, and how the first season finishes
+# after each combination of its results that count (see first_season_at()). Written empty
+# when no week is left (after the championship and in the offseason), and the Current
+# Matchups page says so.
+#   week_games.csv      season, week, game, a, b (roster_ids), counts, round, round_order
+#                       (this_week_games()), and the chance team a wins: model_a_win (this
+#                       model), elo_a_win, a_win (the blend shown)
 #   week_scenarios.csv  scenario, roster_id, finish, n (simulations), weight (the
 #                       scenario's, so the weighted simulations follow a_win)
 
 week_games <- if (is.null(this_week)) {
   tibble(
     season = double(), week = double(), game = integer(), a = integer(), b = integer(),
+    counts = logical(), round = character(), round_order = double(),
     model_a_win = double(), elo_a_win = double(), a_win = double()
   )
 } else {
   this_week |>
-    transmute(season, week, game, a, b, model_a_win, elo_a_win, a_win = blend_a_win)
+    transmute(
+      season, week, game, a, b, counts, round, round_order,
+      model_a_win, elo_a_win, a_win = blend_a_win
+    )
 }
 write_csv(week_games, here("Data/model_output/week_games.csv"))
 write_csv(
