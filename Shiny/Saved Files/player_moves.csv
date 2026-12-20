@@ -588,6 +588,7 @@ player_id,date,label,tab,target_id
 12773,2026-12-03,Dropped by SFOControl (2026 W13 transaction),transaction,1225
 12775,2025-11-28,Added by Arvs (2025 W13 transaction),transaction,838
 12775,2025-11-30,Dropped by Arvs (2025 W13 transaction),transaction,837
+12787,2026-12-17,Added by SFOControl (2026 W15 transaction),transaction,1243
 13079,2025-12-28,Added by jzeigboi (2025 W17 transaction),transaction,882
 13079,2026-03-05,Dropped by jzeigboi (2026 W1 transaction),transaction,998
 13150,2026-10-09,Added by ElatedBroncosFan (2026 W5 transaction),transaction,1068
@@ -687,6 +688,7 @@ player_id,date,label,tab,target_id
 1479,2026-08-18,Added by jzeigboi (2026 W1 transaction),transaction,916
 1479,2026-11-24,Dropped by jzeigboi (2026 W11 transaction),transaction,1192
 1479,2026-12-10,Added by Arvs (2026 W14 transaction),transaction,1236
+1479,2026-12-20,Dropped by Arvs (2026 W15 transaction),transaction,1242
 167,2025-09-11,Added by SFOControl (2025 W2 transaction),transaction,599
 167,2025-10-01,Dropped by SFOControl (2025 W5 transaction),transaction,663
 1689,2025-05-21,Dropped by joeburrowmvp (2025 W1 transaction),transaction,522
@@ -896,6 +898,7 @@ player_id,date,label,tab,target_id
 4066,2025-12-03,Added by akondratieff (2025 W14 transaction),transaction,854
 4066,2026-10-13,Dropped by akondratieff (2026 W5 transaction),transaction,1062
 4066,2026-11-25,Added by Arvs (2026 W12 transaction),transaction,1218
+4066,2026-12-20,Dropped by Arvs (2026 W15 transaction),transaction,1241
 4068,2024-11-03,Dropped by lukestip (2024 W9 transaction),transaction,251
 4080,2024-05-31,Dropped by joeburrowmvp (2024 W1 transaction),transaction,51
 4082,2024-10-31,Dropped by lukestip (2024 W9 transaction),transaction,262
@@ -1146,6 +1149,7 @@ player_id,date,label,tab,target_id
 5995,2026-11-15,Added by lukestip (2026 W10 transaction),transaction,1167
 5995,2026-11-22,Dropped by lukestip (2026 W11 transaction),transaction,1194
 5995,2026-11-25,Added by Arvs (2026 W12 transaction),transaction,1217
+5995,2026-12-20,Dropped by Arvs (2026 W15 transaction),transaction,1240
 6011,2024-09-07,Added by joeburrowmvp (2024 W1 transaction),transaction,7
 6011,2024-09-16,Traded from joeburrowmvp to jzeigboi (2024 W2 trade),trade,5
 6011,2024-10-21,Dropped by jzeigboi (2024 W7 transaction),transaction,187
@@ -1276,7 +1280,7 @@ player_id,date,label,tab,target_id
 7002,2025-09-18,Traded from ElatedBroncosFan to SFOControl (2025 W3 trade),trade,34
 7021,2025-09-15,Dropped by ElatedBroncosFan (2025 W2 transaction),transaction,591
 7021,2025-09-26,Added by ElatedBroncosFan (2025 W4 transaction),transaction,633
-7021,2026-12-16,Dropped by ElatedBroncosFan (2026 W15 transaction),transaction,1240
+7021,2026-12-16,Dropped by ElatedBroncosFan (2026 W15 transaction),transaction,1244
 7042,2024-12-09,Dropped by akondratieff (2024 W14 transaction),transaction,367
 7042,2024-12-18,Added by SFOControl (2024 W16 transaction),transaction,420
 7049,2024-09-18,Added by Arvs (2024 W3 transaction),transaction,105
@@ -1452,6 +1456,7 @@ player_id,date,label,tab,target_id
 8122,2025-10-28,Added by ElatedBroncosFan (2025 W8 transaction),transaction,712
 8122,2025-11-06,Dropped by ElatedBroncosFan (2025 W10 transaction),transaction,766
 8122,2025-11-19,Added by SFOControl (2025 W12 transaction),transaction,831
+8122,2026-12-17,Dropped by SFOControl (2026 W15 transaction),transaction,1243
 8123,2025-10-06,Added by jzeigboi (2025 W5 transaction),transaction,646
 8123,2025-10-18,Dropped by jzeigboi (2025 W7 transaction),transaction,701
 8125,2024-10-30,Added by Arvs (2024 W9 transaction),transaction,267
@@ -1723,7 +1728,7 @@ player_id,date,label,tab,target_id
 9506,2025-11-05,Dropped by joeburrowmvp (2025 W10 transaction),transaction,770
 9506,2025-11-12,Added by lukestip (2025 W11 transaction),transaction,804
 9506,2026-09-23,Dropped by lukestip (2026 W3 transaction),transaction,1043
-9506,2026-12-16,Added by ElatedBroncosFan (2026 W15 transaction),transaction,1240
+9506,2026-12-16,Added by ElatedBroncosFan (2026 W15 transaction),transaction,1244
 9508,2026-11-10,Dropped by caskinner (2026 W9 transaction),transaction,1136
 9509,2026-07-07,Traded from ElatedBroncosFan to joeburrowmvp (2026 W1 trade),trade,58
 9511,2024-10-19,Dropped by obiwanginobiIi (2024 W7 transaction),transaction,193
