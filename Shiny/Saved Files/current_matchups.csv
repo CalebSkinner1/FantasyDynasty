@@ -1,9 +1,9 @@
 season,week,game,side,round,counts,team,opponent,win,model_win,elo_win,playoffs_now,playoffs_win,playoffs_loss,champion_now,champion_win,champion_loss,pick_now,pick_win,pick_loss,stakes
-2026,15,1,a,First Round,TRUE,joeburrowmvp,jzeigboi,49.8,47.8,51.9,100,100,100,12.4,25,0,9,10.3,7.6,37.9
-2026,15,1,b,First Round,TRUE,jzeigboi,joeburrowmvp,50.2,52.2,48.1,100,100,100,13.2,26.3,0,9,10.4,7.6,37.9
-2026,15,2,a,First Round,TRUE,obiwanginobiIi,ElatedBroncosFan,39.2,41.3,37,100,100,100,6.3,16.1,0,8.2,10,7,32.1
-2026,15,2,b,First Round,TRUE,ElatedBroncosFan,obiwanginobiIi,60.8,58.7,63,100,100,100,14.7,24.1,0,9.5,10.5,8,32.1
-2026,15,3,a,Toilet Bowl: Round 1,FALSE,SFOControl,Gretsch0401,50.9,53.9,47.9,0,0,0,0,0,0,5,5,5,0
-2026,15,3,b,Toilet Bowl: Round 1,FALSE,Gretsch0401,SFOControl,49.1,46.1,52.1,0,0,0,0,0,0,4,4,4,0
-2026,15,4,a,Toilet Bowl: Round 1,FALSE,Arvs,TheJandyStock,60.1,48.3,72,0,0,0,0,0,0,6,6,6,0
-2026,15,4,b,Toilet Bowl: Round 1,FALSE,TheJandyStock,Arvs,39.9,51.7,28,0,0,0,0,0,0,3,3,3,0
+2026,15,1,a,First Round,TRUE,joeburrowmvp,jzeigboi,50,48.1,51.9,100,100,100,12.4,24.9,0,9,10.3,7.6,37.8
+2026,15,1,b,First Round,TRUE,jzeigboi,joeburrowmvp,50,51.9,48.1,100,100,100,13,26,0,9,10.3,7.6,37.8
+2026,15,2,a,First Round,TRUE,obiwanginobiIi,ElatedBroncosFan,39.2,41.5,37,100,100,100,6.4,16.2,0,8.2,10,7,32.2
+2026,15,2,b,First Round,TRUE,ElatedBroncosFan,obiwanginobiIi,60.8,58.5,63,100,100,100,14.6,24.1,0,9.5,10.5,8,32.2
+2026,15,3,a,Toilet Bowl: Round 1,FALSE,SFOControl,Gretsch0401,50.9,53.8,47.9,0,0,0,0,0,0,5,5,5,0
+2026,15,3,b,Toilet Bowl: Round 1,FALSE,Gretsch0401,SFOControl,49.1,46.2,52.1,0,0,0,0,0,0,4,4,4,0
+2026,15,4,a,Toilet Bowl: Round 1,FALSE,Arvs,TheJandyStock,60,48.1,72,0,0,0,0,0,0,6,6,6,0
+2026,15,4,b,Toilet Bowl: Round 1,FALSE,TheJandyStock,Arvs,40,51.9,28,0,0,0,0,0,0,3,3,3,0
