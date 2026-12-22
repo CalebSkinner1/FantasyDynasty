@@ -809,12 +809,13 @@ team_bio <- function(enter_team) {
 # Draft Grades ------------------------------------------------------------
 
 # best picks- lol we vastly undervalued rookie picks
-best_picks <- function(enter_draft, shiny) {
+best_picks <- function(enter_draft, shiny, enter_team = "All teams") {
   enter_draft <- if_else(enter_draft == "All", " ", enter_draft)
 
   df <- picks_df |>
     filter(str_detect(draft, enter_draft)) |>
     left_join(users, by = join_by(roster_id)) |>
+    filter(enter_team == "All teams" | display_name == enter_team) |>
     select(
       display_name,
       pick_no,
@@ -853,12 +854,13 @@ best_picks <- function(enter_draft, shiny) {
 }
 
 # worst picks - some massive first round busts
-worst_picks <- function(enter_draft, shiny) {
+worst_picks <- function(enter_draft, shiny, enter_team = "All teams") {
   enter_draft <- if_else(enter_draft == "All", " ", enter_draft)
 
   df <- picks_df |>
     filter(str_detect(draft, enter_draft)) |>
     left_join(users, by = join_by(roster_id)) |>
+    filter(enter_team == "All teams" | display_name == enter_team) |>
     select(
       display_name,
       pick_no,
@@ -1756,13 +1758,16 @@ plot_realized_value_time <- function(enter_roster_id, enter_season, n_top = 10) 
     )
 }
 
-# a team's future value by date, stacked by position and picks. Built directly in plotly
-# (not ggplotly, whose stacked areas carry one tooltip per area): hovering anywhere shows
-# every asset's value and the team total on that date.
+# a team's future value by date, stacked by position and picks, with a black dotted line
+# at each rookie draft (rookie_draft_dates). Built directly in plotly (not ggplotly, whose
+# stacked areas carry one tooltip per area): hovering anywhere shows every asset's value
+# and the team total on that date.
 plot_team_value_time <- function(team_value_time, enter_team) {
   df <- team_value_time |>
     filter(team == enter_team)
   shiny::validate(shiny::need(nrow(df) > 0, "No values over time yet (Fantasy Teams.R)."))
+  drafts <- rookie_draft_dates |>
+    filter(between(date, min(df$date), max(df$date)))
 
   chart <- plotly::plot_ly()
   for (a in names(asset_colors)) {
@@ -1796,6 +1801,19 @@ plot_team_value_time <- function(team_value_time, enter_team) {
     ) |>
     plotly::layout(
       font = list(family = font_stack),
+      shapes = map(drafts$date, \(d) {
+        list(
+          type = "line", xref = "x", yref = "paper", x0 = d, x1 = d, y0 = 0, y1 = 1,
+          line = list(color = "black", dash = "dot", width = 1.5)
+        )
+      }),
+      annotations = map2(drafts$date, drafts$season, \(d, s) {
+        list(
+          x = d, y = 1, xref = "x", yref = "paper", text = str_c(s, " rookie draft"),
+          showarrow = FALSE, xanchor = "left", yanchor = "top", xshift = 3,
+          font = list(size = 11, color = "#555555")
+        )
+      }),
       hovermode = "x unified",
       hoverdistance = -1, # the nearest date wherever the mouse is (dates were sparse in 2024)
       xaxis = list(title = "", hoverformat = "%b %e, %Y", showgrid = TRUE, gridcolor = "#ebebeb"),
@@ -2304,4 +2322,27 @@ activity_penalty_table <- function(enter_season, enter_team = "All teams") {
       `Decided Game` = if_else(decided, "Yes", "")
     ) |>
     dt(page = 15)
+}
+
+# Grade filters ------------------------------------------------------------------------
+
+# Trade Grades' table: every trade, or with one team its trades, or with two the trades
+# between them (trade_teams, Build App Data.R)
+trades_with <- function(teams) {
+  if (length(teams) == 0) {
+    return(lopsided_trades)
+  }
+  ids <- trade_teams |>
+    filter(team %in% teams) |>
+    count(trade_id) |>
+    filter(n == length(teams)) |>
+    pull(trade_id)
+  lopsided_trades |>
+    filter(as.character(trade_id) %in% ids)
+}
+
+# Transaction Grades' table: every transaction, or one team's
+transactions_of <- function(enter_team) {
+  top_transactions |>
+    filter(enter_team == "All teams" | team_name == enter_team)
 }

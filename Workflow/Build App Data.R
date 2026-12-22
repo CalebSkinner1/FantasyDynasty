@@ -45,15 +45,25 @@ app_data <- list(
   player_total_value = read_saved("player_total_value.csv", col_types = ids),
   basic_info_df = read_saved("basic_info_df.csv", col_types = ids),
   player_production = read_saved("player_production.csv", col_types = ids),
-  plot_future_value_df = read_saved("plot_future_value_df.csv", col_types = ids) |>
+  plot_future_value_df = read_saved(
+    "plot_future_value_df.csv",
+    col_types = ids
+  ) |>
     mutate(across(c(starts_with("proj_tva_"), expected_tva), \(x) round(x, 1))),
   season_value_added = read_saved("season_value_added.csv", col_types = ids),
   value_added = read_saved("value_added.csv", col_types = ids) |>
-    mutate(across(c(sleeper_points, value_added, projection), \(x) round(x, 2))),
+    mutate(across(c(sleeper_points, value_added, projection), \(x) {
+      round(x, 2)
+    })),
   player_headshot = read_saved("player_headshot.csv", col_types = ids),
   # the smoothed values, which the app's over-time charts show
   future_value_time = read_saved("future_value_time.csv", col_types = ids) |>
-    transmute(name, player_id, future_value = round(future_value_smooth, 1), date),
+    transmute(
+      name,
+      player_id,
+      future_value = round(future_value_smooth, 1),
+      date
+    ),
   player_moves = read_saved(
     "player_moves.csv",
     col_types = cols(player_id = col_character(), target_id = col_character())
@@ -106,7 +116,12 @@ app_data <- list(
   current_matchups = read_saved(
     "current_matchups.csv",
     col_types = cols(
-      side = "c", round = "c", counts = "l", team = "c", opponent = "c", .default = "d"
+      side = "c",
+      round = "c",
+      counts = "l",
+      team = "c",
+      opponent = "c",
+      .default = "d"
     )
   ),
   matchup_scenarios = read_saved(
@@ -138,7 +153,10 @@ app_data$player_headshot <- app_data$player_headshot |>
 
 # player selectors: names shown, player_id returned (names can repeat), by future value
 # (Individual Players.R); Player Rankings starts with the top three
-player_choices <- read_saved("player_choices.csv", col_types = cols(.default = "c"))
+player_choices <- read_saved(
+  "player_choices.csv",
+  col_types = cols(.default = "c")
+)
 app_data$player_choices <- deframe(player_choices)
 app_data$top_players <- head(player_choices$player_id, 3)
 
@@ -151,6 +169,30 @@ app_data$upcoming_season_label <- first(
 
 # the date shown on the home page
 app_data$data_updated_label <- str_squish(format(today(), "%B %e, %Y"))
+
+# the teams in each trade (a trade can have more than two), for Trade Grades' team filter
+app_data$trade_teams <- imap(app_data$total_trade_value, \(trade, id) {
+  tibble(trade_id = id, team = unique(trade$team_name))
+}) |>
+  list_rbind()
+
+# each rookie draft's date (its start), marked on Fantasy Teams' Asset Value over Time
+app_data$rookie_draft_dates <- read_csv(
+  here("Data/derived/drafts.csv"),
+  col_types = cols(draft_id = "c", .default = "?")
+) |>
+  filter(type == "rookie") |>
+  inner_join(
+    read_csv(
+      here("Data/derived/draft_times.csv"),
+      col_types = cols(draft_id = "c", .default = "d")
+    ),
+    by = join_by(draft_id)
+  ) |>
+  transmute(
+    season,
+    date = as_date(as_datetime(start_time / 1000, tz = "America/Chicago"))
+  )
 
 # Home page headlines --------------------------------------------------------------
 # the tiles at the top of the home page. The home page leaves out a tile whose table has
@@ -197,6 +239,9 @@ app_data$home_player <- app_data$player_total_value |>
 saveRDS(app_data, here("Shiny/app_data.rds"))
 
 message(
-  "app data: ", length(app_data), " objects, ",
-  round(file.size(here("Shiny/app_data.rds")) / 1e6, 1), " MB"
+  "app data: ",
+  length(app_data),
+  " objects, ",
+  round(file.size(here("Shiny/app_data.rds")) / 1e6, 1),
+  " MB"
 )

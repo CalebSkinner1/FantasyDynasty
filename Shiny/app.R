@@ -1010,6 +1010,17 @@ ui <- dashboardPage(
           plotlyOutput("draft_grades_time", height = "400px")
         ),
         fluidRow(
+          column(
+            4,
+            selectizeInput(
+              inputId = "draft_team",
+              label = "Select a Team",
+              choices = c("All teams", users$display_name),
+              selected = "All teams"
+            )
+          )
+        ),
+        fluidRow(
           panel(
             width = 6,
             title = uiOutput("best_picks_title", inline = TRUE),
@@ -1045,6 +1056,12 @@ ui <- dashboardPage(
             "The most successful transactions in league history. This is assessed now, not at the time of the transaction.
             A player's later value counts for the team that added him even if he leaves, and transactions that only
             dropped a player aren't listed."
+          ),
+          selectizeInput(
+            inputId = "transaction_team",
+            label = "Select a Team",
+            choices = c("All teams", users$display_name),
+            selected = "All teams"
           ),
           DTOutput("top_transaction"),
           p(
@@ -1094,10 +1111,16 @@ ui <- dashboardPage(
         tabName = "trade",
         h2("Trade Grades"),
         panel(
-          title = "Lopsided Trades",
           p(
-            "The most unfair trades in league history. This is assessed now, not at the time of the trade.
+            "Trade Grades are assessed now, not at the time of the trade.
             A player's value produced after the trade counts for the team that received him, even if he later leaves."
+          ),
+          selectizeInput(
+            inputId = "trade_teams",
+            label = "Select up to Two Teams",
+            choices = users$display_name,
+            multiple = TRUE,
+            options = list(maxItems = 2, placeholder = "All teams")
           ),
           DTOutput("trade_lopsided"),
           p(
@@ -2091,7 +2114,10 @@ server <- function(input, output, session) {
   open_trade <- function(id) {
     selected_trade(id)
     row <- match(id, as.character(lopsided_trades$trade_id))
-    if (!is.na(row)) {
+    if (length(input$trade_teams) > 0) {
+      # all trades again: the table redraws with this trade selected
+      updateSelectizeInput(session, "trade_teams", selected = character(0))
+    } else if (!is.na(row)) {
       dataTableProxy("trade_lopsided") |>
         selectRows(row) |>
         selectPage((row - 1) %/% 5 + 1)
@@ -2120,7 +2146,14 @@ server <- function(input, output, session) {
         } else {
           selected_transaction(target[2])
           row <- match(target[2], as.character(top_transactions$transaction_id))
-          if (!is.na(row)) {
+          if (!identical(input$transaction_team, "All teams")) {
+            # all transactions again: the table redraws with this one selected
+            updateSelectizeInput(
+              session,
+              "transaction_team",
+              selected = "All teams"
+            )
+          } else if (!is.na(row)) {
             dataTableProxy("top_transaction") |>
               selectRows(row) |>
               selectPage((row - 1) %/% 5 + 1)
@@ -2507,26 +2540,46 @@ server <- function(input, output, session) {
   output$best_picks_title <- renderUI({
     #title
     req(input$draft_selection) #require input
-    h3(str_c(str_to_title(input$draft_selection), " Best Picks"))
+    h3(str_c(
+      str_to_title(input$draft_selection),
+      " Best Picks",
+      if (!input$draft_team %in% c("", "All teams")) {
+        str_c(": ", input$draft_team)
+      }
+    ))
   })
 
   output$best_picks <- renderDT({
     #table 2
-    req(input$draft_selection) # require input
-    best_picks(input$draft_selection, shiny = TRUE) |>
+    req(input$draft_selection, input$draft_team) # require input
+    best_picks(
+      input$draft_selection,
+      shiny = TRUE,
+      enter_team = input$draft_team
+    ) |>
       dt(page = 5)
   })
 
   output$worst_picks_title <- renderUI({
     #title
     req(input$draft_selection) #require input
-    h3(str_c(str_to_title(input$draft_selection), " Worst Picks"))
+    h3(str_c(
+      str_to_title(input$draft_selection),
+      " Worst Picks",
+      if (!input$draft_team %in% c("", "All teams")) {
+        str_c(": ", input$draft_team)
+      }
+    ))
   })
 
   output$worst_picks <- renderDT({
     #table 3
-    req(input$draft_selection) # require input
-    worst_picks(input$draft_selection, shiny = TRUE) |>
+    req(input$draft_selection, input$draft_team) # require input
+    worst_picks(
+      input$draft_selection,
+      shiny = TRUE,
+      enter_team = input$draft_team
+    ) |>
       dt(page = 5)
   })
 
@@ -2544,9 +2597,15 @@ server <- function(input, output, session) {
   }) |>
     bindCache(input$transaction_highlight)
 
+  # the transactions in the table: all, or one team's (Select a Team)
+  transactions_shown <- reactive({
+    transactions_of(input$transaction_team %||% "All teams")
+  })
+
   output$top_transaction <- renderDT({
     #table 2: click a row to see its breakdown below (the first row to start)
-    top_transactions |>
+    shown <- transactions_shown()
+    shown |>
       select(-transaction_id) |>
       shiny_edit_tables() |>
       dt(
@@ -2556,13 +2615,13 @@ server <- function(input, output, session) {
           mode = "single",
           selected = row_of(
             isolate(selected_transaction()),
-            top_transactions$transaction_id
+            shown$transaction_id
           )
         ),
         options = list(
           displayStart = page_start(
             isolate(selected_transaction()),
-            top_transactions$transaction_id
+            shown$transaction_id
           )
         )
       )
@@ -2570,7 +2629,7 @@ server <- function(input, output, session) {
 
   # transaction_id of the clicked row
   observeEvent(input$top_transaction_rows_selected, {
-    selected_transaction(as.character(top_transactions$transaction_id[
+    selected_transaction(as.character(transactions_shown()$transaction_id[
       input$top_transaction_rows_selected
     ]))
   })
@@ -2617,9 +2676,15 @@ server <- function(input, output, session) {
   }) |>
     bindCache(input$trade_highlight)
 
+  # the trades in the table: all, one team's, or those between two teams
+  trades_shown <- reactive({
+    trades_with(input$trade_teams)
+  })
+
   output$trade_lopsided <- renderDT({
     #table 2: click a row to see its breakdown below (the first row to start)
-    lopsided_trades |>
+    shown <- trades_shown()
+    shown |>
       select(-trade_id) |>
       shiny_edit_tables() |>
       dt(
@@ -2627,20 +2692,17 @@ server <- function(input, output, session) {
         dom = "ftip",
         selection = list(
           mode = "single",
-          selected = row_of(isolate(selected_trade()), lopsided_trades$trade_id)
+          selected = row_of(isolate(selected_trade()), shown$trade_id)
         ),
         options = list(
-          displayStart = page_start(
-            isolate(selected_trade()),
-            lopsided_trades$trade_id
-          )
+          displayStart = page_start(isolate(selected_trade()), shown$trade_id)
         )
       )
   })
 
   # trade_id of the clicked row
   observeEvent(input$trade_lopsided_rows_selected, {
-    selected_trade(as.character(lopsided_trades$trade_id[
+    selected_trade(as.character(trades_shown()$trade_id[
       input$trade_lopsided_rows_selected
     ]))
   })
