@@ -559,11 +559,11 @@ season,week,round,roster_id,points,opponent_id,opp_points,team,opponent,result,t
 2026,14,regular season,3,155.3,10,135.42,lukestip,Gretsch0401,win,regular season
 2026,14,regular season,1,111.78,11,86.4,joeburrowmvp,akondratieff,win,regular season
 2026,14,regular season,4,148.42,12,68.18,caskinner,TheJandyStock,win,regular season
-2026,15,loser's bracket,6,155.86,1,146.46,jzeigboi,joeburrowmvp,win,loser's bracket
+2026,15,1st round,6,155.86,1,146.46,jzeigboi,joeburrowmvp,win,winner's bracket
 2026,15,loser's bracket,10,96.98,2,76.24,Gretsch0401,SFOControl,win,loser's bracket
-2026,15,loser's bracket,1,146.46,6,155.86,joeburrowmvp,jzeigboi,loss,loser's bracket
-2026,15,loser's bracket,8,133.04,7,161.94,obiwanginobiIi,ElatedBroncosFan,loss,loser's bracket
-2026,15,loser's bracket,7,161.94,8,133.04,ElatedBroncosFan,obiwanginobiIi,win,loser's bracket
+2026,15,1st round,1,146.46,6,155.86,joeburrowmvp,jzeigboi,loss,winner's bracket
+2026,15,1st round,8,133.04,7,161.94,obiwanginobiIi,ElatedBroncosFan,loss,winner's bracket
+2026,15,1st round,7,161.94,8,133.04,ElatedBroncosFan,obiwanginobiIi,win,winner's bracket
 2026,15,loser's bracket,12,94.5,9,139.2,TheJandyStock,Arvs,loss,loser's bracket
 2026,15,loser's bracket,2,76.24,10,96.98,SFOControl,Gretsch0401,loss,loser's bracket
 2026,15,loser's bracket,9,139.2,12,94.5,Arvs,TheJandyStock,win,loser's bracket
