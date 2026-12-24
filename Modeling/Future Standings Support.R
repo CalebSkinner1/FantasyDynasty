@@ -653,7 +653,8 @@ this_week_games <- function(schedule, league, season, fmt) {
       round = if_else(
         in_bracket,
         bracket_round_name(round_number, p),
-        toilet_bowl_name(league$matchups_table, season, week, a, b, round_number)
+        # .env$: the function's season and week, not the columns of the same names
+        toilet_bowl_name(league$matchups_table, .env$season, .env$week, a, b, round_number)
       ),
       counts = in_bracket & (is.na(p) | p == 1)
     ) |>
