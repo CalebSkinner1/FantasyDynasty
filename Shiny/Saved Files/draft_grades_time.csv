@@ -1,1312 +1,1324 @@
 draft,roster_id,date,value_over_expected
-initial draft,6,2024-08-23,-661.8
-initial draft,6,2024-12-19,-362.8
-initial draft,6,2025-01-05,-371.3
-initial draft,6,2025-01-08,-371.3
-initial draft,6,2025-05-10,-432.4
-initial draft,6,2025-06-04,-427.9
-initial draft,6,2025-06-17,-470.5
-initial draft,6,2025-06-27,-472.8
-initial draft,6,2025-07-01,-473.5
-initial draft,6,2025-07-08,-481.1
-initial draft,6,2025-07-17,-464.4
-initial draft,6,2025-07-22,-464.4
-initial draft,6,2025-08-05,-454.9
-initial draft,6,2025-08-16,-422.1
-initial draft,6,2025-08-20,-422.1
-initial draft,6,2025-08-29,-418.5
-initial draft,6,2025-09-03,-418.9
-initial draft,6,2025-09-09,-429.2
-initial draft,6,2025-09-16,-457.1
-initial draft,6,2025-09-23,-450.9
-initial draft,6,2025-09-30,-474.5
-initial draft,6,2025-10-07,-470.3
-initial draft,6,2025-10-14,-460.8
-initial draft,6,2025-10-21,-400.1
-initial draft,6,2025-10-28,-358.1
-initial draft,6,2025-11-04,-365.5
-initial draft,6,2025-11-11,-320.1
-initial draft,6,2025-11-18,-299.3
-initial draft,6,2025-11-25,-257.4
-initial draft,6,2025-12-02,-207.9
-initial draft,6,2025-12-09,-138.5
-initial draft,6,2025-12-16,-101.9
-initial draft,6,2025-12-23,-70
-initial draft,6,2025-12-30,-54.2
-initial draft,6,2026-01-06,-50
-initial draft,6,2026-01-13,-45.6
-initial draft,6,2026-01-21,-44.7
-initial draft,6,2026-01-27,-44.8
-initial draft,6,2026-02-03,-37.9
-initial draft,6,2026-02-10,-34.4
-initial draft,6,2026-02-18,-21.6
-initial draft,6,2026-02-24,-11.2
-initial draft,6,2026-03-03,-2.1
-initial draft,6,2026-03-10,5
-initial draft,6,2026-03-20,-1.6
-initial draft,6,2026-03-24,2.1
-initial draft,6,2026-03-31,3.5
-initial draft,6,2026-04-07,4.1
-initial draft,6,2026-04-14,0.8
-initial draft,6,2026-04-21,7.3
-initial draft,6,2026-05-02,21.2
-initial draft,6,2026-05-05,21.8
-initial draft,6,2026-05-12,23.9
-initial draft,6,2026-05-19,22.7
-initial draft,6,2026-05-26,21
-initial draft,6,2026-06-11,36.3
-initial draft,6,2026-06-16,37.6
-initial draft,6,2026-06-23,35
-initial draft,6,2026-07-02,23.6
-initial draft,6,2026-07-07,24.4
-initial draft,6,2026-07-14,29.6
-initial draft,6,2026-07-21,40
-initial draft,6,2026-07-28,40.7
-initial draft,6,2026-08-04,42.9
-initial draft,6,2026-08-11,48.3
-initial draft,6,2026-08-18,57.6
-initial draft,6,2026-08-25,64.1
-initial draft,6,2026-09-01,91.8
-initial draft,6,2026-09-08,125.6
-initial draft,6,2026-09-15,205
-initial draft,6,2026-09-22,268.2
-initial draft,6,2026-09-29,329.9
-initial draft,6,2026-10-06,375.6
-initial draft,6,2026-10-13,418.7
-initial draft,6,2026-10-20,467
-initial draft,6,2026-10-27,485.5
-initial draft,6,2026-11-03,575.5
-initial draft,6,2026-11-10,590.1
-initial draft,6,2026-11-17,616.3
-initial draft,6,2026-11-24,623.2
-initial draft,6,2026-11-25,620
-initial draft,6,2026-11-26,618.3
-initial draft,6,2026-11-27,617.5
-initial draft,6,2026-11-28,617.3
-initial draft,6,2026-11-29,618.2
-initial draft,6,2026-11-30,619
-initial draft,6,2026-12-01,692.1
-initial draft,6,2026-12-02,691.3
-initial draft,6,2026-12-03,690.8
-initial draft,6,2026-12-04,687.5
-initial draft,6,2026-12-05,684.5
-initial draft,6,2026-12-06,682.1
-initial draft,6,2026-12-07,678.5
-initial draft,6,2026-12-08,712.8
-initial draft,6,2026-12-09,709.7
-initial draft,6,2026-12-10,706.2
-initial draft,6,2026-12-11,702.8
-initial draft,6,2026-12-12,702.6
-initial draft,6,2026-12-13,700.7
-initial draft,6,2026-12-14,699.3
-initial draft,6,2026-12-15,726.4
-initial draft,6,2026-12-16,725.4
-initial draft,6,2026-12-17,725.2
-initial draft,6,2026-12-19,724.6
-initial draft,6,2026-12-20,725.1
-initial draft,6,2026-12-21,726.3
-initial draft,6,2026-12-22,805
-initial draft,6,2026-12-23,806.7
-initial draft,6,2026-12-24,809.5
-initial draft,1,2024-08-23,-695.8
-initial draft,1,2024-12-19,-499.5
-initial draft,1,2025-01-05,-474.7
-initial draft,1,2025-01-08,-474.7
-initial draft,1,2025-05-10,-541.4
-initial draft,1,2025-06-04,-582
-initial draft,1,2025-06-17,-609.3
-initial draft,1,2025-06-27,-619
-initial draft,1,2025-07-01,-615.8
-initial draft,1,2025-07-08,-613.3
-initial draft,1,2025-07-17,-616.2
-initial draft,1,2025-07-22,-616.2
-initial draft,1,2025-08-05,-636.6
-initial draft,1,2025-08-16,-646.7
-initial draft,1,2025-08-20,-646.7
-initial draft,1,2025-08-29,-654
-initial draft,1,2025-09-03,-660
-initial draft,1,2025-09-09,-660.2
-initial draft,1,2025-09-16,-664.6
-initial draft,1,2025-09-23,-679.2
-initial draft,1,2025-09-30,-591
-initial draft,1,2025-10-07,-545.8
-initial draft,1,2025-10-14,-550.1
-initial draft,1,2025-10-21,-524.7
-initial draft,1,2025-10-28,-517.8
-initial draft,1,2025-11-04,-495.1
-initial draft,1,2025-11-11,-543.3
-initial draft,1,2025-11-18,-558.1
-initial draft,1,2025-11-25,-579.9
-initial draft,1,2025-12-02,-557.1
-initial draft,1,2025-12-09,-511.4
-initial draft,1,2025-12-16,-498.2
-initial draft,1,2025-12-23,-471.5
-initial draft,1,2025-12-30,-497.9
-initial draft,1,2026-01-06,-528.6
-initial draft,1,2026-01-13,-533.1
-initial draft,1,2026-01-21,-546.8
-initial draft,1,2026-01-27,-546
-initial draft,1,2026-02-03,-536.5
-initial draft,1,2026-02-10,-529.9
-initial draft,1,2026-02-18,-515.6
-initial draft,1,2026-02-24,-508.4
-initial draft,1,2026-03-03,-477.5
-initial draft,1,2026-03-10,-453.4
-initial draft,1,2026-03-20,-408.3
-initial draft,1,2026-03-24,-406
-initial draft,1,2026-03-31,-408.5
-initial draft,1,2026-04-07,-409.3
-initial draft,1,2026-04-14,-410.4
-initial draft,1,2026-04-21,-411.2
-initial draft,1,2026-05-02,-461.2
-initial draft,1,2026-05-05,-461.1
-initial draft,1,2026-05-12,-458.3
-initial draft,1,2026-05-19,-466.8
-initial draft,1,2026-05-26,-472.1
-initial draft,1,2026-06-11,-466.9
-initial draft,1,2026-06-16,-465.3
-initial draft,1,2026-06-23,-463.8
-initial draft,1,2026-07-02,-468.7
-initial draft,1,2026-07-07,-470.6
-initial draft,1,2026-07-14,-475.1
-initial draft,1,2026-07-21,-484.2
-initial draft,1,2026-07-28,-481.4
-initial draft,1,2026-08-04,-473.8
-initial draft,1,2026-08-11,-395.8
-initial draft,1,2026-08-18,-407.4
-initial draft,1,2026-08-25,-435.6
-initial draft,1,2026-09-01,-463.5
-initial draft,1,2026-09-08,-478.2
-initial draft,1,2026-09-15,-494.2
-initial draft,1,2026-09-22,-530.2
-initial draft,1,2026-09-29,-540.2
-initial draft,1,2026-10-06,-519.2
-initial draft,1,2026-10-13,-505.4
-initial draft,1,2026-10-20,-515
-initial draft,1,2026-10-27,-550.1
-initial draft,1,2026-11-03,-491.1
-initial draft,1,2026-11-10,-497.4
-initial draft,1,2026-11-17,-473.6
-initial draft,1,2026-11-24,-407.8
-initial draft,1,2026-11-25,-405.6
-initial draft,1,2026-11-26,-404.7
-initial draft,1,2026-11-27,-405
-initial draft,1,2026-11-28,-406.5
-initial draft,1,2026-11-29,-409.3
-initial draft,1,2026-11-30,-412.2
-initial draft,1,2026-12-01,-438.9
-initial draft,1,2026-12-02,-442.8
-initial draft,1,2026-12-03,-446.5
-initial draft,1,2026-12-04,-450
-initial draft,1,2026-12-05,-453.2
-initial draft,1,2026-12-06,-456.2
-initial draft,1,2026-12-07,-459.1
-initial draft,1,2026-12-08,-471.7
-initial draft,1,2026-12-09,-475
-initial draft,1,2026-12-10,-478.5
-initial draft,1,2026-12-11,-481.8
-initial draft,1,2026-12-12,-483.9
-initial draft,1,2026-12-13,-487.4
-initial draft,1,2026-12-14,-491.1
-initial draft,1,2026-12-15,-520.8
-initial draft,1,2026-12-16,-524.6
-initial draft,1,2026-12-17,-528.6
-initial draft,1,2026-12-19,-535.8
-initial draft,1,2026-12-20,-538.5
-initial draft,1,2026-12-21,-540.7
-initial draft,1,2026-12-22,-557.7
-initial draft,1,2026-12-23,-559.6
-initial draft,1,2026-12-24,-561.6
-initial draft,9,2024-08-23,-859.8
-initial draft,9,2024-12-19,-761.7
-initial draft,9,2025-01-05,-677.7
-initial draft,9,2025-01-08,-677.7
-initial draft,9,2025-05-10,-724.7
-initial draft,9,2025-06-04,-753.5
-initial draft,9,2025-06-17,-764.2
-initial draft,9,2025-06-27,-761.8
-initial draft,9,2025-07-01,-763.8
-initial draft,9,2025-07-08,-757.8
-initial draft,9,2025-07-17,-738.9
-initial draft,9,2025-07-22,-738.9
-initial draft,9,2025-08-05,-779.6
-initial draft,9,2025-08-16,-785.3
-initial draft,9,2025-08-20,-785.3
-initial draft,9,2025-08-29,-734.5
-initial draft,9,2025-09-03,-745.8
-initial draft,9,2025-09-09,-740.9
-initial draft,9,2025-09-16,-702.9
-initial draft,9,2025-09-23,-685
-initial draft,9,2025-09-30,-692.9
-initial draft,9,2025-10-07,-625.9
-initial draft,9,2025-10-14,-594
-initial draft,9,2025-10-21,-530.5
-initial draft,9,2025-10-28,-515.5
-initial draft,9,2025-11-04,-466.9
-initial draft,9,2025-11-11,-421.4
-initial draft,9,2025-11-18,-409.6
-initial draft,9,2025-11-25,-396.6
-initial draft,9,2025-12-02,-370.2
-initial draft,9,2025-12-09,-399.1
-initial draft,9,2025-12-16,-378
-initial draft,9,2025-12-23,-344.7
-initial draft,9,2025-12-30,-347.1
-initial draft,9,2026-01-06,-381.2
-initial draft,9,2026-01-13,-383.1
-initial draft,9,2026-01-21,-377.2
-initial draft,9,2026-01-27,-374
-initial draft,9,2026-02-03,-378.5
-initial draft,9,2026-02-10,-379.1
-initial draft,9,2026-02-18,-377.7
-initial draft,9,2026-02-24,-368.5
-initial draft,9,2026-03-03,-369
-initial draft,9,2026-03-10,-353.7
-initial draft,9,2026-03-20,-296.5
-initial draft,9,2026-03-24,-300.3
-initial draft,9,2026-03-31,-309.9
-initial draft,9,2026-04-07,-310.7
-initial draft,9,2026-04-14,-307.3
-initial draft,9,2026-04-21,-312.7
-initial draft,9,2026-05-02,-357.7
-initial draft,9,2026-05-05,-359.3
-initial draft,9,2026-05-12,-363.4
-initial draft,9,2026-05-19,-370.5
-initial draft,9,2026-05-26,-367.4
-initial draft,9,2026-06-11,-369.5
-initial draft,9,2026-06-16,-372.9
-initial draft,9,2026-06-23,-365.9
-initial draft,9,2026-07-02,-372.7
-initial draft,9,2026-07-07,-372.1
-initial draft,9,2026-07-14,-352.8
-initial draft,9,2026-07-21,-343.8
-initial draft,9,2026-07-28,-339.4
-initial draft,9,2026-08-04,-341.9
-initial draft,9,2026-08-11,-326.5
-initial draft,9,2026-08-18,-327.6
-initial draft,9,2026-08-25,-331.3
-initial draft,9,2026-09-01,-324.1
-initial draft,9,2026-09-08,-339.9
-initial draft,9,2026-09-15,-316.6
-initial draft,9,2026-09-22,-231.1
-initial draft,9,2026-09-29,-160.1
-initial draft,9,2026-10-06,-130.8
-initial draft,9,2026-10-13,-104.8
-initial draft,9,2026-10-20,-96.1
-initial draft,9,2026-10-27,-147.7
-initial draft,9,2026-11-03,-175.5
-initial draft,9,2026-11-10,-215.7
-initial draft,9,2026-11-17,-198.1
-initial draft,9,2026-11-24,-163
-initial draft,9,2026-11-25,-163
-initial draft,9,2026-11-26,-162.7
-initial draft,9,2026-11-27,-162.3
-initial draft,9,2026-11-28,-161.9
-initial draft,9,2026-11-29,-161.8
-initial draft,9,2026-11-30,-161.4
-initial draft,9,2026-12-01,-119.8
-initial draft,9,2026-12-02,-119.8
-initial draft,9,2026-12-03,-120
-initial draft,9,2026-12-04,-120.7
-initial draft,9,2026-12-05,-121.9
-initial draft,9,2026-12-06,-123.5
-initial draft,9,2026-12-07,-125.8
-initial draft,9,2026-12-08,-118.3
-initial draft,9,2026-12-09,-121.3
-initial draft,9,2026-12-10,-123.3
-initial draft,9,2026-12-11,-126.4
-initial draft,9,2026-12-12,-127.7
-initial draft,9,2026-12-13,-128.5
-initial draft,9,2026-12-14,-130.2
-initial draft,9,2026-12-15,-96.3
-initial draft,9,2026-12-16,-97.1
-initial draft,9,2026-12-17,-98
-initial draft,9,2026-12-19,-98.6
-initial draft,9,2026-12-20,-98.5
-initial draft,9,2026-12-21,-98.1
-initial draft,9,2026-12-22,-95.6
-initial draft,9,2026-12-23,-95.4
-initial draft,9,2026-12-24,-95.3
-initial draft,10,2024-08-23,-902.8
-initial draft,10,2024-12-19,-568.6
-initial draft,10,2025-01-05,-609.8
-initial draft,10,2025-01-08,-609.8
-initial draft,10,2025-05-10,-657.6
-initial draft,10,2025-06-04,-660.9
-initial draft,10,2025-06-17,-604.9
-initial draft,10,2025-06-27,-628.5
-initial draft,10,2025-07-01,-626.9
-initial draft,10,2025-07-08,-628.2
-initial draft,10,2025-07-17,-588.7
-initial draft,10,2025-07-22,-588.7
-initial draft,10,2025-08-05,-594.1
-initial draft,10,2025-08-16,-598.8
-initial draft,10,2025-08-20,-598.8
-initial draft,10,2025-08-29,-617.7
-initial draft,10,2025-09-03,-622.2
-initial draft,10,2025-09-09,-628.7
-initial draft,10,2025-09-16,-660.2
-initial draft,10,2025-09-23,-830.2
-initial draft,10,2025-09-30,-942.2
-initial draft,10,2025-10-07,-982.4
-initial draft,10,2025-10-14,-1022.3
-initial draft,10,2025-10-21,-1067.7
-initial draft,10,2025-10-28,-1054.8
-initial draft,10,2025-11-04,-1034.3
-initial draft,10,2025-11-11,-994.1
-initial draft,10,2025-11-18,-913.9
-initial draft,10,2025-11-25,-895.2
-initial draft,10,2025-12-02,-845.7
-initial draft,10,2025-12-09,-820
-initial draft,10,2025-12-16,-809.1
-initial draft,10,2025-12-23,-754.8
-initial draft,10,2025-12-30,-725.4
-initial draft,10,2026-01-06,-699
-initial draft,10,2026-01-13,-707.9
-initial draft,10,2026-01-21,-804.2
-initial draft,10,2026-01-27,-804.9
-initial draft,10,2026-02-03,-806.1
-initial draft,10,2026-02-10,-805.7
-initial draft,10,2026-02-18,-812.6
-initial draft,10,2026-02-24,-815.9
-initial draft,10,2026-03-03,-819.7
-initial draft,10,2026-03-10,-821.8
-initial draft,10,2026-03-20,-791.8
-initial draft,10,2026-03-24,-791.9
-initial draft,10,2026-03-31,-789.2
-initial draft,10,2026-04-07,-790.9
-initial draft,10,2026-04-14,-772.6
-initial draft,10,2026-04-21,-773.6
-initial draft,10,2026-05-02,-815.9
-initial draft,10,2026-05-05,-817.5
-initial draft,10,2026-05-12,-832.2
-initial draft,10,2026-05-19,-838.4
-initial draft,10,2026-05-26,-833.5
-initial draft,10,2026-06-11,-786.6
-initial draft,10,2026-06-16,-785.4
-initial draft,10,2026-06-23,-789.7
-initial draft,10,2026-07-02,-788.8
-initial draft,10,2026-07-07,-787.1
-initial draft,10,2026-07-14,-794.9
-initial draft,10,2026-07-21,-799.1
-initial draft,10,2026-07-28,-785
-initial draft,10,2026-08-04,-770.4
-initial draft,10,2026-08-11,-777.1
-initial draft,10,2026-08-18,-787.3
-initial draft,10,2026-08-25,-788.4
-initial draft,10,2026-09-01,-763
-initial draft,10,2026-09-08,-765.6
-initial draft,10,2026-09-15,-751.7
-initial draft,10,2026-09-22,-706.9
-initial draft,10,2026-09-29,-582.2
-initial draft,10,2026-10-06,-543.8
-initial draft,10,2026-10-13,-469.6
-initial draft,10,2026-10-20,-435.2
-initial draft,10,2026-10-27,-471.9
-initial draft,10,2026-11-03,-489.5
-initial draft,10,2026-11-10,-418.3
-initial draft,10,2026-11-17,-348
-initial draft,10,2026-11-24,-320.4
-initial draft,10,2026-11-25,-321.4
-initial draft,10,2026-11-26,-322.1
-initial draft,10,2026-11-27,-325.6
-initial draft,10,2026-11-28,-328.7
-initial draft,10,2026-11-29,-331.3
-initial draft,10,2026-11-30,-332.4
-initial draft,10,2026-12-01,-320.2
-initial draft,10,2026-12-02,-322.5
-initial draft,10,2026-12-03,-324.4
-initial draft,10,2026-12-04,-325.9
-initial draft,10,2026-12-05,-326.9
-initial draft,10,2026-12-06,-327.6
-initial draft,10,2026-12-07,-328
-initial draft,10,2026-12-08,-322.4
-initial draft,10,2026-12-09,-322.9
-initial draft,10,2026-12-10,-323.4
-initial draft,10,2026-12-11,-324.2
-initial draft,10,2026-12-12,-325
-initial draft,10,2026-12-13,-326.4
-initial draft,10,2026-12-14,-327.7
-initial draft,10,2026-12-15,-319.2
-initial draft,10,2026-12-16,-321.3
-initial draft,10,2026-12-17,-325.3
-initial draft,10,2026-12-19,-332.5
-initial draft,10,2026-12-20,-336.2
-initial draft,10,2026-12-21,-339.6
-initial draft,10,2026-12-22,-328.8
-initial draft,10,2026-12-23,-330
-initial draft,10,2026-12-24,-330.1
-initial draft,3,2024-08-23,-682.2
-initial draft,3,2024-12-19,-629.5
-initial draft,3,2025-01-05,-672.6
-initial draft,3,2025-01-08,-672.6
-initial draft,3,2025-05-10,-710.1
-initial draft,3,2025-06-04,-775.1
-initial draft,3,2025-06-17,-792.5
-initial draft,3,2025-06-27,-778.4
-initial draft,3,2025-07-01,-777.3
-initial draft,3,2025-07-08,-771.2
-initial draft,3,2025-07-17,-764.5
-initial draft,3,2025-07-22,-764.5
-initial draft,3,2025-08-05,-844.6
-initial draft,3,2025-08-16,-852
-initial draft,3,2025-08-20,-852
-initial draft,3,2025-08-29,-870.6
-initial draft,3,2025-09-03,-874.5
-initial draft,3,2025-09-09,-913.1
-initial draft,3,2025-09-16,-886.4
-initial draft,3,2025-09-23,-879.3
-initial draft,3,2025-09-30,-850.1
-initial draft,3,2025-10-07,-786
-initial draft,3,2025-10-14,-784.5
-initial draft,3,2025-10-21,-798.6
-initial draft,3,2025-10-28,-799.1
-initial draft,3,2025-11-04,-830.5
-initial draft,3,2025-11-11,-873.1
-initial draft,3,2025-11-18,-925.5
-initial draft,3,2025-11-25,-926.2
-initial draft,3,2025-12-02,-917.5
-initial draft,3,2025-12-09,-920.5
-initial draft,3,2025-12-16,-920.1
-initial draft,3,2025-12-23,-907
-initial draft,3,2025-12-30,-902.8
-initial draft,3,2026-01-06,-899.2
-initial draft,3,2026-01-13,-899
-initial draft,3,2026-01-21,-900.8
-initial draft,3,2026-01-27,-903
-initial draft,3,2026-02-03,-903
-initial draft,3,2026-02-10,-900.3
-initial draft,3,2026-02-18,-865.7
-initial draft,3,2026-02-24,-851.1
-initial draft,3,2026-03-03,-826.4
-initial draft,3,2026-03-10,-789.6
-initial draft,3,2026-03-20,-731.9
-initial draft,3,2026-03-24,-730.4
-initial draft,3,2026-03-31,-730.2
-initial draft,3,2026-04-07,-729.6
-initial draft,3,2026-04-14,-732.5
-initial draft,3,2026-04-21,-736.3
-initial draft,3,2026-05-02,-766.3
-initial draft,3,2026-05-05,-767.9
-initial draft,3,2026-05-12,-811.7
-initial draft,3,2026-05-19,-826.6
-initial draft,3,2026-05-26,-819.9
-initial draft,3,2026-06-11,-828.6
-initial draft,3,2026-06-16,-824.3
-initial draft,3,2026-06-23,-829.5
-initial draft,3,2026-07-02,-829.4
-initial draft,3,2026-07-07,-829.8
-initial draft,3,2026-07-14,-830.7
-initial draft,3,2026-07-21,-837.2
-initial draft,3,2026-07-28,-845.5
-initial draft,3,2026-08-04,-853.7
-initial draft,3,2026-08-11,-860.8
-initial draft,3,2026-08-18,-850
-initial draft,3,2026-08-25,-834.8
-initial draft,3,2026-09-01,-830.7
-initial draft,3,2026-09-08,-844.9
-initial draft,3,2026-09-15,-746.1
-initial draft,3,2026-09-22,-673.6
-initial draft,3,2026-09-29,-640.5
-initial draft,3,2026-10-06,-615.4
-initial draft,3,2026-10-13,-626.6
-initial draft,3,2026-10-20,-644.8
-initial draft,3,2026-10-27,-653.8
-initial draft,3,2026-11-03,-645.6
-initial draft,3,2026-11-10,-613.4
-initial draft,3,2026-11-17,-585.7
-initial draft,3,2026-11-24,-518.4
-initial draft,3,2026-11-25,-517.1
-initial draft,3,2026-11-26,-516.2
-initial draft,3,2026-11-27,-515.9
-initial draft,3,2026-11-28,-516.1
-initial draft,3,2026-11-29,-516.7
-initial draft,3,2026-11-30,-518.6
-initial draft,3,2026-12-01,-491.6
-initial draft,3,2026-12-02,-493.7
-initial draft,3,2026-12-03,-496.1
-initial draft,3,2026-12-04,-498.7
-initial draft,3,2026-12-05,-501.7
-initial draft,3,2026-12-06,-504.1
-initial draft,3,2026-12-07,-507
-initial draft,3,2026-12-08,-481
-initial draft,3,2026-12-09,-484.9
-initial draft,3,2026-12-10,-488.3
-initial draft,3,2026-12-11,-492.4
-initial draft,3,2026-12-12,-494.9
-initial draft,3,2026-12-13,-499
-initial draft,3,2026-12-14,-502.8
-initial draft,3,2026-12-15,-494.2
-initial draft,3,2026-12-16,-497.7
-initial draft,3,2026-12-17,-500.3
-initial draft,3,2026-12-19,-503.9
-initial draft,3,2026-12-20,-504.3
-initial draft,3,2026-12-21,-503.1
-initial draft,3,2026-12-22,-461.7
-initial draft,3,2026-12-23,-461.3
-initial draft,3,2026-12-24,-461.4
-initial draft,8,2024-08-23,-288.2
-initial draft,8,2024-12-19,-132.5
-initial draft,8,2025-01-05,-137.1
-initial draft,8,2025-01-08,-137.1
-initial draft,8,2025-05-10,-358.3
-initial draft,8,2025-06-04,-365.2
-initial draft,8,2025-06-17,-413.6
-initial draft,8,2025-06-27,-429.4
-initial draft,8,2025-07-01,-431.9
-initial draft,8,2025-07-08,-436
-initial draft,8,2025-07-17,-436.3
-initial draft,8,2025-07-22,-436.3
-initial draft,8,2025-08-05,-455.9
-initial draft,8,2025-08-16,-465.1
-initial draft,8,2025-08-20,-465.1
-initial draft,8,2025-08-29,-470
-initial draft,8,2025-09-03,-477.3
-initial draft,8,2025-09-09,-461.6
-initial draft,8,2025-09-16,-508.4
-initial draft,8,2025-09-23,-551.1
-initial draft,8,2025-09-30,-499.7
-initial draft,8,2025-10-07,-479.4
-initial draft,8,2025-10-14,-515.6
-initial draft,8,2025-10-21,-517.2
-initial draft,8,2025-10-28,-554.3
-initial draft,8,2025-11-04,-624.4
-initial draft,8,2025-11-11,-654
-initial draft,8,2025-11-18,-708.6
-initial draft,8,2025-11-25,-723.1
-initial draft,8,2025-12-02,-718.6
-initial draft,8,2025-12-09,-728.5
-initial draft,8,2025-12-16,-729.8
-initial draft,8,2025-12-23,-744.3
-initial draft,8,2025-12-30,-750.3
-initial draft,8,2026-01-06,-729.2
-initial draft,8,2026-01-13,-720.6
-initial draft,8,2026-01-21,-729.2
-initial draft,8,2026-01-27,-733.9
-initial draft,8,2026-02-03,-741.5
-initial draft,8,2026-02-10,-740.2
-initial draft,8,2026-02-18,-713.5
-initial draft,8,2026-02-24,-710
-initial draft,8,2026-03-03,-695.7
-initial draft,8,2026-03-10,-674.7
-initial draft,8,2026-03-20,-649.1
-initial draft,8,2026-03-24,-651.3
-initial draft,8,2026-03-31,-638.6
-initial draft,8,2026-04-07,-645
-initial draft,8,2026-04-14,-684
-initial draft,8,2026-04-21,-686.3
-initial draft,8,2026-05-02,-779.5
-initial draft,8,2026-05-05,-777.9
-initial draft,8,2026-05-12,-770.1
-initial draft,8,2026-05-19,-785.6
-initial draft,8,2026-05-26,-791.2
-initial draft,8,2026-06-11,-773.1
-initial draft,8,2026-06-16,-770.4
-initial draft,8,2026-06-23,-768.3
-initial draft,8,2026-07-02,-784.3
-initial draft,8,2026-07-07,-790.9
-initial draft,8,2026-07-14,-792.9
-initial draft,8,2026-07-21,-796
-initial draft,8,2026-07-28,-795.8
-initial draft,8,2026-08-04,-799.8
-initial draft,8,2026-08-11,-822.4
-initial draft,8,2026-08-18,-860.5
-initial draft,8,2026-08-25,-872.9
-initial draft,8,2026-09-01,-888.6
-initial draft,8,2026-09-08,-883.5
-initial draft,8,2026-09-15,-858.8
-initial draft,8,2026-09-22,-844.4
-initial draft,8,2026-09-29,-776.3
-initial draft,8,2026-10-06,-746
-initial draft,8,2026-10-13,-747.2
-initial draft,8,2026-10-20,-778.1
-initial draft,8,2026-10-27,-799.3
-initial draft,8,2026-11-03,-747.8
-initial draft,8,2026-11-10,-750.5
-initial draft,8,2026-11-17,-715.7
-initial draft,8,2026-11-24,-672.6
-initial draft,8,2026-11-25,-669.5
-initial draft,8,2026-11-26,-667
-initial draft,8,2026-11-27,-664.5
-initial draft,8,2026-11-28,-661.9
-initial draft,8,2026-11-29,-658.8
-initial draft,8,2026-11-30,-655.3
-initial draft,8,2026-12-01,-604.9
-initial draft,8,2026-12-02,-599.8
-initial draft,8,2026-12-03,-592.8
-initial draft,8,2026-12-04,-584.9
-initial draft,8,2026-12-05,-575.7
-initial draft,8,2026-12-06,-564.8
-initial draft,8,2026-12-07,-552.9
-initial draft,8,2026-12-08,-519.8
-initial draft,8,2026-12-09,-511.8
-initial draft,8,2026-12-10,-505.8
-initial draft,8,2026-12-11,-499.8
-initial draft,8,2026-12-12,-498.4
-initial draft,8,2026-12-13,-497.8
-initial draft,8,2026-12-14,-498
-initial draft,8,2026-12-15,-451.2
-initial draft,8,2026-12-16,-452.2
-initial draft,8,2026-12-17,-453.1
-initial draft,8,2026-12-19,-454.1
-initial draft,8,2026-12-20,-454.2
-initial draft,8,2026-12-21,-453.5
-initial draft,8,2026-12-22,-425
-initial draft,8,2026-12-23,-424.7
-initial draft,8,2026-12-24,-425.1
-initial draft,12,2024-08-23,-540.8
-initial draft,12,2024-12-19,337
-initial draft,12,2025-01-05,326.8
-initial draft,12,2025-01-08,326.8
-initial draft,12,2025-05-10,214
-initial draft,12,2025-06-04,189.1
-initial draft,12,2025-06-17,206.3
-initial draft,12,2025-06-27,205.7
-initial draft,12,2025-07-01,200.9
-initial draft,12,2025-07-08,199.2
-initial draft,12,2025-07-17,181.6
-initial draft,12,2025-07-22,181.6
-initial draft,12,2025-08-05,158.5
-initial draft,12,2025-08-16,160.5
-initial draft,12,2025-08-20,160.5
-initial draft,12,2025-08-29,218.8
-initial draft,12,2025-09-03,225.5
-initial draft,12,2025-09-09,271.9
-initial draft,12,2025-09-16,319.5
-initial draft,12,2025-09-23,298.5
-initial draft,12,2025-09-30,316.3
-initial draft,12,2025-10-07,306.1
-initial draft,12,2025-10-14,352.4
-initial draft,12,2025-10-21,351.6
-initial draft,12,2025-10-28,398.1
-initial draft,12,2025-11-04,382.9
-initial draft,12,2025-11-11,396.2
-initial draft,12,2025-11-18,389
-initial draft,12,2025-11-25,462.1
-initial draft,12,2025-12-02,531.5
-initial draft,12,2025-12-09,507.3
-initial draft,12,2025-12-16,484.1
-initial draft,12,2025-12-23,476.5
-initial draft,12,2025-12-30,461.3
-initial draft,12,2026-01-06,415.8
-initial draft,12,2026-01-13,408.1
-initial draft,12,2026-01-21,378
-initial draft,12,2026-01-27,374.2
-initial draft,12,2026-02-03,377.4
-initial draft,12,2026-02-10,375.4
-initial draft,12,2026-02-18,378.7
-initial draft,12,2026-02-24,379.5
-initial draft,12,2026-03-03,341.4
-initial draft,12,2026-03-10,328.3
-initial draft,12,2026-03-20,347
-initial draft,12,2026-03-24,346.8
-initial draft,12,2026-03-31,348.2
-initial draft,12,2026-04-07,341
-initial draft,12,2026-04-14,332.8
-initial draft,12,2026-04-21,333.2
-initial draft,12,2026-05-02,340.5
-initial draft,12,2026-05-05,342.1
-initial draft,12,2026-05-12,341.5
-initial draft,12,2026-05-19,339.2
-initial draft,12,2026-05-26,325.2
-initial draft,12,2026-06-11,291.8
-initial draft,12,2026-06-16,296.7
-initial draft,12,2026-06-23,301.9
-initial draft,12,2026-07-02,317.7
-initial draft,12,2026-07-07,318.3
-initial draft,12,2026-07-14,343.8
-initial draft,12,2026-07-21,347.8
-initial draft,12,2026-07-28,357.8
-initial draft,12,2026-08-04,366.8
-initial draft,12,2026-08-11,380.1
-initial draft,12,2026-08-18,375.2
-initial draft,12,2026-08-25,369.5
-initial draft,12,2026-09-01,277.6
-initial draft,12,2026-09-08,278.8
-initial draft,12,2026-09-15,315.1
-initial draft,12,2026-09-22,313.2
-initial draft,12,2026-09-29,244.3
-initial draft,12,2026-10-06,197.7
-initial draft,12,2026-10-13,207.2
-initial draft,12,2026-10-20,225.7
-initial draft,12,2026-10-27,230.6
-initial draft,12,2026-11-03,223.3
-initial draft,12,2026-11-10,168.2
-initial draft,12,2026-11-17,129.2
-initial draft,12,2026-11-24,89.8
-initial draft,12,2026-11-25,86.7
-initial draft,12,2026-11-26,83.6
-initial draft,12,2026-11-27,80.5
-initial draft,12,2026-11-28,77.3
-initial draft,12,2026-11-29,74
-initial draft,12,2026-11-30,70.8
-initial draft,12,2026-12-01,44.5
-initial draft,12,2026-12-02,41.9
-initial draft,12,2026-12-03,39.3
-initial draft,12,2026-12-04,36.8
-initial draft,12,2026-12-05,34.1
-initial draft,12,2026-12-06,31.6
-initial draft,12,2026-12-07,29.9
-initial draft,12,2026-12-08,12.7
-initial draft,12,2026-12-09,10
-initial draft,12,2026-12-10,7.3
-initial draft,12,2026-12-11,5.5
-initial draft,12,2026-12-12,3.4
-initial draft,12,2026-12-13,1.6
-initial draft,12,2026-12-14,-0.2
-initial draft,12,2026-12-15,-16.4
-initial draft,12,2026-12-16,-18.2
-initial draft,12,2026-12-17,-21.2
-initial draft,12,2026-12-19,-26.5
-initial draft,12,2026-12-20,-29.7
-initial draft,12,2026-12-21,-33.4
-initial draft,12,2026-12-22,-38.5
-initial draft,12,2026-12-23,-42.2
-initial draft,12,2026-12-24,-46.2
-initial draft,4,2024-08-23,-293.8
-initial draft,4,2024-12-19,137.2
-initial draft,4,2025-01-05,225.7
-initial draft,4,2025-01-08,225.7
-initial draft,4,2025-05-10,177.2
-initial draft,4,2025-06-04,163.4
-initial draft,4,2025-06-17,178.1
-initial draft,4,2025-06-27,185.8
-initial draft,4,2025-07-01,189.2
-initial draft,4,2025-07-08,189.8
-initial draft,4,2025-07-17,170.9
-initial draft,4,2025-07-22,170.9
-initial draft,4,2025-08-05,186.1
-initial draft,4,2025-08-16,182.2
-initial draft,4,2025-08-20,182.2
-initial draft,4,2025-08-29,149.7
-initial draft,4,2025-09-03,146
-initial draft,4,2025-09-09,132.9
-initial draft,4,2025-09-16,124.9
-initial draft,4,2025-09-23,212.1
-initial draft,4,2025-09-30,269.8
-initial draft,4,2025-10-07,262.1
-initial draft,4,2025-10-14,279.4
-initial draft,4,2025-10-21,354.4
-initial draft,4,2025-10-28,415.3
-initial draft,4,2025-11-04,566.2
-initial draft,4,2025-11-11,683.3
-initial draft,4,2025-11-18,741.6
-initial draft,4,2025-11-25,884.9
-initial draft,4,2025-12-02,946.7
-initial draft,4,2025-12-09,991.3
-initial draft,4,2025-12-16,1066.3
-initial draft,4,2025-12-23,1174.4
-initial draft,4,2025-12-30,1235.8
-initial draft,4,2026-01-06,1233.5
-initial draft,4,2026-01-13,1237.6
-initial draft,4,2026-01-21,1237.7
-initial draft,4,2026-01-27,1235.5
-initial draft,4,2026-02-03,1239.1
-initial draft,4,2026-02-10,1240.2
-initial draft,4,2026-02-18,1262.5
-initial draft,4,2026-02-24,1261.4
-initial draft,4,2026-03-03,1256.7
-initial draft,4,2026-03-10,1251.8
-initial draft,4,2026-03-20,1207.1
-initial draft,4,2026-03-24,1209.5
-initial draft,4,2026-03-31,1217.5
-initial draft,4,2026-04-07,1207.8
-initial draft,4,2026-04-14,1197.7
-initial draft,4,2026-04-21,1194.8
-initial draft,4,2026-05-02,1189.1
-initial draft,4,2026-05-05,1187.9
-initial draft,4,2026-05-12,1190
-initial draft,4,2026-05-19,1190.9
-initial draft,4,2026-05-26,1191.3
-initial draft,4,2026-06-11,1193.7
-initial draft,4,2026-06-16,1198.5
-initial draft,4,2026-06-23,1202.3
-initial draft,4,2026-07-02,1215.8
-initial draft,4,2026-07-07,1210.9
-initial draft,4,2026-07-14,1210.3
-initial draft,4,2026-07-21,1194.3
-initial draft,4,2026-07-28,1165.7
-initial draft,4,2026-08-04,1178.6
-initial draft,4,2026-08-11,1170.1
-initial draft,4,2026-08-18,1196.5
-initial draft,4,2026-08-25,1196.1
-initial draft,4,2026-09-01,1203.2
-initial draft,4,2026-09-08,1208.9
-initial draft,4,2026-09-15,1322.8
-initial draft,4,2026-09-22,1488.7
-initial draft,4,2026-09-29,1608.7
-initial draft,4,2026-10-06,1703.7
-initial draft,4,2026-10-13,1832.7
-initial draft,4,2026-10-20,1893.3
-initial draft,4,2026-10-27,1942.8
-initial draft,4,2026-11-03,2021.3
-initial draft,4,2026-11-10,2066.5
-initial draft,4,2026-11-17,2088.6
-initial draft,4,2026-11-24,2082.6
-initial draft,4,2026-11-25,2078.4
-initial draft,4,2026-11-26,2075.3
-initial draft,4,2026-11-27,2072.6
-initial draft,4,2026-11-28,2070.6
-initial draft,4,2026-11-29,2068.9
-initial draft,4,2026-11-30,2067.2
-initial draft,4,2026-12-01,2116.2
-initial draft,4,2026-12-02,2112.2
-initial draft,4,2026-12-03,2106.9
-initial draft,4,2026-12-04,2100.7
-initial draft,4,2026-12-05,2093.2
-initial draft,4,2026-12-06,2084.8
-initial draft,4,2026-12-07,2075
-initial draft,4,2026-12-08,2063.4
-initial draft,4,2026-12-09,2054.9
-initial draft,4,2026-12-10,2047.3
-initial draft,4,2026-12-11,2039.8
-initial draft,4,2026-12-12,2036.7
-initial draft,4,2026-12-13,2032.9
-initial draft,4,2026-12-14,2030.1
-initial draft,4,2026-12-15,2125.7
-initial draft,4,2026-12-16,2125.3
-initial draft,4,2026-12-17,2125.6
-initial draft,4,2026-12-19,2128.2
-initial draft,4,2026-12-20,2130.7
-initial draft,4,2026-12-21,2132.9
-initial draft,4,2026-12-22,2186.1
-initial draft,4,2026-12-23,2188.5
-initial draft,4,2026-12-24,2191.2
-initial draft,11,2024-08-23,-419.7
-initial draft,11,2024-12-19,-547.3
-initial draft,11,2025-01-05,-601.8
-initial draft,11,2025-01-08,-601.8
-initial draft,11,2025-05-10,-757.6
-initial draft,11,2025-06-04,-820.1
-initial draft,11,2025-06-17,-835.9
-initial draft,11,2025-06-27,-817.2
-initial draft,11,2025-07-01,-813.8
-initial draft,11,2025-07-08,-819
-initial draft,11,2025-07-17,-831
-initial draft,11,2025-07-22,-831
-initial draft,11,2025-08-05,-842.4
-initial draft,11,2025-08-16,-879.1
-initial draft,11,2025-08-20,-879.1
-initial draft,11,2025-08-29,-885.1
-initial draft,11,2025-09-03,-880.2
-initial draft,11,2025-09-09,-843.5
-initial draft,11,2025-09-16,-741.7
-initial draft,11,2025-09-23,-738.6
-initial draft,11,2025-09-30,-756.1
-initial draft,11,2025-10-07,-761.8
-initial draft,11,2025-10-14,-778.9
-initial draft,11,2025-10-21,-777.9
-initial draft,11,2025-10-28,-702.7
-initial draft,11,2025-11-04,-685.3
-initial draft,11,2025-11-11,-666.9
-initial draft,11,2025-11-18,-679.3
-initial draft,11,2025-11-25,-710.4
-initial draft,11,2025-12-02,-759.3
-initial draft,11,2025-12-09,-791.1
-initial draft,11,2025-12-16,-752.7
-initial draft,11,2025-12-23,-742.7
-initial draft,11,2025-12-30,-735.6
-initial draft,11,2026-01-06,-740.2
-initial draft,11,2026-01-13,-734.7
-initial draft,11,2026-01-21,-734.1
-initial draft,11,2026-01-27,-734.1
-initial draft,11,2026-02-03,-724.7
-initial draft,11,2026-02-10,-725.4
-initial draft,11,2026-02-18,-704.3
-initial draft,11,2026-02-24,-694
-initial draft,11,2026-03-03,-687.4
-initial draft,11,2026-03-10,-699.7
-initial draft,11,2026-03-20,-682.8
-initial draft,11,2026-03-24,-682.4
-initial draft,11,2026-03-31,-666.2
-initial draft,11,2026-04-07,-679.2
-initial draft,11,2026-04-14,-667.3
-initial draft,11,2026-04-21,-677.1
-initial draft,11,2026-05-02,-702.5
-initial draft,11,2026-05-05,-703.3
-initial draft,11,2026-05-12,-682.1
-initial draft,11,2026-05-19,-692.4
-initial draft,11,2026-05-26,-694
-initial draft,11,2026-06-11,-699.6
-initial draft,11,2026-06-16,-701.9
-initial draft,11,2026-06-23,-705.9
-initial draft,11,2026-07-02,-707.1
-initial draft,11,2026-07-07,-708.8
-initial draft,11,2026-07-14,-711.6
-initial draft,11,2026-07-21,-713.6
-initial draft,11,2026-07-28,-718.4
-initial draft,11,2026-08-04,-740.9
-initial draft,11,2026-08-11,-753.9
-initial draft,11,2026-08-18,-744.1
-initial draft,11,2026-08-25,-733.4
-initial draft,11,2026-09-01,-704.6
-initial draft,11,2026-09-08,-690.5
-initial draft,11,2026-09-15,-680.8
-initial draft,11,2026-09-22,-788.8
-initial draft,11,2026-09-29,-849.3
-initial draft,11,2026-10-06,-869.5
-initial draft,11,2026-10-13,-862.1
-initial draft,11,2026-10-20,-874
-initial draft,11,2026-10-27,-924.9
-initial draft,11,2026-11-03,-942.4
-initial draft,11,2026-11-10,-1001.6
-initial draft,11,2026-11-17,-1055.4
-initial draft,11,2026-11-24,-1077.3
-initial draft,11,2026-11-25,-1080.7
-initial draft,11,2026-11-26,-1084.4
-initial draft,11,2026-11-27,-1088.2
-initial draft,11,2026-11-28,-1092.9
-initial draft,11,2026-11-29,-1097.7
-initial draft,11,2026-11-30,-1102.9
-initial draft,11,2026-12-01,-1122.3
-initial draft,11,2026-12-02,-1127.7
-initial draft,11,2026-12-03,-1132.1
-initial draft,11,2026-12-04,-1134.9
-initial draft,11,2026-12-05,-1136.1
-initial draft,11,2026-12-06,-1135.7
-initial draft,11,2026-12-07,-1133.9
-initial draft,11,2026-12-08,-1167.2
-initial draft,11,2026-12-09,-1165.4
-initial draft,11,2026-12-10,-1164.2
-initial draft,11,2026-12-11,-1161.9
-initial draft,11,2026-12-12,-1163.2
-initial draft,11,2026-12-13,-1164.7
-initial draft,11,2026-12-14,-1167.5
-initial draft,11,2026-12-15,-1171.5
-initial draft,11,2026-12-16,-1176.9
-initial draft,11,2026-12-17,-1182.8
-initial draft,11,2026-12-19,-1194.9
-initial draft,11,2026-12-20,-1201
-initial draft,11,2026-12-21,-1206.4
-initial draft,11,2026-12-22,-1234.6
-initial draft,11,2026-12-23,-1235.6
-initial draft,11,2026-12-24,-1237.1
-initial draft,5,2024-08-23,-735.6
-initial draft,5,2024-12-19,-589.3
-initial draft,5,2025-01-05,-579.7
-initial draft,5,2025-01-08,-579.7
-initial draft,5,2025-05-10,-599.2
-initial draft,5,2025-06-04,-647.2
-initial draft,5,2025-06-17,-615.3
-initial draft,5,2025-06-27,-635.1
-initial draft,5,2025-07-01,-635.6
-initial draft,5,2025-07-08,-641.1
-initial draft,5,2025-07-17,-612.9
-initial draft,5,2025-07-22,-612.9
-initial draft,5,2025-08-05,-629.2
-initial draft,5,2025-08-16,-636.1
-initial draft,5,2025-08-20,-636.1
-initial draft,5,2025-08-29,-651.8
-initial draft,5,2025-09-03,-650.8
-initial draft,5,2025-09-09,-616.4
-initial draft,5,2025-09-16,-581.6
-initial draft,5,2025-09-23,-634.7
-initial draft,5,2025-09-30,-650
-initial draft,5,2025-10-07,-603.9
-initial draft,5,2025-10-14,-618.2
-initial draft,5,2025-10-21,-603.1
-initial draft,5,2025-10-28,-651
-initial draft,5,2025-11-04,-682.1
-initial draft,5,2025-11-11,-651.8
-initial draft,5,2025-11-18,-631.7
-initial draft,5,2025-11-25,-671.1
-initial draft,5,2025-12-02,-667.2
-initial draft,5,2025-12-09,-650.8
-initial draft,5,2025-12-16,-587.4
-initial draft,5,2025-12-23,-527.5
-initial draft,5,2025-12-30,-469.2
-initial draft,5,2026-01-06,-444.7
-initial draft,5,2026-01-13,-440.4
-initial draft,5,2026-01-21,-432.2
-initial draft,5,2026-01-27,-435
-initial draft,5,2026-02-03,-431.6
-initial draft,5,2026-02-10,-427.9
-initial draft,5,2026-02-18,-425.2
-initial draft,5,2026-02-24,-422.5
-initial draft,5,2026-03-03,-424.8
-initial draft,5,2026-03-10,-424.3
-initial draft,5,2026-03-20,-391.2
-initial draft,5,2026-03-24,-388
-initial draft,5,2026-03-31,-389.1
-initial draft,5,2026-04-07,-400.9
-initial draft,5,2026-04-14,-397.8
-initial draft,5,2026-04-21,-389.8
-initial draft,5,2026-05-02,-416.6
-initial draft,5,2026-05-05,-416.3
-initial draft,5,2026-05-12,-418.3
-initial draft,5,2026-05-19,-415.3
-initial draft,5,2026-05-26,-407.7
-initial draft,5,2026-06-11,-408.8
-initial draft,5,2026-06-16,-408.7
-initial draft,5,2026-06-23,-412.6
-initial draft,5,2026-07-02,-410.4
-initial draft,5,2026-07-07,-409.1
-initial draft,5,2026-07-14,-412.5
-initial draft,5,2026-07-21,-411
-initial draft,5,2026-07-28,-413.1
-initial draft,5,2026-08-04,-428.4
-initial draft,5,2026-08-11,-413
-initial draft,5,2026-08-18,-398.8
-initial draft,5,2026-08-25,-398.8
-initial draft,5,2026-09-01,-397.8
-initial draft,5,2026-09-08,-415.4
-initial draft,5,2026-09-15,-397.6
-initial draft,5,2026-09-22,-400.6
-initial draft,5,2026-09-29,-377.4
-initial draft,5,2026-10-06,-344.5
-initial draft,5,2026-10-13,-356
-initial draft,5,2026-10-20,-362.5
-initial draft,5,2026-10-27,-383.6
-initial draft,5,2026-11-03,-349.6
-initial draft,5,2026-11-10,-303.5
-initial draft,5,2026-11-17,-249.7
-initial draft,5,2026-11-24,-249.5
-initial draft,5,2026-11-25,-253.8
-initial draft,5,2026-11-26,-257.9
-initial draft,5,2026-11-27,-262.5
-initial draft,5,2026-11-28,-264.8
-initial draft,5,2026-11-29,-267.2
-initial draft,5,2026-11-30,-269
-initial draft,5,2026-12-01,-271.2
-initial draft,5,2026-12-02,-273.6
-initial draft,5,2026-12-03,-275.8
-initial draft,5,2026-12-04,-277.4
-initial draft,5,2026-12-05,-279
-initial draft,5,2026-12-06,-280.4
-initial draft,5,2026-12-07,-280.9
-initial draft,5,2026-12-08,-264.3
-initial draft,5,2026-12-09,-263.8
-initial draft,5,2026-12-10,-263.2
-initial draft,5,2026-12-11,-262.6
-initial draft,5,2026-12-12,-261.9
-initial draft,5,2026-12-13,-261.8
-initial draft,5,2026-12-14,-262.3
-initial draft,5,2026-12-15,-277.5
-initial draft,5,2026-12-16,-278.5
-initial draft,5,2026-12-17,-280
-initial draft,5,2026-12-19,-283
-initial draft,5,2026-12-20,-284.5
-initial draft,5,2026-12-21,-285.9
-initial draft,5,2026-12-22,-271
-initial draft,5,2026-12-23,-272
-initial draft,5,2026-12-24,-273.3
-initial draft,2,2024-08-23,-545.4
-initial draft,2,2024-12-19,-470.8
-initial draft,2,2025-01-05,-386.9
-initial draft,2,2025-01-08,-386.9
-initial draft,2,2025-05-10,-427.1
-initial draft,2,2025-06-04,-433.6
-initial draft,2,2025-06-17,-431.4
-initial draft,2,2025-06-27,-453.4
-initial draft,2,2025-07-01,-451.7
-initial draft,2,2025-07-08,-431.1
-initial draft,2,2025-07-17,-412.7
-initial draft,2,2025-07-22,-412.7
-initial draft,2,2025-08-05,-377.4
-initial draft,2,2025-08-16,-378.9
-initial draft,2,2025-08-20,-378.9
-initial draft,2,2025-08-29,-395
-initial draft,2,2025-09-03,-391.9
-initial draft,2,2025-09-09,-368.4
-initial draft,2,2025-09-16,-380.7
-initial draft,2,2025-09-23,-406.4
-initial draft,2,2025-09-30,-400.3
-initial draft,2,2025-10-07,-365.9
-initial draft,2,2025-10-14,-289.7
-initial draft,2,2025-10-21,-258.7
-initial draft,2,2025-10-28,-222.3
-initial draft,2,2025-11-04,-170.2
-initial draft,2,2025-11-11,-127.6
-initial draft,2,2025-11-18,-87.6
-initial draft,2,2025-11-25,-127.4
-initial draft,2,2025-12-02,-82.1
-initial draft,2,2025-12-09,-124.1
-initial draft,2,2025-12-16,-121.7
-initial draft,2,2025-12-23,-121.5
-initial draft,2,2025-12-30,-143.6
-initial draft,2,2026-01-06,-136.7
-initial draft,2,2026-01-13,-125.5
-initial draft,2,2026-01-21,-131.2
-initial draft,2,2026-01-27,-131.4
-initial draft,2,2026-02-03,-125.4
-initial draft,2,2026-02-10,-121.2
-initial draft,2,2026-02-18,-85.3
-initial draft,2,2026-02-24,-70.5
-initial draft,2,2026-03-03,-68.1
-initial draft,2,2026-03-10,-46
-initial draft,2,2026-03-20,-9.8
-initial draft,2,2026-03-24,-7
-initial draft,2,2026-03-31,-8.8
-initial draft,2,2026-04-07,-26
-initial draft,2,2026-04-14,-29.6
-initial draft,2,2026-04-21,-35.5
-initial draft,2,2026-05-02,-73.1
-initial draft,2,2026-05-05,-71.9
-initial draft,2,2026-05-12,-72.6
-initial draft,2,2026-05-19,-89.5
-initial draft,2,2026-05-26,-84
-initial draft,2,2026-06-11,-91
-initial draft,2,2026-06-16,-91.4
-initial draft,2,2026-06-23,-92.2
-initial draft,2,2026-07-02,-83.4
-initial draft,2,2026-07-07,-80.2
-initial draft,2,2026-07-14,-85.6
-initial draft,2,2026-07-21,-96.7
-initial draft,2,2026-07-28,-114.8
-initial draft,2,2026-08-04,-108.1
-initial draft,2,2026-08-11,-130.2
-initial draft,2,2026-08-18,-142.6
-initial draft,2,2026-08-25,-160.4
-initial draft,2,2026-09-01,-176.5
-initial draft,2,2026-09-08,-188.8
-initial draft,2,2026-09-15,-164.9
-initial draft,2,2026-09-22,-81.2
-initial draft,2,2026-09-29,-99.4
-initial draft,2,2026-10-06,-61
-initial draft,2,2026-10-13,-20.9
-initial draft,2,2026-10-20,6.5
-initial draft,2,2026-10-27,-9.2
-initial draft,2,2026-11-03,-40.5
-initial draft,2,2026-11-10,8.4
-initial draft,2,2026-11-17,65.8
-initial draft,2,2026-11-24,84.4
-initial draft,2,2026-11-25,82
-initial draft,2,2026-11-26,80.8
-initial draft,2,2026-11-27,80.3
-initial draft,2,2026-11-28,80.4
-initial draft,2,2026-11-29,79.9
-initial draft,2,2026-11-30,79.1
-initial draft,2,2026-12-01,84.8
-initial draft,2,2026-12-02,82.9
-initial draft,2,2026-12-03,79.9
-initial draft,2,2026-12-04,78.1
-initial draft,2,2026-12-05,74.9
-initial draft,2,2026-12-06,73.3
-initial draft,2,2026-12-07,72.1
-initial draft,2,2026-12-08,103.8
-initial draft,2,2026-12-09,100.6
-initial draft,2,2026-12-10,99.3
-initial draft,2,2026-12-11,97.8
-initial draft,2,2026-12-12,95.8
-initial draft,2,2026-12-13,94.6
-initial draft,2,2026-12-14,93.6
-initial draft,2,2026-12-15,119.1
-initial draft,2,2026-12-16,118.3
-initial draft,2,2026-12-17,117.6
-initial draft,2,2026-12-19,116.1
-initial draft,2,2026-12-20,115.4
-initial draft,2,2026-12-21,114.8
-initial draft,2,2026-12-22,107.4
-initial draft,2,2026-12-23,106.9
-initial draft,2,2026-12-24,106.4
-initial draft,7,2024-08-23,-107.8
-initial draft,7,2024-12-19,217.7
-initial draft,7,2025-01-05,309.7
-initial draft,7,2025-01-08,309.7
-initial draft,7,2025-05-10,27.9
-initial draft,7,2025-06-04,-39.9
-initial draft,7,2025-06-17,-43.1
-initial draft,7,2025-06-27,-10
-initial draft,7,2025-07-01,-9.2
-initial draft,7,2025-07-08,-2.9
-initial draft,7,2025-07-17,58.3
-initial draft,7,2025-07-22,58.3
-initial draft,7,2025-08-05,87.4
-initial draft,7,2025-08-16,90
-initial draft,7,2025-08-20,90
-initial draft,7,2025-08-29,71.2
-initial draft,7,2025-09-03,70.7
-initial draft,7,2025-09-09,51.5
-initial draft,7,2025-09-16,46.4
-initial draft,7,2025-09-23,65
-initial draft,7,2025-09-30,80.4
-initial draft,7,2025-10-07,87.6
-initial draft,7,2025-10-14,171.5
-initial draft,7,2025-10-21,247
-initial draft,7,2025-10-28,270.8
-initial draft,7,2025-11-04,393.2
-initial draft,7,2025-11-11,422.2
-initial draft,7,2025-11-18,410.5
-initial draft,7,2025-11-25,374.4
-initial draft,7,2025-12-02,364
-initial draft,7,2025-12-09,374.7
-initial draft,7,2025-12-16,381.5
-initial draft,7,2025-12-23,431.2
-initial draft,7,2025-12-30,417.5
-initial draft,7,2026-01-06,398
-initial draft,7,2026-01-13,380.2
-initial draft,7,2026-01-21,361.6
-initial draft,7,2026-01-27,356.1
-initial draft,7,2026-02-03,364.7
-initial draft,7,2026-02-10,368.8
-initial draft,7,2026-02-18,406.2
-initial draft,7,2026-02-24,406.7
-initial draft,7,2026-03-03,406
-initial draft,7,2026-03-10,394.8
-initial draft,7,2026-03-20,416.6
-initial draft,7,2026-03-24,419.6
-initial draft,7,2026-03-31,413.8
-initial draft,7,2026-04-07,404
-initial draft,7,2026-04-14,383.6
-initial draft,7,2026-04-21,384.6
-initial draft,7,2026-05-02,365.6
-initial draft,7,2026-05-05,366.6
-initial draft,7,2026-05-12,371.4
-initial draft,7,2026-05-19,356.1
-initial draft,7,2026-05-26,356.1
-initial draft,7,2026-06-11,342.2
-initial draft,7,2026-06-16,338.2
-initial draft,7,2026-06-23,336.1
-initial draft,7,2026-07-02,340.6
-initial draft,7,2026-07-07,341.1
-initial draft,7,2026-07-14,339.7
-initial draft,7,2026-07-21,333.1
-initial draft,7,2026-07-28,335.5
-initial draft,7,2026-08-04,341.8
-initial draft,7,2026-08-11,357.2
-initial draft,7,2026-08-18,350.5
-initial draft,7,2026-08-25,347.7
-initial draft,7,2026-09-01,340
-initial draft,7,2026-09-08,343.5
-initial draft,7,2026-09-15,400.5
-initial draft,7,2026-09-22,419.2
-initial draft,7,2026-09-29,448.1
-initial draft,7,2026-10-06,506.2
-initial draft,7,2026-10-13,447.5
-initial draft,7,2026-10-20,424
-initial draft,7,2026-10-27,402.8
-initial draft,7,2026-11-03,361.2
-initial draft,7,2026-11-10,341.8
-initial draft,7,2026-11-17,317.1
-initial draft,7,2026-11-24,307.6
-initial draft,7,2026-11-25,303.3
-initial draft,7,2026-11-26,299
-initial draft,7,2026-11-27,294.6
-initial draft,7,2026-11-28,290.5
-initial draft,7,2026-11-29,286.3
-initial draft,7,2026-11-30,280.8
-initial draft,7,2026-12-01,308.4
-initial draft,7,2026-12-02,306
-initial draft,7,2026-12-03,304.5
-initial draft,7,2026-12-04,303.7
-initial draft,7,2026-12-05,303.7
-initial draft,7,2026-12-06,304.4
-initial draft,7,2026-12-07,305.1
-initial draft,7,2026-12-08,287.9
-initial draft,7,2026-12-09,289
-initial draft,7,2026-12-10,290.2
-initial draft,7,2026-12-11,290.5
-initial draft,7,2026-12-12,292.2
-initial draft,7,2026-12-13,292.6
-initial draft,7,2026-12-14,292.8
-initial draft,7,2026-12-15,352.3
-initial draft,7,2026-12-16,351.4
-initial draft,7,2026-12-17,350.9
-initial draft,7,2026-12-19,349.9
-initial draft,7,2026-12-20,349.7
-initial draft,7,2026-12-21,349.3
-initial draft,7,2026-12-22,360.5
-initial draft,7,2026-12-23,360
-initial draft,7,2026-12-24,359.5
+initial draft,6,2024-08-23,-660.2
+initial draft,6,2024-12-19,-361.2
+initial draft,6,2025-01-05,-369.7
+initial draft,6,2025-01-08,-369.7
+initial draft,6,2025-05-10,-430.8
+initial draft,6,2025-06-04,-426.3
+initial draft,6,2025-06-17,-468.9
+initial draft,6,2025-06-27,-471.3
+initial draft,6,2025-07-01,-471.9
+initial draft,6,2025-07-08,-479.5
+initial draft,6,2025-07-17,-462.8
+initial draft,6,2025-07-22,-462.8
+initial draft,6,2025-08-05,-453.3
+initial draft,6,2025-08-16,-420.5
+initial draft,6,2025-08-20,-420.5
+initial draft,6,2025-08-29,-416.9
+initial draft,6,2025-09-03,-417.3
+initial draft,6,2025-09-09,-427.6
+initial draft,6,2025-09-16,-455.5
+initial draft,6,2025-09-23,-449.3
+initial draft,6,2025-09-30,-472.9
+initial draft,6,2025-10-07,-468.7
+initial draft,6,2025-10-14,-459.2
+initial draft,6,2025-10-21,-398.6
+initial draft,6,2025-10-28,-356.5
+initial draft,6,2025-11-04,-363.9
+initial draft,6,2025-11-11,-318.5
+initial draft,6,2025-11-18,-297.7
+initial draft,6,2025-11-25,-255.8
+initial draft,6,2025-12-02,-206.3
+initial draft,6,2025-12-09,-136.9
+initial draft,6,2025-12-16,-100.3
+initial draft,6,2025-12-23,-68.5
+initial draft,6,2025-12-30,-52.6
+initial draft,6,2026-01-06,-48.4
+initial draft,6,2026-01-13,-44
+initial draft,6,2026-01-21,-43.2
+initial draft,6,2026-01-27,-43.2
+initial draft,6,2026-02-03,-36.3
+initial draft,6,2026-02-10,-32.8
+initial draft,6,2026-02-18,-20
+initial draft,6,2026-02-24,-9.7
+initial draft,6,2026-03-03,-0.5
+initial draft,6,2026-03-10,6.5
+initial draft,6,2026-03-20,-0
+initial draft,6,2026-03-24,3.7
+initial draft,6,2026-03-31,5.1
+initial draft,6,2026-04-07,5.7
+initial draft,6,2026-04-14,2.3
+initial draft,6,2026-04-21,8.8
+initial draft,6,2026-05-02,22.8
+initial draft,6,2026-05-05,23.4
+initial draft,6,2026-05-12,25.5
+initial draft,6,2026-05-19,24.3
+initial draft,6,2026-05-26,22.5
+initial draft,6,2026-06-11,37.9
+initial draft,6,2026-06-16,39.1
+initial draft,6,2026-06-23,36.5
+initial draft,6,2026-07-02,25.2
+initial draft,6,2026-07-07,26
+initial draft,6,2026-07-14,31.2
+initial draft,6,2026-07-21,41.6
+initial draft,6,2026-07-28,42.3
+initial draft,6,2026-08-04,44.5
+initial draft,6,2026-08-11,49.9
+initial draft,6,2026-08-18,59.1
+initial draft,6,2026-08-25,65.7
+initial draft,6,2026-09-01,93.4
+initial draft,6,2026-09-08,127.2
+initial draft,6,2026-09-15,206.5
+initial draft,6,2026-09-22,269.8
+initial draft,6,2026-09-29,331.5
+initial draft,6,2026-10-06,377.1
+initial draft,6,2026-10-13,420.3
+initial draft,6,2026-10-20,468.6
+initial draft,6,2026-10-27,487.1
+initial draft,6,2026-11-03,577.1
+initial draft,6,2026-11-10,591.7
+initial draft,6,2026-11-17,617.8
+initial draft,6,2026-11-24,624.7
+initial draft,6,2026-11-25,621.6
+initial draft,6,2026-11-26,619.9
+initial draft,6,2026-11-27,619.1
+initial draft,6,2026-11-28,618.9
+initial draft,6,2026-11-29,619.8
+initial draft,6,2026-11-30,620.6
+initial draft,6,2026-12-01,693.7
+initial draft,6,2026-12-02,692.9
+initial draft,6,2026-12-03,692.4
+initial draft,6,2026-12-04,689.1
+initial draft,6,2026-12-05,686.1
+initial draft,6,2026-12-06,683.6
+initial draft,6,2026-12-07,680.1
+initial draft,6,2026-12-08,714.4
+initial draft,6,2026-12-09,711.3
+initial draft,6,2026-12-10,707.7
+initial draft,6,2026-12-11,704.4
+initial draft,6,2026-12-12,704.2
+initial draft,6,2026-12-13,702.3
+initial draft,6,2026-12-14,700.9
+initial draft,6,2026-12-15,727.9
+initial draft,6,2026-12-16,726.9
+initial draft,6,2026-12-17,726.8
+initial draft,6,2026-12-19,727.5
+initial draft,6,2026-12-20,728.8
+initial draft,6,2026-12-21,731
+initial draft,6,2026-12-22,810.7
+initial draft,6,2026-12-23,815
+initial draft,6,2026-12-24,819.3
+initial draft,6,2026-12-25,825.4
+initial draft,1,2024-08-23,-694.3
+initial draft,1,2024-12-19,-498
+initial draft,1,2025-01-05,-473.2
+initial draft,1,2025-01-08,-473.2
+initial draft,1,2025-05-10,-539.9
+initial draft,1,2025-06-04,-580.5
+initial draft,1,2025-06-17,-607.8
+initial draft,1,2025-06-27,-617.5
+initial draft,1,2025-07-01,-614.3
+initial draft,1,2025-07-08,-611.8
+initial draft,1,2025-07-17,-614.7
+initial draft,1,2025-07-22,-614.7
+initial draft,1,2025-08-05,-635.1
+initial draft,1,2025-08-16,-645.2
+initial draft,1,2025-08-20,-645.2
+initial draft,1,2025-08-29,-652.5
+initial draft,1,2025-09-03,-658.5
+initial draft,1,2025-09-09,-658.7
+initial draft,1,2025-09-16,-663.1
+initial draft,1,2025-09-23,-677.7
+initial draft,1,2025-09-30,-589.5
+initial draft,1,2025-10-07,-544.3
+initial draft,1,2025-10-14,-548.6
+initial draft,1,2025-10-21,-523.2
+initial draft,1,2025-10-28,-516.3
+initial draft,1,2025-11-04,-493.6
+initial draft,1,2025-11-11,-541.8
+initial draft,1,2025-11-18,-556.6
+initial draft,1,2025-11-25,-578.4
+initial draft,1,2025-12-02,-555.6
+initial draft,1,2025-12-09,-509.9
+initial draft,1,2025-12-16,-496.7
+initial draft,1,2025-12-23,-470
+initial draft,1,2025-12-30,-496.4
+initial draft,1,2026-01-06,-527.1
+initial draft,1,2026-01-13,-531.6
+initial draft,1,2026-01-21,-545.3
+initial draft,1,2026-01-27,-544.5
+initial draft,1,2026-02-03,-535
+initial draft,1,2026-02-10,-528.4
+initial draft,1,2026-02-18,-514.1
+initial draft,1,2026-02-24,-506.9
+initial draft,1,2026-03-03,-476
+initial draft,1,2026-03-10,-451.9
+initial draft,1,2026-03-20,-406.8
+initial draft,1,2026-03-24,-404.5
+initial draft,1,2026-03-31,-407
+initial draft,1,2026-04-07,-407.8
+initial draft,1,2026-04-14,-408.9
+initial draft,1,2026-04-21,-409.7
+initial draft,1,2026-05-02,-459.7
+initial draft,1,2026-05-05,-459.6
+initial draft,1,2026-05-12,-456.8
+initial draft,1,2026-05-19,-465.3
+initial draft,1,2026-05-26,-470.6
+initial draft,1,2026-06-11,-465.4
+initial draft,1,2026-06-16,-463.8
+initial draft,1,2026-06-23,-462.3
+initial draft,1,2026-07-02,-467.2
+initial draft,1,2026-07-07,-469.1
+initial draft,1,2026-07-14,-473.6
+initial draft,1,2026-07-21,-482.7
+initial draft,1,2026-07-28,-479.9
+initial draft,1,2026-08-04,-472.3
+initial draft,1,2026-08-11,-394.3
+initial draft,1,2026-08-18,-405.9
+initial draft,1,2026-08-25,-434.1
+initial draft,1,2026-09-01,-462
+initial draft,1,2026-09-08,-476.8
+initial draft,1,2026-09-15,-492.7
+initial draft,1,2026-09-22,-528.7
+initial draft,1,2026-09-29,-538.7
+initial draft,1,2026-10-06,-517.7
+initial draft,1,2026-10-13,-503.9
+initial draft,1,2026-10-20,-513.5
+initial draft,1,2026-10-27,-548.6
+initial draft,1,2026-11-03,-489.6
+initial draft,1,2026-11-10,-495.9
+initial draft,1,2026-11-17,-472.1
+initial draft,1,2026-11-24,-406.3
+initial draft,1,2026-11-25,-404.1
+initial draft,1,2026-11-26,-403.2
+initial draft,1,2026-11-27,-403.5
+initial draft,1,2026-11-28,-405
+initial draft,1,2026-11-29,-407.8
+initial draft,1,2026-11-30,-410.7
+initial draft,1,2026-12-01,-437.4
+initial draft,1,2026-12-02,-441.3
+initial draft,1,2026-12-03,-445
+initial draft,1,2026-12-04,-448.5
+initial draft,1,2026-12-05,-451.8
+initial draft,1,2026-12-06,-454.7
+initial draft,1,2026-12-07,-457.6
+initial draft,1,2026-12-08,-470.2
+initial draft,1,2026-12-09,-473.5
+initial draft,1,2026-12-10,-477
+initial draft,1,2026-12-11,-480.3
+initial draft,1,2026-12-12,-482.4
+initial draft,1,2026-12-13,-485.9
+initial draft,1,2026-12-14,-489.6
+initial draft,1,2026-12-15,-519.3
+initial draft,1,2026-12-16,-523.1
+initial draft,1,2026-12-17,-527.1
+initial draft,1,2026-12-19,-535
+initial draft,1,2026-12-20,-538.7
+initial draft,1,2026-12-21,-541.9
+initial draft,1,2026-12-22,-559.9
+initial draft,1,2026-12-23,-564.5
+initial draft,1,2026-12-24,-568.3
+initial draft,1,2026-12-25,-572.5
+initial draft,9,2024-08-23,-858.4
+initial draft,9,2024-12-19,-760.2
+initial draft,9,2025-01-05,-676.3
+initial draft,9,2025-01-08,-676.3
+initial draft,9,2025-05-10,-723.3
+initial draft,9,2025-06-04,-752
+initial draft,9,2025-06-17,-762.8
+initial draft,9,2025-06-27,-760.3
+initial draft,9,2025-07-01,-762.4
+initial draft,9,2025-07-08,-756.4
+initial draft,9,2025-07-17,-737.5
+initial draft,9,2025-07-22,-737.5
+initial draft,9,2025-08-05,-778.2
+initial draft,9,2025-08-16,-783.9
+initial draft,9,2025-08-20,-783.9
+initial draft,9,2025-08-29,-733.1
+initial draft,9,2025-09-03,-744.3
+initial draft,9,2025-09-09,-739.5
+initial draft,9,2025-09-16,-701.5
+initial draft,9,2025-09-23,-683.6
+initial draft,9,2025-09-30,-691.5
+initial draft,9,2025-10-07,-624.5
+initial draft,9,2025-10-14,-592.5
+initial draft,9,2025-10-21,-529
+initial draft,9,2025-10-28,-514.1
+initial draft,9,2025-11-04,-465.5
+initial draft,9,2025-11-11,-420
+initial draft,9,2025-11-18,-408.2
+initial draft,9,2025-11-25,-395.2
+initial draft,9,2025-12-02,-368.8
+initial draft,9,2025-12-09,-397.6
+initial draft,9,2025-12-16,-376.5
+initial draft,9,2025-12-23,-343.2
+initial draft,9,2025-12-30,-345.7
+initial draft,9,2026-01-06,-379.8
+initial draft,9,2026-01-13,-381.6
+initial draft,9,2026-01-21,-375.8
+initial draft,9,2026-01-27,-372.6
+initial draft,9,2026-02-03,-377
+initial draft,9,2026-02-10,-377.6
+initial draft,9,2026-02-18,-376.2
+initial draft,9,2026-02-24,-367
+initial draft,9,2026-03-03,-367.5
+initial draft,9,2026-03-10,-352.2
+initial draft,9,2026-03-20,-295.1
+initial draft,9,2026-03-24,-298.8
+initial draft,9,2026-03-31,-308.4
+initial draft,9,2026-04-07,-309.3
+initial draft,9,2026-04-14,-305.9
+initial draft,9,2026-04-21,-311.3
+initial draft,9,2026-05-02,-356.3
+initial draft,9,2026-05-05,-357.8
+initial draft,9,2026-05-12,-362
+initial draft,9,2026-05-19,-369
+initial draft,9,2026-05-26,-365.9
+initial draft,9,2026-06-11,-368
+initial draft,9,2026-06-16,-371.5
+initial draft,9,2026-06-23,-364.4
+initial draft,9,2026-07-02,-371.3
+initial draft,9,2026-07-07,-370.6
+initial draft,9,2026-07-14,-351.4
+initial draft,9,2026-07-21,-342.4
+initial draft,9,2026-07-28,-338
+initial draft,9,2026-08-04,-340.4
+initial draft,9,2026-08-11,-325.1
+initial draft,9,2026-08-18,-326.2
+initial draft,9,2026-08-25,-329.9
+initial draft,9,2026-09-01,-322.7
+initial draft,9,2026-09-08,-338.4
+initial draft,9,2026-09-15,-315.2
+initial draft,9,2026-09-22,-229.7
+initial draft,9,2026-09-29,-158.6
+initial draft,9,2026-10-06,-129.4
+initial draft,9,2026-10-13,-103.4
+initial draft,9,2026-10-20,-94.7
+initial draft,9,2026-10-27,-146.2
+initial draft,9,2026-11-03,-174
+initial draft,9,2026-11-10,-214.2
+initial draft,9,2026-11-17,-196.7
+initial draft,9,2026-11-24,-161.6
+initial draft,9,2026-11-25,-161.6
+initial draft,9,2026-11-26,-161.3
+initial draft,9,2026-11-27,-160.9
+initial draft,9,2026-11-28,-160.5
+initial draft,9,2026-11-29,-160.4
+initial draft,9,2026-11-30,-160
+initial draft,9,2026-12-01,-118.3
+initial draft,9,2026-12-02,-118.3
+initial draft,9,2026-12-03,-118.6
+initial draft,9,2026-12-04,-119.2
+initial draft,9,2026-12-05,-120.4
+initial draft,9,2026-12-06,-122.1
+initial draft,9,2026-12-07,-124.3
+initial draft,9,2026-12-08,-116.9
+initial draft,9,2026-12-09,-119.8
+initial draft,9,2026-12-10,-121.9
+initial draft,9,2026-12-11,-125
+initial draft,9,2026-12-12,-126.2
+initial draft,9,2026-12-13,-127.1
+initial draft,9,2026-12-14,-128.8
+initial draft,9,2026-12-15,-94.8
+initial draft,9,2026-12-16,-95.7
+initial draft,9,2026-12-17,-96.6
+initial draft,9,2026-12-19,-97.8
+initial draft,9,2026-12-20,-98.1
+initial draft,9,2026-12-21,-98
+initial draft,9,2026-12-22,-96
+initial draft,9,2026-12-23,-96.4
+initial draft,9,2026-12-24,-97
+initial draft,9,2026-12-25,-97.5
+initial draft,10,2024-08-23,-901.4
+initial draft,10,2024-12-19,-567.2
+initial draft,10,2025-01-05,-608.4
+initial draft,10,2025-01-08,-608.4
+initial draft,10,2025-05-10,-656.2
+initial draft,10,2025-06-04,-659.5
+initial draft,10,2025-06-17,-603.5
+initial draft,10,2025-06-27,-627.1
+initial draft,10,2025-07-01,-625.6
+initial draft,10,2025-07-08,-626.8
+initial draft,10,2025-07-17,-587.3
+initial draft,10,2025-07-22,-587.3
+initial draft,10,2025-08-05,-592.8
+initial draft,10,2025-08-16,-597.4
+initial draft,10,2025-08-20,-597.4
+initial draft,10,2025-08-29,-616.4
+initial draft,10,2025-09-03,-620.8
+initial draft,10,2025-09-09,-627.3
+initial draft,10,2025-09-16,-658.9
+initial draft,10,2025-09-23,-828.8
+initial draft,10,2025-09-30,-940.8
+initial draft,10,2025-10-07,-981
+initial draft,10,2025-10-14,-1021
+initial draft,10,2025-10-21,-1066.3
+initial draft,10,2025-10-28,-1053.4
+initial draft,10,2025-11-04,-1032.9
+initial draft,10,2025-11-11,-992.7
+initial draft,10,2025-11-18,-912.5
+initial draft,10,2025-11-25,-893.8
+initial draft,10,2025-12-02,-844.3
+initial draft,10,2025-12-09,-818.6
+initial draft,10,2025-12-16,-807.7
+initial draft,10,2025-12-23,-753.4
+initial draft,10,2025-12-30,-724.1
+initial draft,10,2026-01-06,-697.6
+initial draft,10,2026-01-13,-706.6
+initial draft,10,2026-01-21,-802.8
+initial draft,10,2026-01-27,-803.5
+initial draft,10,2026-02-03,-804.8
+initial draft,10,2026-02-10,-804.3
+initial draft,10,2026-02-18,-811.2
+initial draft,10,2026-02-24,-814.5
+initial draft,10,2026-03-03,-818.4
+initial draft,10,2026-03-10,-820.4
+initial draft,10,2026-03-20,-790.4
+initial draft,10,2026-03-24,-790.5
+initial draft,10,2026-03-31,-787.9
+initial draft,10,2026-04-07,-789.5
+initial draft,10,2026-04-14,-771.3
+initial draft,10,2026-04-21,-772.2
+initial draft,10,2026-05-02,-814.5
+initial draft,10,2026-05-05,-816.1
+initial draft,10,2026-05-12,-830.8
+initial draft,10,2026-05-19,-837
+initial draft,10,2026-05-26,-832.1
+initial draft,10,2026-06-11,-785.2
+initial draft,10,2026-06-16,-784
+initial draft,10,2026-06-23,-788.3
+initial draft,10,2026-07-02,-787.4
+initial draft,10,2026-07-07,-785.8
+initial draft,10,2026-07-14,-793.5
+initial draft,10,2026-07-21,-797.7
+initial draft,10,2026-07-28,-783.6
+initial draft,10,2026-08-04,-769
+initial draft,10,2026-08-11,-775.7
+initial draft,10,2026-08-18,-785.9
+initial draft,10,2026-08-25,-787
+initial draft,10,2026-09-01,-761.6
+initial draft,10,2026-09-08,-764.2
+initial draft,10,2026-09-15,-750.3
+initial draft,10,2026-09-22,-705.5
+initial draft,10,2026-09-29,-580.8
+initial draft,10,2026-10-06,-542.4
+initial draft,10,2026-10-13,-468.2
+initial draft,10,2026-10-20,-433.8
+initial draft,10,2026-10-27,-470.5
+initial draft,10,2026-11-03,-488.2
+initial draft,10,2026-11-10,-416.9
+initial draft,10,2026-11-17,-346.6
+initial draft,10,2026-11-24,-319
+initial draft,10,2026-11-25,-320
+initial draft,10,2026-11-26,-320.8
+initial draft,10,2026-11-27,-324.2
+initial draft,10,2026-11-28,-327.3
+initial draft,10,2026-11-29,-329.9
+initial draft,10,2026-11-30,-331.1
+initial draft,10,2026-12-01,-318.8
+initial draft,10,2026-12-02,-321.2
+initial draft,10,2026-12-03,-323
+initial draft,10,2026-12-04,-324.5
+initial draft,10,2026-12-05,-325.5
+initial draft,10,2026-12-06,-326.2
+initial draft,10,2026-12-07,-326.6
+initial draft,10,2026-12-08,-321
+initial draft,10,2026-12-09,-321.5
+initial draft,10,2026-12-10,-322
+initial draft,10,2026-12-11,-322.8
+initial draft,10,2026-12-12,-323.6
+initial draft,10,2026-12-13,-325
+initial draft,10,2026-12-14,-326.3
+initial draft,10,2026-12-15,-317.9
+initial draft,10,2026-12-16,-319.9
+initial draft,10,2026-12-17,-323.9
+initial draft,10,2026-12-19,-333.4
+initial draft,10,2026-12-20,-337.5
+initial draft,10,2026-12-21,-341.2
+initial draft,10,2026-12-22,-330.3
+initial draft,10,2026-12-23,-333.3
+initial draft,10,2026-12-24,-332.5
+initial draft,10,2026-12-25,-329.8
+initial draft,3,2024-08-23,-680.8
+initial draft,3,2024-12-19,-628.1
+initial draft,3,2025-01-05,-671.3
+initial draft,3,2025-01-08,-671.3
+initial draft,3,2025-05-10,-708.8
+initial draft,3,2025-06-04,-773.7
+initial draft,3,2025-06-17,-791.2
+initial draft,3,2025-06-27,-777
+initial draft,3,2025-07-01,-776
+initial draft,3,2025-07-08,-769.9
+initial draft,3,2025-07-17,-763.2
+initial draft,3,2025-07-22,-763.2
+initial draft,3,2025-08-05,-843.2
+initial draft,3,2025-08-16,-850.6
+initial draft,3,2025-08-20,-850.6
+initial draft,3,2025-08-29,-869.2
+initial draft,3,2025-09-03,-873.1
+initial draft,3,2025-09-09,-911.8
+initial draft,3,2025-09-16,-885.1
+initial draft,3,2025-09-23,-878
+initial draft,3,2025-09-30,-848.7
+initial draft,3,2025-10-07,-784.7
+initial draft,3,2025-10-14,-783.1
+initial draft,3,2025-10-21,-797.3
+initial draft,3,2025-10-28,-797.7
+initial draft,3,2025-11-04,-829.2
+initial draft,3,2025-11-11,-871.7
+initial draft,3,2025-11-18,-924.1
+initial draft,3,2025-11-25,-924.9
+initial draft,3,2025-12-02,-916.2
+initial draft,3,2025-12-09,-919.1
+initial draft,3,2025-12-16,-918.7
+initial draft,3,2025-12-23,-905.6
+initial draft,3,2025-12-30,-901.5
+initial draft,3,2026-01-06,-897.9
+initial draft,3,2026-01-13,-897.6
+initial draft,3,2026-01-21,-899.4
+initial draft,3,2026-01-27,-901.6
+initial draft,3,2026-02-03,-901.7
+initial draft,3,2026-02-10,-899
+initial draft,3,2026-02-18,-864.4
+initial draft,3,2026-02-24,-849.8
+initial draft,3,2026-03-03,-825.1
+initial draft,3,2026-03-10,-788.3
+initial draft,3,2026-03-20,-730.5
+initial draft,3,2026-03-24,-729
+initial draft,3,2026-03-31,-728.9
+initial draft,3,2026-04-07,-728.2
+initial draft,3,2026-04-14,-731.2
+initial draft,3,2026-04-21,-734.9
+initial draft,3,2026-05-02,-764.9
+initial draft,3,2026-05-05,-766.6
+initial draft,3,2026-05-12,-810.4
+initial draft,3,2026-05-19,-825.2
+initial draft,3,2026-05-26,-818.6
+initial draft,3,2026-06-11,-827.2
+initial draft,3,2026-06-16,-822.9
+initial draft,3,2026-06-23,-828.2
+initial draft,3,2026-07-02,-828
+initial draft,3,2026-07-07,-828.5
+initial draft,3,2026-07-14,-829.4
+initial draft,3,2026-07-21,-835.9
+initial draft,3,2026-07-28,-844.1
+initial draft,3,2026-08-04,-852.4
+initial draft,3,2026-08-11,-859.4
+initial draft,3,2026-08-18,-848.7
+initial draft,3,2026-08-25,-833.5
+initial draft,3,2026-09-01,-829.4
+initial draft,3,2026-09-08,-843.6
+initial draft,3,2026-09-15,-744.7
+initial draft,3,2026-09-22,-672.3
+initial draft,3,2026-09-29,-639.1
+initial draft,3,2026-10-06,-614.1
+initial draft,3,2026-10-13,-625.2
+initial draft,3,2026-10-20,-643.5
+initial draft,3,2026-10-27,-652.5
+initial draft,3,2026-11-03,-644.3
+initial draft,3,2026-11-10,-612
+initial draft,3,2026-11-17,-584.4
+initial draft,3,2026-11-24,-517.1
+initial draft,3,2026-11-25,-515.7
+initial draft,3,2026-11-26,-514.9
+initial draft,3,2026-11-27,-514.6
+initial draft,3,2026-11-28,-514.7
+initial draft,3,2026-11-29,-515.4
+initial draft,3,2026-11-30,-517.2
+initial draft,3,2026-12-01,-490.3
+initial draft,3,2026-12-02,-492.4
+initial draft,3,2026-12-03,-494.8
+initial draft,3,2026-12-04,-497.4
+initial draft,3,2026-12-05,-500.3
+initial draft,3,2026-12-06,-502.8
+initial draft,3,2026-12-07,-505.7
+initial draft,3,2026-12-08,-479.7
+initial draft,3,2026-12-09,-483.5
+initial draft,3,2026-12-10,-486.9
+initial draft,3,2026-12-11,-491.1
+initial draft,3,2026-12-12,-493.6
+initial draft,3,2026-12-13,-497.6
+initial draft,3,2026-12-14,-501.5
+initial draft,3,2026-12-15,-492.9
+initial draft,3,2026-12-16,-496.3
+initial draft,3,2026-12-17,-498.9
+initial draft,3,2026-12-19,-501.4
+initial draft,3,2026-12-20,-501.9
+initial draft,3,2026-12-21,-501
+initial draft,3,2026-12-22,-459.6
+initial draft,3,2026-12-23,-459
+initial draft,3,2026-12-24,-459.2
+initial draft,3,2026-12-25,-459
+initial draft,8,2024-08-23,-286.9
+initial draft,8,2024-12-19,-131.2
+initial draft,8,2025-01-05,-135.8
+initial draft,8,2025-01-08,-135.8
+initial draft,8,2025-05-10,-357
+initial draft,8,2025-06-04,-363.9
+initial draft,8,2025-06-17,-412.3
+initial draft,8,2025-06-27,-428.1
+initial draft,8,2025-07-01,-430.6
+initial draft,8,2025-07-08,-434.7
+initial draft,8,2025-07-17,-435
+initial draft,8,2025-07-22,-435
+initial draft,8,2025-08-05,-454.6
+initial draft,8,2025-08-16,-463.8
+initial draft,8,2025-08-20,-463.8
+initial draft,8,2025-08-29,-468.7
+initial draft,8,2025-09-03,-476
+initial draft,8,2025-09-09,-460.3
+initial draft,8,2025-09-16,-507.1
+initial draft,8,2025-09-23,-549.8
+initial draft,8,2025-09-30,-498.4
+initial draft,8,2025-10-07,-478.1
+initial draft,8,2025-10-14,-514.3
+initial draft,8,2025-10-21,-515.9
+initial draft,8,2025-10-28,-553
+initial draft,8,2025-11-04,-623.1
+initial draft,8,2025-11-11,-652.7
+initial draft,8,2025-11-18,-707.2
+initial draft,8,2025-11-25,-721.8
+initial draft,8,2025-12-02,-717.3
+initial draft,8,2025-12-09,-727.1
+initial draft,8,2025-12-16,-728.5
+initial draft,8,2025-12-23,-743
+initial draft,8,2025-12-30,-749
+initial draft,8,2026-01-06,-727.9
+initial draft,8,2026-01-13,-719.3
+initial draft,8,2026-01-21,-727.9
+initial draft,8,2026-01-27,-732.6
+initial draft,8,2026-02-03,-740.2
+initial draft,8,2026-02-10,-738.9
+initial draft,8,2026-02-18,-712.2
+initial draft,8,2026-02-24,-708.7
+initial draft,8,2026-03-03,-694.3
+initial draft,8,2026-03-10,-673.4
+initial draft,8,2026-03-20,-647.8
+initial draft,8,2026-03-24,-650
+initial draft,8,2026-03-31,-637.3
+initial draft,8,2026-04-07,-643.7
+initial draft,8,2026-04-14,-682.7
+initial draft,8,2026-04-21,-685
+initial draft,8,2026-05-02,-778.2
+initial draft,8,2026-05-05,-776.6
+initial draft,8,2026-05-12,-768.8
+initial draft,8,2026-05-19,-784.3
+initial draft,8,2026-05-26,-789.9
+initial draft,8,2026-06-11,-771.8
+initial draft,8,2026-06-16,-769.1
+initial draft,8,2026-06-23,-766.9
+initial draft,8,2026-07-02,-782.9
+initial draft,8,2026-07-07,-789.6
+initial draft,8,2026-07-14,-791.6
+initial draft,8,2026-07-21,-794.7
+initial draft,8,2026-07-28,-794.5
+initial draft,8,2026-08-04,-798.4
+initial draft,8,2026-08-11,-821.1
+initial draft,8,2026-08-18,-859.2
+initial draft,8,2026-08-25,-871.6
+initial draft,8,2026-09-01,-887.3
+initial draft,8,2026-09-08,-882.2
+initial draft,8,2026-09-15,-857.5
+initial draft,8,2026-09-22,-843.1
+initial draft,8,2026-09-29,-775
+initial draft,8,2026-10-06,-744.6
+initial draft,8,2026-10-13,-745.9
+initial draft,8,2026-10-20,-776.8
+initial draft,8,2026-10-27,-798
+initial draft,8,2026-11-03,-746.5
+initial draft,8,2026-11-10,-749.1
+initial draft,8,2026-11-17,-714.4
+initial draft,8,2026-11-24,-671.3
+initial draft,8,2026-11-25,-668.2
+initial draft,8,2026-11-26,-665.7
+initial draft,8,2026-11-27,-663.2
+initial draft,8,2026-11-28,-660.6
+initial draft,8,2026-11-29,-657.5
+initial draft,8,2026-11-30,-654
+initial draft,8,2026-12-01,-603.6
+initial draft,8,2026-12-02,-598.5
+initial draft,8,2026-12-03,-591.5
+initial draft,8,2026-12-04,-583.6
+initial draft,8,2026-12-05,-574.4
+initial draft,8,2026-12-06,-563.5
+initial draft,8,2026-12-07,-551.5
+initial draft,8,2026-12-08,-518.5
+initial draft,8,2026-12-09,-510.4
+initial draft,8,2026-12-10,-504.4
+initial draft,8,2026-12-11,-498.5
+initial draft,8,2026-12-12,-497
+initial draft,8,2026-12-13,-496.5
+initial draft,8,2026-12-14,-496.6
+initial draft,8,2026-12-15,-449.9
+initial draft,8,2026-12-16,-450.9
+initial draft,8,2026-12-17,-451.8
+initial draft,8,2026-12-19,-451.4
+initial draft,8,2026-12-20,-451.1
+initial draft,8,2026-12-21,-450.5
+initial draft,8,2026-12-22,-422.4
+initial draft,8,2026-12-23,-421.3
+initial draft,8,2026-12-24,-421.7
+initial draft,8,2026-12-25,-422.3
+initial draft,12,2024-08-23,-539.6
+initial draft,12,2024-12-19,338.3
+initial draft,12,2025-01-05,328.1
+initial draft,12,2025-01-08,328.1
+initial draft,12,2025-05-10,215.3
+initial draft,12,2025-06-04,190.4
+initial draft,12,2025-06-17,207.5
+initial draft,12,2025-06-27,206.9
+initial draft,12,2025-07-01,202.2
+initial draft,12,2025-07-08,200.5
+initial draft,12,2025-07-17,182.9
+initial draft,12,2025-07-22,182.9
+initial draft,12,2025-08-05,159.7
+initial draft,12,2025-08-16,161.7
+initial draft,12,2025-08-20,161.7
+initial draft,12,2025-08-29,220.1
+initial draft,12,2025-09-03,226.8
+initial draft,12,2025-09-09,273.2
+initial draft,12,2025-09-16,320.7
+initial draft,12,2025-09-23,299.8
+initial draft,12,2025-09-30,317.6
+initial draft,12,2025-10-07,307.4
+initial draft,12,2025-10-14,353.7
+initial draft,12,2025-10-21,352.9
+initial draft,12,2025-10-28,399.3
+initial draft,12,2025-11-04,384.2
+initial draft,12,2025-11-11,397.5
+initial draft,12,2025-11-18,390.3
+initial draft,12,2025-11-25,463.4
+initial draft,12,2025-12-02,532.8
+initial draft,12,2025-12-09,508.5
+initial draft,12,2025-12-16,485.3
+initial draft,12,2025-12-23,477.7
+initial draft,12,2025-12-30,462.6
+initial draft,12,2026-01-06,417.1
+initial draft,12,2026-01-13,409.4
+initial draft,12,2026-01-21,379.3
+initial draft,12,2026-01-27,375.5
+initial draft,12,2026-02-03,378.7
+initial draft,12,2026-02-10,376.7
+initial draft,12,2026-02-18,380
+initial draft,12,2026-02-24,380.8
+initial draft,12,2026-03-03,342.6
+initial draft,12,2026-03-10,329.6
+initial draft,12,2026-03-20,348.3
+initial draft,12,2026-03-24,348
+initial draft,12,2026-03-31,349.5
+initial draft,12,2026-04-07,342.3
+initial draft,12,2026-04-14,334.1
+initial draft,12,2026-04-21,334.5
+initial draft,12,2026-05-02,341.8
+initial draft,12,2026-05-05,343.4
+initial draft,12,2026-05-12,342.7
+initial draft,12,2026-05-19,340.5
+initial draft,12,2026-05-26,326.5
+initial draft,12,2026-06-11,293.1
+initial draft,12,2026-06-16,298
+initial draft,12,2026-06-23,303.2
+initial draft,12,2026-07-02,319
+initial draft,12,2026-07-07,319.6
+initial draft,12,2026-07-14,345.1
+initial draft,12,2026-07-21,349.1
+initial draft,12,2026-07-28,359.1
+initial draft,12,2026-08-04,368.1
+initial draft,12,2026-08-11,381.4
+initial draft,12,2026-08-18,376.5
+initial draft,12,2026-08-25,370.8
+initial draft,12,2026-09-01,278.9
+initial draft,12,2026-09-08,280.1
+initial draft,12,2026-09-15,316.4
+initial draft,12,2026-09-22,314.5
+initial draft,12,2026-09-29,245.6
+initial draft,12,2026-10-06,199
+initial draft,12,2026-10-13,208.4
+initial draft,12,2026-10-20,227
+initial draft,12,2026-10-27,231.9
+initial draft,12,2026-11-03,224.6
+initial draft,12,2026-11-10,169.5
+initial draft,12,2026-11-17,130.4
+initial draft,12,2026-11-24,91.1
+initial draft,12,2026-11-25,88
+initial draft,12,2026-11-26,84.8
+initial draft,12,2026-11-27,81.8
+initial draft,12,2026-11-28,78.6
+initial draft,12,2026-11-29,75.3
+initial draft,12,2026-11-30,72.1
+initial draft,12,2026-12-01,45.8
+initial draft,12,2026-12-02,43.2
+initial draft,12,2026-12-03,40.6
+initial draft,12,2026-12-04,38.1
+initial draft,12,2026-12-05,35.4
+initial draft,12,2026-12-06,32.9
+initial draft,12,2026-12-07,31.1
+initial draft,12,2026-12-08,14
+initial draft,12,2026-12-09,11.3
+initial draft,12,2026-12-10,8.6
+initial draft,12,2026-12-11,6.7
+initial draft,12,2026-12-12,4.7
+initial draft,12,2026-12-13,2.9
+initial draft,12,2026-12-14,1.1
+initial draft,12,2026-12-15,-15.2
+initial draft,12,2026-12-16,-16.9
+initial draft,12,2026-12-17,-19.9
+initial draft,12,2026-12-19,-26.9
+initial draft,12,2026-12-20,-31
+initial draft,12,2026-12-21,-35.6
+initial draft,12,2026-12-22,-41.3
+initial draft,12,2026-12-23,-48.7
+initial draft,12,2026-12-24,-54.2
+initial draft,12,2026-12-25,-60.4
+initial draft,4,2024-08-23,-291.9
+initial draft,4,2024-12-19,139.1
+initial draft,4,2025-01-05,227.6
+initial draft,4,2025-01-08,227.6
+initial draft,4,2025-05-10,179.1
+initial draft,4,2025-06-04,165.3
+initial draft,4,2025-06-17,180
+initial draft,4,2025-06-27,187.6
+initial draft,4,2025-07-01,191
+initial draft,4,2025-07-08,191.7
+initial draft,4,2025-07-17,172.8
+initial draft,4,2025-07-22,172.8
+initial draft,4,2025-08-05,188
+initial draft,4,2025-08-16,184.1
+initial draft,4,2025-08-20,184.1
+initial draft,4,2025-08-29,151.6
+initial draft,4,2025-09-03,147.9
+initial draft,4,2025-09-09,134.8
+initial draft,4,2025-09-16,126.8
+initial draft,4,2025-09-23,214
+initial draft,4,2025-09-30,271.7
+initial draft,4,2025-10-07,264
+initial draft,4,2025-10-14,281.2
+initial draft,4,2025-10-21,356.3
+initial draft,4,2025-10-28,417.2
+initial draft,4,2025-11-04,568.1
+initial draft,4,2025-11-11,685.2
+initial draft,4,2025-11-18,743.5
+initial draft,4,2025-11-25,886.8
+initial draft,4,2025-12-02,948.6
+initial draft,4,2025-12-09,993.2
+initial draft,4,2025-12-16,1068.2
+initial draft,4,2025-12-23,1176.3
+initial draft,4,2025-12-30,1237.7
+initial draft,4,2026-01-06,1235.4
+initial draft,4,2026-01-13,1239.5
+initial draft,4,2026-01-21,1239.6
+initial draft,4,2026-01-27,1237.4
+initial draft,4,2026-02-03,1241
+initial draft,4,2026-02-10,1242.1
+initial draft,4,2026-02-18,1264.3
+initial draft,4,2026-02-24,1263.3
+initial draft,4,2026-03-03,1258.6
+initial draft,4,2026-03-10,1253.7
+initial draft,4,2026-03-20,1208.9
+initial draft,4,2026-03-24,1211.4
+initial draft,4,2026-03-31,1219.4
+initial draft,4,2026-04-07,1209.7
+initial draft,4,2026-04-14,1199.6
+initial draft,4,2026-04-21,1196.6
+initial draft,4,2026-05-02,1191
+initial draft,4,2026-05-05,1189.8
+initial draft,4,2026-05-12,1191.9
+initial draft,4,2026-05-19,1192.7
+initial draft,4,2026-05-26,1193.1
+initial draft,4,2026-06-11,1195.6
+initial draft,4,2026-06-16,1200.4
+initial draft,4,2026-06-23,1204.2
+initial draft,4,2026-07-02,1217.7
+initial draft,4,2026-07-07,1212.8
+initial draft,4,2026-07-14,1212.2
+initial draft,4,2026-07-21,1196.2
+initial draft,4,2026-07-28,1167.6
+initial draft,4,2026-08-04,1180.5
+initial draft,4,2026-08-11,1171.9
+initial draft,4,2026-08-18,1198.4
+initial draft,4,2026-08-25,1198
+initial draft,4,2026-09-01,1205.1
+initial draft,4,2026-09-08,1210.8
+initial draft,4,2026-09-15,1324.7
+initial draft,4,2026-09-22,1490.6
+initial draft,4,2026-09-29,1610.6
+initial draft,4,2026-10-06,1705.6
+initial draft,4,2026-10-13,1834.6
+initial draft,4,2026-10-20,1895.2
+initial draft,4,2026-10-27,1944.6
+initial draft,4,2026-11-03,2023.1
+initial draft,4,2026-11-10,2068.4
+initial draft,4,2026-11-17,2090.5
+initial draft,4,2026-11-24,2084.5
+initial draft,4,2026-11-25,2080.3
+initial draft,4,2026-11-26,2077.2
+initial draft,4,2026-11-27,2074.5
+initial draft,4,2026-11-28,2072.5
+initial draft,4,2026-11-29,2070.8
+initial draft,4,2026-11-30,2069
+initial draft,4,2026-12-01,2118.1
+initial draft,4,2026-12-02,2114.1
+initial draft,4,2026-12-03,2108.8
+initial draft,4,2026-12-04,2102.6
+initial draft,4,2026-12-05,2095.1
+initial draft,4,2026-12-06,2086.7
+initial draft,4,2026-12-07,2076.9
+initial draft,4,2026-12-08,2065.3
+initial draft,4,2026-12-09,2056.8
+initial draft,4,2026-12-10,2049.2
+initial draft,4,2026-12-11,2041.7
+initial draft,4,2026-12-12,2038.6
+initial draft,4,2026-12-13,2034.8
+initial draft,4,2026-12-14,2032
+initial draft,4,2026-12-15,2127.5
+initial draft,4,2026-12-16,2127.2
+initial draft,4,2026-12-17,2127.5
+initial draft,4,2026-12-19,2129.1
+initial draft,4,2026-12-20,2130.6
+initial draft,4,2026-12-21,2132.4
+initial draft,4,2026-12-22,2184.3
+initial draft,4,2026-12-23,2186.1
+initial draft,4,2026-12-24,2186.8
+initial draft,4,2026-12-25,2187.3
+initial draft,11,2024-08-23,-418.5
+initial draft,11,2024-12-19,-546.1
+initial draft,11,2025-01-05,-600.6
+initial draft,11,2025-01-08,-600.6
+initial draft,11,2025-05-10,-756.4
+initial draft,11,2025-06-04,-818.8
+initial draft,11,2025-06-17,-834.7
+initial draft,11,2025-06-27,-816
+initial draft,11,2025-07-01,-812.6
+initial draft,11,2025-07-08,-817.7
+initial draft,11,2025-07-17,-829.8
+initial draft,11,2025-07-22,-829.8
+initial draft,11,2025-08-05,-841.2
+initial draft,11,2025-08-16,-877.8
+initial draft,11,2025-08-20,-877.8
+initial draft,11,2025-08-29,-883.9
+initial draft,11,2025-09-03,-878.9
+initial draft,11,2025-09-09,-842.2
+initial draft,11,2025-09-16,-740.4
+initial draft,11,2025-09-23,-737.4
+initial draft,11,2025-09-30,-754.8
+initial draft,11,2025-10-07,-760.6
+initial draft,11,2025-10-14,-777.7
+initial draft,11,2025-10-21,-776.7
+initial draft,11,2025-10-28,-701.5
+initial draft,11,2025-11-04,-684.1
+initial draft,11,2025-11-11,-665.7
+initial draft,11,2025-11-18,-678.1
+initial draft,11,2025-11-25,-709.2
+initial draft,11,2025-12-02,-758
+initial draft,11,2025-12-09,-789.8
+initial draft,11,2025-12-16,-751.4
+initial draft,11,2025-12-23,-741.4
+initial draft,11,2025-12-30,-734.3
+initial draft,11,2026-01-06,-738.9
+initial draft,11,2026-01-13,-733.4
+initial draft,11,2026-01-21,-732.9
+initial draft,11,2026-01-27,-732.9
+initial draft,11,2026-02-03,-723.5
+initial draft,11,2026-02-10,-724.1
+initial draft,11,2026-02-18,-703
+initial draft,11,2026-02-24,-692.8
+initial draft,11,2026-03-03,-686.2
+initial draft,11,2026-03-10,-698.5
+initial draft,11,2026-03-20,-681.6
+initial draft,11,2026-03-24,-681.1
+initial draft,11,2026-03-31,-665
+initial draft,11,2026-04-07,-678
+initial draft,11,2026-04-14,-666.1
+initial draft,11,2026-04-21,-675.8
+initial draft,11,2026-05-02,-701.2
+initial draft,11,2026-05-05,-702
+initial draft,11,2026-05-12,-680.9
+initial draft,11,2026-05-19,-691.1
+initial draft,11,2026-05-26,-692.8
+initial draft,11,2026-06-11,-698.3
+initial draft,11,2026-06-16,-700.7
+initial draft,11,2026-06-23,-704.6
+initial draft,11,2026-07-02,-705.8
+initial draft,11,2026-07-07,-707.6
+initial draft,11,2026-07-14,-710.3
+initial draft,11,2026-07-21,-712.3
+initial draft,11,2026-07-28,-717.1
+initial draft,11,2026-08-04,-739.6
+initial draft,11,2026-08-11,-752.6
+initial draft,11,2026-08-18,-742.9
+initial draft,11,2026-08-25,-732.2
+initial draft,11,2026-09-01,-703.4
+initial draft,11,2026-09-08,-689.3
+initial draft,11,2026-09-15,-679.6
+initial draft,11,2026-09-22,-787.5
+initial draft,11,2026-09-29,-848
+initial draft,11,2026-10-06,-868.3
+initial draft,11,2026-10-13,-860.9
+initial draft,11,2026-10-20,-872.8
+initial draft,11,2026-10-27,-923.6
+initial draft,11,2026-11-03,-941.2
+initial draft,11,2026-11-10,-1000.4
+initial draft,11,2026-11-17,-1054.2
+initial draft,11,2026-11-24,-1076.1
+initial draft,11,2026-11-25,-1079.5
+initial draft,11,2026-11-26,-1083.2
+initial draft,11,2026-11-27,-1087
+initial draft,11,2026-11-28,-1091.7
+initial draft,11,2026-11-29,-1096.5
+initial draft,11,2026-11-30,-1101.6
+initial draft,11,2026-12-01,-1121.1
+initial draft,11,2026-12-02,-1126.4
+initial draft,11,2026-12-03,-1130.8
+initial draft,11,2026-12-04,-1133.7
+initial draft,11,2026-12-05,-1134.9
+initial draft,11,2026-12-06,-1134.5
+initial draft,11,2026-12-07,-1132.6
+initial draft,11,2026-12-08,-1165.9
+initial draft,11,2026-12-09,-1164.2
+initial draft,11,2026-12-10,-1162.9
+initial draft,11,2026-12-11,-1160.7
+initial draft,11,2026-12-12,-1162
+initial draft,11,2026-12-13,-1163.4
+initial draft,11,2026-12-14,-1166.2
+initial draft,11,2026-12-15,-1170.3
+initial draft,11,2026-12-16,-1175.7
+initial draft,11,2026-12-17,-1181.5
+initial draft,11,2026-12-19,-1194.7
+initial draft,11,2026-12-20,-1200.7
+initial draft,11,2026-12-21,-1206.5
+initial draft,11,2026-12-22,-1236.3
+initial draft,11,2026-12-23,-1238.6
+initial draft,11,2026-12-24,-1240.9
+initial draft,11,2026-12-25,-1243.7
+initial draft,5,2024-08-23,-734.4
+initial draft,5,2024-12-19,-588.1
+initial draft,5,2025-01-05,-578.5
+initial draft,5,2025-01-08,-578.5
+initial draft,5,2025-05-10,-597.9
+initial draft,5,2025-06-04,-646
+initial draft,5,2025-06-17,-614.1
+initial draft,5,2025-06-27,-633.9
+initial draft,5,2025-07-01,-634.4
+initial draft,5,2025-07-08,-639.9
+initial draft,5,2025-07-17,-611.7
+initial draft,5,2025-07-22,-611.7
+initial draft,5,2025-08-05,-628
+initial draft,5,2025-08-16,-634.8
+initial draft,5,2025-08-20,-634.8
+initial draft,5,2025-08-29,-650.6
+initial draft,5,2025-09-03,-649.6
+initial draft,5,2025-09-09,-615.2
+initial draft,5,2025-09-16,-580.4
+initial draft,5,2025-09-23,-633.5
+initial draft,5,2025-09-30,-648.8
+initial draft,5,2025-10-07,-602.7
+initial draft,5,2025-10-14,-617
+initial draft,5,2025-10-21,-601.9
+initial draft,5,2025-10-28,-649.7
+initial draft,5,2025-11-04,-680.9
+initial draft,5,2025-11-11,-650.5
+initial draft,5,2025-11-18,-630.5
+initial draft,5,2025-11-25,-669.8
+initial draft,5,2025-12-02,-665.9
+initial draft,5,2025-12-09,-649.6
+initial draft,5,2025-12-16,-586.1
+initial draft,5,2025-12-23,-526.3
+initial draft,5,2025-12-30,-468
+initial draft,5,2026-01-06,-443.5
+initial draft,5,2026-01-13,-439.2
+initial draft,5,2026-01-21,-431
+initial draft,5,2026-01-27,-433.7
+initial draft,5,2026-02-03,-430.4
+initial draft,5,2026-02-10,-426.7
+initial draft,5,2026-02-18,-424
+initial draft,5,2026-02-24,-421.3
+initial draft,5,2026-03-03,-423.6
+initial draft,5,2026-03-10,-423.1
+initial draft,5,2026-03-20,-390
+initial draft,5,2026-03-24,-386.8
+initial draft,5,2026-03-31,-387.9
+initial draft,5,2026-04-07,-399.7
+initial draft,5,2026-04-14,-396.5
+initial draft,5,2026-04-21,-388.6
+initial draft,5,2026-05-02,-415.4
+initial draft,5,2026-05-05,-415.1
+initial draft,5,2026-05-12,-417.1
+initial draft,5,2026-05-19,-414
+initial draft,5,2026-05-26,-406.5
+initial draft,5,2026-06-11,-407.6
+initial draft,5,2026-06-16,-407.5
+initial draft,5,2026-06-23,-411.3
+initial draft,5,2026-07-02,-409.2
+initial draft,5,2026-07-07,-407.9
+initial draft,5,2026-07-14,-411.3
+initial draft,5,2026-07-21,-409.8
+initial draft,5,2026-07-28,-411.9
+initial draft,5,2026-08-04,-427.1
+initial draft,5,2026-08-11,-411.8
+initial draft,5,2026-08-18,-397.5
+initial draft,5,2026-08-25,-397.6
+initial draft,5,2026-09-01,-396.6
+initial draft,5,2026-09-08,-414.2
+initial draft,5,2026-09-15,-396.4
+initial draft,5,2026-09-22,-399.4
+initial draft,5,2026-09-29,-376.2
+initial draft,5,2026-10-06,-343.3
+initial draft,5,2026-10-13,-354.8
+initial draft,5,2026-10-20,-361.3
+initial draft,5,2026-10-27,-382.4
+initial draft,5,2026-11-03,-348.3
+initial draft,5,2026-11-10,-302.3
+initial draft,5,2026-11-17,-248.5
+initial draft,5,2026-11-24,-248.3
+initial draft,5,2026-11-25,-252.6
+initial draft,5,2026-11-26,-256.7
+initial draft,5,2026-11-27,-261.2
+initial draft,5,2026-11-28,-263.6
+initial draft,5,2026-11-29,-266
+initial draft,5,2026-11-30,-267.8
+initial draft,5,2026-12-01,-270
+initial draft,5,2026-12-02,-272.3
+initial draft,5,2026-12-03,-274.6
+initial draft,5,2026-12-04,-276.2
+initial draft,5,2026-12-05,-277.7
+initial draft,5,2026-12-06,-279.2
+initial draft,5,2026-12-07,-279.7
+initial draft,5,2026-12-08,-263.1
+initial draft,5,2026-12-09,-262.6
+initial draft,5,2026-12-10,-262
+initial draft,5,2026-12-11,-261.3
+initial draft,5,2026-12-12,-260.7
+initial draft,5,2026-12-13,-260.6
+initial draft,5,2026-12-14,-261.1
+initial draft,5,2026-12-15,-276.3
+initial draft,5,2026-12-16,-277.3
+initial draft,5,2026-12-17,-278.8
+initial draft,5,2026-12-19,-282.8
+initial draft,5,2026-12-20,-284.8
+initial draft,5,2026-12-21,-287
+initial draft,5,2026-12-22,-273
+initial draft,5,2026-12-23,-275.8
+initial draft,5,2026-12-24,-278.3
+initial draft,5,2026-12-25,-281.3
+initial draft,2,2024-08-23,-544.2
+initial draft,2,2024-12-19,-469.6
+initial draft,2,2025-01-05,-385.7
+initial draft,2,2025-01-08,-385.7
+initial draft,2,2025-05-10,-425.9
+initial draft,2,2025-06-04,-432.4
+initial draft,2,2025-06-17,-430.2
+initial draft,2,2025-06-27,-452.2
+initial draft,2,2025-07-01,-450.5
+initial draft,2,2025-07-08,-429.9
+initial draft,2,2025-07-17,-411.5
+initial draft,2,2025-07-22,-411.5
+initial draft,2,2025-08-05,-376.2
+initial draft,2,2025-08-16,-377.7
+initial draft,2,2025-08-20,-377.7
+initial draft,2,2025-08-29,-393.8
+initial draft,2,2025-09-03,-390.7
+initial draft,2,2025-09-09,-367.2
+initial draft,2,2025-09-16,-379.5
+initial draft,2,2025-09-23,-405.2
+initial draft,2,2025-09-30,-399.1
+initial draft,2,2025-10-07,-364.7
+initial draft,2,2025-10-14,-288.4
+initial draft,2,2025-10-21,-257.5
+initial draft,2,2025-10-28,-221.1
+initial draft,2,2025-11-04,-169
+initial draft,2,2025-11-11,-126.4
+initial draft,2,2025-11-18,-86.3
+initial draft,2,2025-11-25,-126.2
+initial draft,2,2025-12-02,-80.9
+initial draft,2,2025-12-09,-122.9
+initial draft,2,2025-12-16,-120.5
+initial draft,2,2025-12-23,-120.3
+initial draft,2,2025-12-30,-142.4
+initial draft,2,2026-01-06,-135.5
+initial draft,2,2026-01-13,-124.3
+initial draft,2,2026-01-21,-130
+initial draft,2,2026-01-27,-130.2
+initial draft,2,2026-02-03,-124.1
+initial draft,2,2026-02-10,-120
+initial draft,2,2026-02-18,-84.1
+initial draft,2,2026-02-24,-69.3
+initial draft,2,2026-03-03,-66.9
+initial draft,2,2026-03-10,-44.8
+initial draft,2,2026-03-20,-8.6
+initial draft,2,2026-03-24,-5.8
+initial draft,2,2026-03-31,-7.6
+initial draft,2,2026-04-07,-24.8
+initial draft,2,2026-04-14,-28.4
+initial draft,2,2026-04-21,-34.3
+initial draft,2,2026-05-02,-71.9
+initial draft,2,2026-05-05,-70.7
+initial draft,2,2026-05-12,-71.4
+initial draft,2,2026-05-19,-88.3
+initial draft,2,2026-05-26,-82.8
+initial draft,2,2026-06-11,-89.8
+initial draft,2,2026-06-16,-90.2
+initial draft,2,2026-06-23,-91
+initial draft,2,2026-07-02,-82.2
+initial draft,2,2026-07-07,-79
+initial draft,2,2026-07-14,-84.4
+initial draft,2,2026-07-21,-95.5
+initial draft,2,2026-07-28,-113.6
+initial draft,2,2026-08-04,-106.9
+initial draft,2,2026-08-11,-129
+initial draft,2,2026-08-18,-141.4
+initial draft,2,2026-08-25,-159.2
+initial draft,2,2026-09-01,-175.3
+initial draft,2,2026-09-08,-187.6
+initial draft,2,2026-09-15,-163.7
+initial draft,2,2026-09-22,-80
+initial draft,2,2026-09-29,-98.2
+initial draft,2,2026-10-06,-59.8
+initial draft,2,2026-10-13,-19.7
+initial draft,2,2026-10-20,7.7
+initial draft,2,2026-10-27,-7.9
+initial draft,2,2026-11-03,-39.3
+initial draft,2,2026-11-10,9.6
+initial draft,2,2026-11-17,67
+initial draft,2,2026-11-24,85.6
+initial draft,2,2026-11-25,83.2
+initial draft,2,2026-11-26,82
+initial draft,2,2026-11-27,81.5
+initial draft,2,2026-11-28,81.6
+initial draft,2,2026-11-29,81.1
+initial draft,2,2026-11-30,80.3
+initial draft,2,2026-12-01,86
+initial draft,2,2026-12-02,84.1
+initial draft,2,2026-12-03,81.1
+initial draft,2,2026-12-04,79.3
+initial draft,2,2026-12-05,76.1
+initial draft,2,2026-12-06,74.5
+initial draft,2,2026-12-07,73.3
+initial draft,2,2026-12-08,105
+initial draft,2,2026-12-09,101.8
+initial draft,2,2026-12-10,100.5
+initial draft,2,2026-12-11,99
+initial draft,2,2026-12-12,97
+initial draft,2,2026-12-13,95.9
+initial draft,2,2026-12-14,94.8
+initial draft,2,2026-12-15,120.4
+initial draft,2,2026-12-16,119.5
+initial draft,2,2026-12-17,118.8
+initial draft,2,2026-12-19,116
+initial draft,2,2026-12-20,114.9
+initial draft,2,2026-12-21,113.7
+initial draft,2,2026-12-22,105.8
+initial draft,2,2026-12-23,104.3
+initial draft,2,2026-12-24,102.9
+initial draft,2,2026-12-25,100.8
+initial draft,7,2024-08-23,-107.2
+initial draft,7,2024-12-19,218.3
+initial draft,7,2025-01-05,310.3
+initial draft,7,2025-01-08,310.3
+initial draft,7,2025-05-10,28.5
+initial draft,7,2025-06-04,-39.3
+initial draft,7,2025-06-17,-42.5
+initial draft,7,2025-06-27,-9.5
+initial draft,7,2025-07-01,-8.7
+initial draft,7,2025-07-08,-2.4
+initial draft,7,2025-07-17,58.8
+initial draft,7,2025-07-22,58.8
+initial draft,7,2025-08-05,87.9
+initial draft,7,2025-08-16,90.6
+initial draft,7,2025-08-20,90.6
+initial draft,7,2025-08-29,71.8
+initial draft,7,2025-09-03,71.2
+initial draft,7,2025-09-09,52.1
+initial draft,7,2025-09-16,46.9
+initial draft,7,2025-09-23,65.5
+initial draft,7,2025-09-30,80.9
+initial draft,7,2025-10-07,88.2
+initial draft,7,2025-10-14,172.1
+initial draft,7,2025-10-21,247.6
+initial draft,7,2025-10-28,271.3
+initial draft,7,2025-11-04,393.7
+initial draft,7,2025-11-11,422.8
+initial draft,7,2025-11-18,411
+initial draft,7,2025-11-25,375
+initial draft,7,2025-12-02,364.6
+initial draft,7,2025-12-09,375.3
+initial draft,7,2025-12-16,382
+initial draft,7,2025-12-23,431.8
+initial draft,7,2025-12-30,418
+initial draft,7,2026-01-06,398.5
+initial draft,7,2026-01-13,380.7
+initial draft,7,2026-01-21,362.1
+initial draft,7,2026-01-27,356.6
+initial draft,7,2026-02-03,365.3
+initial draft,7,2026-02-10,369.3
+initial draft,7,2026-02-18,406.8
+initial draft,7,2026-02-24,407.2
+initial draft,7,2026-03-03,406.5
+initial draft,7,2026-03-10,395.4
+initial draft,7,2026-03-20,417.2
+initial draft,7,2026-03-24,420.2
+initial draft,7,2026-03-31,414.4
+initial draft,7,2026-04-07,404.6
+initial draft,7,2026-04-14,384.2
+initial draft,7,2026-04-21,385.1
+initial draft,7,2026-05-02,366.2
+initial draft,7,2026-05-05,367.2
+initial draft,7,2026-05-12,372
+initial draft,7,2026-05-19,356.7
+initial draft,7,2026-05-26,356.6
+initial draft,7,2026-06-11,342.7
+initial draft,7,2026-06-16,338.7
+initial draft,7,2026-06-23,336.7
+initial draft,7,2026-07-02,341.2
+initial draft,7,2026-07-07,341.7
+initial draft,7,2026-07-14,340.3
+initial draft,7,2026-07-21,333.7
+initial draft,7,2026-07-28,336.1
+initial draft,7,2026-08-04,342.4
+initial draft,7,2026-08-11,357.8
+initial draft,7,2026-08-18,351
+initial draft,7,2026-08-25,348.2
+initial draft,7,2026-09-01,340.5
+initial draft,7,2026-09-08,344
+initial draft,7,2026-09-15,401
+initial draft,7,2026-09-22,419.8
+initial draft,7,2026-09-29,448.7
+initial draft,7,2026-10-06,506.8
+initial draft,7,2026-10-13,448
+initial draft,7,2026-10-20,424.6
+initial draft,7,2026-10-27,403.4
+initial draft,7,2026-11-03,361.8
+initial draft,7,2026-11-10,342.4
+initial draft,7,2026-11-17,317.7
+initial draft,7,2026-11-24,308.2
+initial draft,7,2026-11-25,303.8
+initial draft,7,2026-11-26,299.5
+initial draft,7,2026-11-27,295.2
+initial draft,7,2026-11-28,291.1
+initial draft,7,2026-11-29,286.9
+initial draft,7,2026-11-30,281.3
+initial draft,7,2026-12-01,308.9
+initial draft,7,2026-12-02,306.6
+initial draft,7,2026-12-03,305.1
+initial draft,7,2026-12-04,304.2
+initial draft,7,2026-12-05,304.3
+initial draft,7,2026-12-06,305
+initial draft,7,2026-12-07,305.7
+initial draft,7,2026-12-08,288.4
+initial draft,7,2026-12-09,289.5
+initial draft,7,2026-12-10,290.8
+initial draft,7,2026-12-11,291.1
+initial draft,7,2026-12-12,292.8
+initial draft,7,2026-12-13,293.2
+initial draft,7,2026-12-14,293.4
+initial draft,7,2026-12-15,352.9
+initial draft,7,2026-12-16,352
+initial draft,7,2026-12-17,351.5
+initial draft,7,2026-12-19,350.1
+initial draft,7,2026-12-20,349.5
+initial draft,7,2026-12-21,349
+initial draft,7,2026-12-22,359.8
+initial draft,7,2026-12-23,358.7
+initial draft,7,2026-12-24,357.6
+initial draft,7,2026-12-25,356.5
 2024 rookie draft,1,2024-08-23,-76.8
 2024 rookie draft,1,2024-12-19,-81.4
 2024 rookie draft,1,2025-01-05,-79.5
@@ -1410,12 +1422,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,1,2026-12-15,-90
 2024 rookie draft,1,2026-12-16,-89.5
 2024 rookie draft,1,2026-12-17,-89.2
-2024 rookie draft,1,2026-12-19,-88.7
-2024 rookie draft,1,2026-12-20,-88.5
-2024 rookie draft,1,2026-12-21,-88.1
-2024 rookie draft,1,2026-12-22,-68.4
-2024 rookie draft,1,2026-12-23,-67.7
-2024 rookie draft,1,2026-12-24,-66.7
+2024 rookie draft,1,2026-12-19,-89
+2024 rookie draft,1,2026-12-20,-88.8
+2024 rookie draft,1,2026-12-21,-88.6
+2024 rookie draft,1,2026-12-22,-69.1
+2024 rookie draft,1,2026-12-23,-68.5
+2024 rookie draft,1,2026-12-24,-67.8
+2024 rookie draft,1,2026-12-25,-66.8
 2024 rookie draft,9,2024-08-23,172.1
 2024 rookie draft,9,2024-12-19,170.2
 2024 rookie draft,9,2025-01-05,223.4
@@ -1519,12 +1532,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,9,2026-12-15,104.1
 2024 rookie draft,9,2026-12-16,102.6
 2024 rookie draft,9,2026-12-17,101.2
-2024 rookie draft,9,2026-12-19,98.6
+2024 rookie draft,9,2026-12-19,98.7
 2024 rookie draft,9,2026-12-20,97.6
 2024 rookie draft,9,2026-12-21,97
-2024 rookie draft,9,2026-12-22,108.1
-2024 rookie draft,9,2026-12-23,108
-2024 rookie draft,9,2026-12-24,107.9
+2024 rookie draft,9,2026-12-22,108
+2024 rookie draft,9,2026-12-23,107.7
+2024 rookie draft,9,2026-12-24,107.6
+2024 rookie draft,9,2026-12-25,107.4
 2024 rookie draft,10,2024-08-23,122.9
 2024 rookie draft,10,2024-12-19,408.5
 2024 rookie draft,10,2025-01-05,527.4
@@ -1628,12 +1642,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,10,2026-12-15,270
 2024 rookie draft,10,2026-12-16,268.1
 2024 rookie draft,10,2026-12-17,266.4
-2024 rookie draft,10,2026-12-19,263.7
-2024 rookie draft,10,2026-12-20,262.7
-2024 rookie draft,10,2026-12-21,262.2
-2024 rookie draft,10,2026-12-22,258.4
-2024 rookie draft,10,2026-12-23,257.9
-2024 rookie draft,10,2026-12-24,257.6
+2024 rookie draft,10,2026-12-19,263.8
+2024 rookie draft,10,2026-12-20,262.8
+2024 rookie draft,10,2026-12-21,262
+2024 rookie draft,10,2026-12-22,258.3
+2024 rookie draft,10,2026-12-23,257.6
+2024 rookie draft,10,2026-12-24,257.2
+2024 rookie draft,10,2026-12-25,257
 2024 rookie draft,3,2024-08-23,-22.9
 2024 rookie draft,3,2024-12-19,167
 2024 rookie draft,3,2025-01-05,175.7
@@ -1743,6 +1758,7 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,3,2026-12-22,286.7
 2024 rookie draft,3,2026-12-23,286.5
 2024 rookie draft,3,2026-12-24,286.4
+2024 rookie draft,3,2026-12-25,286.4
 2024 rookie draft,8,2024-08-23,-72.2
 2024 rookie draft,8,2024-12-19,-114.5
 2024 rookie draft,8,2025-01-05,-118.2
@@ -1846,12 +1862,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,8,2026-12-15,135.5
 2024 rookie draft,8,2026-12-16,136.6
 2024 rookie draft,8,2026-12-17,137.5
-2024 rookie draft,8,2026-12-19,138.8
-2024 rookie draft,8,2026-12-20,139.3
-2024 rookie draft,8,2026-12-21,139.9
-2024 rookie draft,8,2026-12-22,152.6
-2024 rookie draft,8,2026-12-23,153.6
-2024 rookie draft,8,2026-12-24,154.9
+2024 rookie draft,8,2026-12-19,139.8
+2024 rookie draft,8,2026-12-20,140.9
+2024 rookie draft,8,2026-12-21,142.4
+2024 rookie draft,8,2026-12-22,156
+2024 rookie draft,8,2026-12-23,159
+2024 rookie draft,8,2026-12-24,161.8
+2024 rookie draft,8,2026-12-25,165.5
 2024 rookie draft,5,2024-08-23,3.3
 2024 rookie draft,5,2024-12-19,269
 2024 rookie draft,5,2025-01-05,302.2
@@ -1955,12 +1972,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,5,2026-12-15,379.5
 2024 rookie draft,5,2026-12-16,352.2
 2024 rookie draft,5,2026-12-17,317
-2024 rookie draft,5,2026-12-19,236.6
-2024 rookie draft,5,2026-12-20,195.4
-2024 rookie draft,5,2026-12-21,156.8
-2024 rookie draft,5,2026-12-22,155.3
-2024 rookie draft,5,2026-12-23,153.7
-2024 rookie draft,5,2026-12-24,151.7
+2024 rookie draft,5,2026-12-19,238.2
+2024 rookie draft,5,2026-12-20,201.8
+2024 rookie draft,5,2026-12-21,167.9
+2024 rookie draft,5,2026-12-22,153.7
+2024 rookie draft,5,2026-12-23,150.7
+2024 rookie draft,5,2026-12-24,148.4
+2024 rookie draft,5,2026-12-25,145.6
 2024 rookie draft,2,2024-08-23,89.3
 2024 rookie draft,2,2024-12-19,226.8
 2024 rookie draft,2,2025-01-05,219.7
@@ -2064,12 +2082,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,2,2026-12-15,456.5
 2024 rookie draft,2,2026-12-16,459.5
 2024 rookie draft,2,2026-12-17,463.5
-2024 rookie draft,2,2026-12-19,473.4
-2024 rookie draft,2,2026-12-20,478.6
-2024 rookie draft,2,2026-12-21,484.2
+2024 rookie draft,2,2026-12-19,473.2
+2024 rookie draft,2,2026-12-20,477.8
+2024 rookie draft,2,2026-12-21,482.2
 2024 rookie draft,2,2026-12-22,484.6
-2024 rookie draft,2,2026-12-23,485
-2024 rookie draft,2,2026-12-24,485.5
+2024 rookie draft,2,2026-12-23,485.2
+2024 rookie draft,2,2026-12-24,485.6
+2024 rookie draft,2,2026-12-25,486.1
 2024 rookie draft,6,2024-08-23,-45.8
 2024 rookie draft,6,2024-12-19,-140.7
 2024 rookie draft,6,2025-01-05,-77.7
@@ -2173,12 +2192,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,6,2026-12-15,-330.1
 2024 rookie draft,6,2026-12-16,-330.3
 2024 rookie draft,6,2026-12-17,-330.5
-2024 rookie draft,6,2026-12-19,-330.9
+2024 rookie draft,6,2026-12-19,-331
 2024 rookie draft,6,2026-12-20,-331.2
-2024 rookie draft,6,2026-12-21,-331.4
+2024 rookie draft,6,2026-12-21,-331.5
 2024 rookie draft,6,2026-12-22,-341.1
-2024 rookie draft,6,2026-12-23,-341.3
-2024 rookie draft,6,2026-12-24,-341.5
+2024 rookie draft,6,2026-12-23,-341.5
+2024 rookie draft,6,2026-12-24,-341.7
+2024 rookie draft,6,2026-12-25,-341.9
 2024 rookie draft,12,2024-08-23,35.2
 2024 rookie draft,12,2024-12-19,-169.4
 2024 rookie draft,12,2025-01-05,-172.3
@@ -2282,12 +2302,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,12,2026-12-15,-196.6
 2024 rookie draft,12,2026-12-16,-196.1
 2024 rookie draft,12,2026-12-17,-195.4
-2024 rookie draft,12,2026-12-19,-193.3
-2024 rookie draft,12,2026-12-20,-192
-2024 rookie draft,12,2026-12-21,-190.2
-2024 rookie draft,12,2026-12-22,-188.7
-2024 rookie draft,12,2026-12-23,-187.9
-2024 rookie draft,12,2026-12-24,-187.9
+2024 rookie draft,12,2026-12-19,-193.1
+2024 rookie draft,12,2026-12-20,-191.8
+2024 rookie draft,12,2026-12-21,-190.3
+2024 rookie draft,12,2026-12-22,-189.2
+2024 rookie draft,12,2026-12-23,-187.3
+2024 rookie draft,12,2026-12-24,-187.2
+2024 rookie draft,12,2026-12-25,-187
 2024 rookie draft,4,2024-08-23,-43.7
 2024 rookie draft,4,2024-12-19,-101.5
 2024 rookie draft,4,2025-01-05,-83.3
@@ -2391,12 +2412,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,4,2026-12-15,-228.1
 2024 rookie draft,4,2026-12-16,-228.3
 2024 rookie draft,4,2026-12-17,-228.4
-2024 rookie draft,4,2026-12-19,-229
-2024 rookie draft,4,2026-12-20,-229.2
-2024 rookie draft,4,2026-12-21,-229.4
-2024 rookie draft,4,2026-12-22,-229.5
-2024 rookie draft,4,2026-12-23,-229.6
-2024 rookie draft,4,2026-12-24,-229.6
+2024 rookie draft,4,2026-12-19,-228.8
+2024 rookie draft,4,2026-12-20,-229
+2024 rookie draft,4,2026-12-21,-229.2
+2024 rookie draft,4,2026-12-22,-229.3
+2024 rookie draft,4,2026-12-23,-229.4
+2024 rookie draft,4,2026-12-24,-229.5
+2024 rookie draft,4,2026-12-25,-229.5
 2024 rookie draft,11,2024-08-23,98.3
 2024 rookie draft,11,2024-12-19,241.2
 2024 rookie draft,11,2025-01-05,264.4
@@ -2502,10 +2524,11 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,11,2026-12-17,-78.1
 2024 rookie draft,11,2026-12-19,-77.1
 2024 rookie draft,11,2026-12-20,-77
-2024 rookie draft,11,2026-12-21,-76.9
-2024 rookie draft,11,2026-12-22,-64.9
-2024 rookie draft,11,2026-12-23,-64.7
-2024 rookie draft,11,2026-12-24,-64.7
+2024 rookie draft,11,2026-12-21,-76.8
+2024 rookie draft,11,2026-12-22,-64.8
+2024 rookie draft,11,2026-12-23,-64.5
+2024 rookie draft,11,2026-12-24,-64.3
+2024 rookie draft,11,2026-12-25,-64.3
 2024 rookie draft,7,2024-08-23,64.5
 2024 rookie draft,7,2024-12-19,234
 2024 rookie draft,7,2025-01-05,261.9
@@ -2609,12 +2632,13 @@ initial draft,7,2026-12-24,359.5
 2024 rookie draft,7,2026-12-15,116.7
 2024 rookie draft,7,2026-12-16,115.3
 2024 rookie draft,7,2026-12-17,114.2
-2024 rookie draft,7,2026-12-19,112.4
-2024 rookie draft,7,2026-12-20,112.1
-2024 rookie draft,7,2026-12-21,112.9
-2024 rookie draft,7,2026-12-22,114
-2024 rookie draft,7,2026-12-23,114.9
-2024 rookie draft,7,2026-12-24,115.7
+2024 rookie draft,7,2026-12-19,112.9
+2024 rookie draft,7,2026-12-20,112.7
+2024 rookie draft,7,2026-12-21,113.3
+2024 rookie draft,7,2026-12-22,114.4
+2024 rookie draft,7,2026-12-23,115.9
+2024 rookie draft,7,2026-12-24,116.8
+2024 rookie draft,7,2026-12-25,117.4
 2025 rookie draft,9,2025-06-04,-243
 2025 rookie draft,9,2025-06-17,-241.7
 2025 rookie draft,9,2025-06-27,-8.9
@@ -2713,12 +2737,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,9,2026-12-15,95.5
 2025 rookie draft,9,2026-12-16,96.2
 2025 rookie draft,9,2026-12-17,100.2
-2025 rookie draft,9,2026-12-19,104.2
-2025 rookie draft,9,2026-12-20,105.7
-2025 rookie draft,9,2026-12-21,105.9
-2025 rookie draft,9,2026-12-22,110.6
-2025 rookie draft,9,2026-12-23,111
-2025 rookie draft,9,2026-12-24,107.2
+2025 rookie draft,9,2026-12-19,108.7
+2025 rookie draft,9,2026-12-20,111.5
+2025 rookie draft,9,2026-12-21,113.8
+2025 rookie draft,9,2026-12-22,120.6
+2025 rookie draft,9,2026-12-23,121.3
+2025 rookie draft,9,2026-12-24,121.5
+2025 rookie draft,9,2026-12-25,121.3
 2025 rookie draft,11,2025-06-04,-48.4
 2025 rookie draft,11,2025-06-17,-93.4
 2025 rookie draft,11,2025-06-27,-92.9
@@ -2817,12 +2842,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,11,2026-12-15,17.4
 2025 rookie draft,11,2026-12-16,15.9
 2025 rookie draft,11,2026-12-17,14.6
-2025 rookie draft,11,2026-12-19,12.5
-2025 rookie draft,11,2026-12-20,12.2
-2025 rookie draft,11,2026-12-21,12
-2025 rookie draft,11,2026-12-22,12.6
+2025 rookie draft,11,2026-12-19,12.9
+2025 rookie draft,11,2026-12-20,12.4
+2025 rookie draft,11,2026-12-21,12.3
+2025 rookie draft,11,2026-12-22,12.9
 2025 rookie draft,11,2026-12-23,12.9
-2025 rookie draft,11,2026-12-24,13.1
+2025 rookie draft,11,2026-12-24,13
+2025 rookie draft,11,2026-12-25,13
 2025 rookie draft,1,2025-06-04,246
 2025 rookie draft,1,2025-06-17,245.1
 2025 rookie draft,1,2025-06-27,243.3
@@ -2921,12 +2947,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,1,2026-12-15,318.6
 2025 rookie draft,1,2026-12-16,320.7
 2025 rookie draft,1,2026-12-17,322.8
-2025 rookie draft,1,2026-12-19,326.7
-2025 rookie draft,1,2026-12-20,328.2
-2025 rookie draft,1,2026-12-21,329.3
-2025 rookie draft,1,2026-12-22,340.6
-2025 rookie draft,1,2026-12-23,340.7
-2025 rookie draft,1,2026-12-24,340.6
+2025 rookie draft,1,2026-12-19,327.3
+2025 rookie draft,1,2026-12-20,329.3
+2025 rookie draft,1,2026-12-21,331.1
+2025 rookie draft,1,2026-12-22,343.7
+2025 rookie draft,1,2026-12-23,345.6
+2025 rookie draft,1,2026-12-24,347.3
+2025 rookie draft,1,2026-12-25,349.7
 2025 rookie draft,8,2025-06-04,281.4
 2025 rookie draft,8,2025-06-17,267.5
 2025 rookie draft,8,2025-06-27,272.8
@@ -3025,12 +3052,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,8,2026-12-15,134.3
 2025 rookie draft,8,2026-12-16,134
 2025 rookie draft,8,2026-12-17,133.7
-2025 rookie draft,8,2026-12-19,134
-2025 rookie draft,8,2026-12-20,134
-2025 rookie draft,8,2026-12-21,133.8
-2025 rookie draft,8,2026-12-22,146.6
-2025 rookie draft,8,2026-12-23,145.6
-2025 rookie draft,8,2026-12-24,144.3
+2025 rookie draft,8,2026-12-19,134.3
+2025 rookie draft,8,2026-12-20,134.6
+2025 rookie draft,8,2026-12-21,134.8
+2025 rookie draft,8,2026-12-22,148.4
+2025 rookie draft,8,2026-12-23,148.2
+2025 rookie draft,8,2026-12-24,147.9
+2025 rookie draft,8,2026-12-25,147.9
 2025 rookie draft,4,2025-06-04,82.9
 2025 rookie draft,4,2025-06-17,105.4
 2025 rookie draft,4,2025-06-27,98.7
@@ -3129,12 +3157,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,4,2026-12-15,43.7
 2025 rookie draft,4,2026-12-16,44.9
 2025 rookie draft,4,2026-12-17,46
-2025 rookie draft,4,2026-12-19,48
-2025 rookie draft,4,2026-12-20,48.9
-2025 rookie draft,4,2026-12-21,49.2
-2025 rookie draft,4,2026-12-22,72.6
-2025 rookie draft,4,2026-12-23,71.9
-2025 rookie draft,4,2026-12-24,72.1
+2025 rookie draft,4,2026-12-19,48.3
+2025 rookie draft,4,2026-12-20,49.2
+2025 rookie draft,4,2026-12-21,50.1
+2025 rookie draft,4,2026-12-22,74.4
+2025 rookie draft,4,2026-12-23,74.2
+2025 rookie draft,4,2026-12-24,75
+2025 rookie draft,4,2026-12-25,77
 2025 rookie draft,5,2025-06-04,-79.3
 2025 rookie draft,5,2025-06-17,-89.4
 2025 rookie draft,5,2025-06-27,-83.5
@@ -3233,12 +3262,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,5,2026-12-15,-211
 2025 rookie draft,5,2026-12-16,-211.7
 2025 rookie draft,5,2026-12-17,-212.6
-2025 rookie draft,5,2026-12-19,-214.4
-2025 rookie draft,5,2026-12-20,-215.4
-2025 rookie draft,5,2026-12-21,-216.4
-2025 rookie draft,5,2026-12-22,-223.2
-2025 rookie draft,5,2026-12-23,-224.1
-2025 rookie draft,5,2026-12-24,-224.7
+2025 rookie draft,5,2026-12-19,-213.6
+2025 rookie draft,5,2026-12-20,-214.4
+2025 rookie draft,5,2026-12-21,-215.2
+2025 rookie draft,5,2026-12-22,-221.9
+2025 rookie draft,5,2026-12-23,-223.2
+2025 rookie draft,5,2026-12-24,-224.2
+2025 rookie draft,5,2026-12-25,-225.6
 2025 rookie draft,3,2025-06-04,-68.9
 2025 rookie draft,3,2025-06-17,-67.7
 2025 rookie draft,3,2025-06-27,-70.2
@@ -3337,12 +3367,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,3,2026-12-15,40.4
 2025 rookie draft,3,2026-12-16,41
 2025 rookie draft,3,2026-12-17,41.5
-2025 rookie draft,3,2026-12-19,42.5
-2025 rookie draft,3,2026-12-20,42.7
-2025 rookie draft,3,2026-12-21,42.7
-2025 rookie draft,3,2026-12-22,43.5
-2025 rookie draft,3,2026-12-23,43.4
+2025 rookie draft,3,2026-12-19,42.2
+2025 rookie draft,3,2026-12-20,42.5
+2025 rookie draft,3,2026-12-21,42.5
+2025 rookie draft,3,2026-12-22,43.3
+2025 rookie draft,3,2026-12-23,43.2
 2025 rookie draft,3,2026-12-24,43.2
+2025 rookie draft,3,2026-12-25,43.1
 2025 rookie draft,12,2025-06-04,146.2
 2025 rookie draft,12,2025-06-17,144.8
 2025 rookie draft,12,2025-06-27,145.4
@@ -3441,12 +3472,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,12,2026-12-15,253
 2025 rookie draft,12,2026-12-16,251.2
 2025 rookie draft,12,2026-12-17,249.3
-2025 rookie draft,12,2026-12-19,245.3
-2025 rookie draft,12,2026-12-20,243.6
-2025 rookie draft,12,2026-12-21,241.9
-2025 rookie draft,12,2026-12-22,239.6
-2025 rookie draft,12,2026-12-23,239.6
-2025 rookie draft,12,2026-12-24,239.6
+2025 rookie draft,12,2026-12-19,245.1
+2025 rookie draft,12,2026-12-20,243.4
+2025 rookie draft,12,2026-12-21,242.1
+2025 rookie draft,12,2026-12-22,239
+2025 rookie draft,12,2026-12-23,239.3
+2025 rookie draft,12,2026-12-24,239.5
+2025 rookie draft,12,2026-12-25,239.5
 2025 rookie draft,10,2025-06-04,152.5
 2025 rookie draft,10,2025-06-17,151.9
 2025 rookie draft,10,2025-06-27,153.4
@@ -3545,12 +3577,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,10,2026-12-15,138.6
 2025 rookie draft,10,2026-12-16,138.3
 2025 rookie draft,10,2026-12-17,138.1
-2025 rookie draft,10,2026-12-19,137.8
-2025 rookie draft,10,2026-12-20,137.7
-2025 rookie draft,10,2026-12-21,137.5
-2025 rookie draft,10,2026-12-22,137.5
-2025 rookie draft,10,2026-12-23,137.4
-2025 rookie draft,10,2026-12-24,137.2
+2025 rookie draft,10,2026-12-19,137.7
+2025 rookie draft,10,2026-12-20,137.5
+2025 rookie draft,10,2026-12-21,137.3
+2025 rookie draft,10,2026-12-22,137.2
+2025 rookie draft,10,2026-12-23,136.8
+2025 rookie draft,10,2026-12-24,136.5
+2025 rookie draft,10,2026-12-25,136.1
 2025 rookie draft,6,2025-06-04,29.7
 2025 rookie draft,6,2025-06-17,27.7
 2025 rookie draft,6,2025-06-27,28.6
@@ -3650,11 +3683,12 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,6,2026-12-16,30.1
 2025 rookie draft,6,2026-12-17,30.1
 2025 rookie draft,6,2026-12-19,30.2
-2025 rookie draft,6,2026-12-20,30.3
-2025 rookie draft,6,2026-12-21,30.4
-2025 rookie draft,6,2026-12-22,30.4
-2025 rookie draft,6,2026-12-23,30.4
-2025 rookie draft,6,2026-12-24,30.4
+2025 rookie draft,6,2026-12-20,30.2
+2025 rookie draft,6,2026-12-21,30.2
+2025 rookie draft,6,2026-12-22,30.2
+2025 rookie draft,6,2026-12-23,30.2
+2025 rookie draft,6,2026-12-24,30.2
+2025 rookie draft,6,2026-12-25,30.2
 2025 rookie draft,2,2025-06-04,102.5
 2025 rookie draft,2,2025-06-17,103.4
 2025 rookie draft,2,2025-06-27,102.9
@@ -3753,12 +3787,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,2,2026-12-15,163.9
 2025 rookie draft,2,2026-12-16,163.6
 2025 rookie draft,2,2026-12-17,163.3
-2025 rookie draft,2,2026-12-19,163.8
-2025 rookie draft,2,2026-12-20,164
-2025 rookie draft,2,2026-12-21,164.1
-2025 rookie draft,2,2026-12-22,164
-2025 rookie draft,2,2026-12-23,163.9
-2025 rookie draft,2,2026-12-24,162.2
+2025 rookie draft,2,2026-12-19,162.7
+2025 rookie draft,2,2026-12-20,162.5
+2025 rookie draft,2,2026-12-21,162.3
+2025 rookie draft,2,2026-12-22,162
+2025 rookie draft,2,2026-12-23,161.6
+2025 rookie draft,2,2026-12-24,161.1
+2025 rookie draft,2,2026-12-25,160.3
 2025 rookie draft,7,2025-06-04,96
 2025 rookie draft,7,2025-06-17,83.4
 2025 rookie draft,7,2025-06-27,83.4
@@ -3857,12 +3892,13 @@ initial draft,7,2026-12-24,359.5
 2025 rookie draft,7,2026-12-15,-30.3
 2025 rookie draft,7,2026-12-16,-30.8
 2025 rookie draft,7,2026-12-17,-31.2
-2025 rookie draft,7,2026-12-19,-31.3
-2025 rookie draft,7,2026-12-20,-31
-2025 rookie draft,7,2026-12-21,-30.4
-2025 rookie draft,7,2026-12-22,-28.6
-2025 rookie draft,7,2026-12-23,-26.5
-2025 rookie draft,7,2026-12-24,-25.2
+2025 rookie draft,7,2026-12-19,-31.1
+2025 rookie draft,7,2026-12-20,-30.4
+2025 rookie draft,7,2026-12-21,-29.3
+2025 rookie draft,7,2026-12-22,-27.8
+2025 rookie draft,7,2026-12-23,-24.2
+2025 rookie draft,7,2026-12-24,-21.5
+2025 rookie draft,7,2026-12-25,-18.5
 2026 rookie draft,11,2026-07-21,112.7
 2026 rookie draft,11,2026-07-28,110.7
 2026 rookie draft,11,2026-08-04,125.1
@@ -3905,12 +3941,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,11,2026-12-15,-11.6
 2026 rookie draft,11,2026-12-16,-10.3
 2026 rookie draft,11,2026-12-17,-9.1
-2026 rookie draft,11,2026-12-19,-6.9
-2026 rookie draft,11,2026-12-20,-6.1
-2026 rookie draft,11,2026-12-21,-5.4
-2026 rookie draft,11,2026-12-22,-16
-2026 rookie draft,11,2026-12-23,-16
-2026 rookie draft,11,2026-12-24,-16
+2026 rookie draft,11,2026-12-19,-7.3
+2026 rookie draft,11,2026-12-20,-6.6
+2026 rookie draft,11,2026-12-21,-6.2
+2026 rookie draft,11,2026-12-22,-16.7
+2026 rookie draft,11,2026-12-23,-16.8
+2026 rookie draft,11,2026-12-24,-17.1
+2026 rookie draft,11,2026-12-25,-17.4
 2026 rookie draft,3,2026-07-21,-122.6
 2026 rookie draft,3,2026-07-28,-127
 2026 rookie draft,3,2026-08-04,-138.4
@@ -3953,12 +3990,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,3,2026-12-15,229.4
 2026 rookie draft,3,2026-12-16,227.6
 2026 rookie draft,3,2026-12-17,226.3
-2026 rookie draft,3,2026-12-19,224.3
-2026 rookie draft,3,2026-12-20,224.5
-2026 rookie draft,3,2026-12-21,225.1
-2026 rookie draft,3,2026-12-22,234
-2026 rookie draft,3,2026-12-23,234.9
-2026 rookie draft,3,2026-12-24,236
+2026 rookie draft,3,2026-12-19,225.3
+2026 rookie draft,3,2026-12-20,225.5
+2026 rookie draft,3,2026-12-21,226.6
+2026 rookie draft,3,2026-12-22,235.8
+2026 rookie draft,3,2026-12-23,237.8
+2026 rookie draft,3,2026-12-24,239.6
+2026 rookie draft,3,2026-12-25,241.8
 2026 rookie draft,8,2026-07-21,-234.4
 2026 rookie draft,8,2026-07-28,-259.7
 2026 rookie draft,8,2026-08-04,-263
@@ -4001,12 +4039,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,8,2026-12-15,-53.4
 2026 rookie draft,8,2026-12-16,-49.7
 2026 rookie draft,8,2026-12-17,-46.8
-2026 rookie draft,8,2026-12-19,-43.1
-2026 rookie draft,8,2026-12-20,-42
-2026 rookie draft,8,2026-12-21,-41.2
-2026 rookie draft,8,2026-12-22,-43.1
-2026 rookie draft,8,2026-12-23,-42.5
-2026 rookie draft,8,2026-12-24,-42.1
+2026 rookie draft,8,2026-12-19,-43
+2026 rookie draft,8,2026-12-20,-41.8
+2026 rookie draft,8,2026-12-21,-40.8
+2026 rookie draft,8,2026-12-22,-42.8
+2026 rookie draft,8,2026-12-23,-41.7
+2026 rookie draft,8,2026-12-24,-41.1
+2026 rookie draft,8,2026-12-25,-40.6
 2026 rookie draft,9,2026-07-21,-123.4
 2026 rookie draft,9,2026-07-28,-122.4
 2026 rookie draft,9,2026-08-04,-120.6
@@ -4049,12 +4088,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,9,2026-12-15,-152.1
 2026 rookie draft,9,2026-12-16,-153.6
 2026 rookie draft,9,2026-12-17,-154.8
-2026 rookie draft,9,2026-12-19,-156.9
-2026 rookie draft,9,2026-12-20,-157.2
-2026 rookie draft,9,2026-12-21,-157.1
-2026 rookie draft,9,2026-12-22,-156.7
-2026 rookie draft,9,2026-12-23,-156
-2026 rookie draft,9,2026-12-24,-154.7
+2026 rookie draft,9,2026-12-19,-156.1
+2026 rookie draft,9,2026-12-20,-156.3
+2026 rookie draft,9,2026-12-21,-155.7
+2026 rookie draft,9,2026-12-22,-155
+2026 rookie draft,9,2026-12-23,-153.6
+2026 rookie draft,9,2026-12-24,-152
+2026 rookie draft,9,2026-12-25,-149.5
 2026 rookie draft,12,2026-07-21,-259.8
 2026 rookie draft,12,2026-07-28,-259.8
 2026 rookie draft,12,2026-08-04,-259.8
@@ -4103,6 +4143,7 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,12,2026-12-22,-211.7
 2026 rookie draft,12,2026-12-23,-211.8
 2026 rookie draft,12,2026-12-24,-211.8
+2026 rookie draft,12,2026-12-25,-211.9
 2026 rookie draft,7,2026-07-21,-85.8
 2026 rookie draft,7,2026-07-28,-72.3
 2026 rookie draft,7,2026-08-04,-72
@@ -4145,12 +4186,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,7,2026-12-15,-137.2
 2026 rookie draft,7,2026-12-16,-137.1
 2026 rookie draft,7,2026-12-17,-137
-2026 rookie draft,7,2026-12-19,-136.5
-2026 rookie draft,7,2026-12-20,-136.2
-2026 rookie draft,7,2026-12-21,-136
-2026 rookie draft,7,2026-12-22,-135.9
-2026 rookie draft,7,2026-12-23,-136
+2026 rookie draft,7,2026-12-19,-136.6
+2026 rookie draft,7,2026-12-20,-136.4
+2026 rookie draft,7,2026-12-21,-136.2
+2026 rookie draft,7,2026-12-22,-136.1
+2026 rookie draft,7,2026-12-23,-136.1
 2026 rookie draft,7,2026-12-24,-136.2
+2026 rookie draft,7,2026-12-25,-136.2
 2026 rookie draft,10,2026-07-21,-12
 2026 rookie draft,10,2026-07-28,-8.6
 2026 rookie draft,10,2026-08-04,-9.1
@@ -4193,12 +4235,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,10,2026-12-15,16.6
 2026 rookie draft,10,2026-12-16,15.4
 2026 rookie draft,10,2026-12-17,13.5
-2026 rookie draft,10,2026-12-19,8.3
-2026 rookie draft,10,2026-12-20,5.1
-2026 rookie draft,10,2026-12-21,2.2
-2026 rookie draft,10,2026-12-22,-14.4
-2026 rookie draft,10,2026-12-23,-16.2
-2026 rookie draft,10,2026-12-24,-16.8
+2026 rookie draft,10,2026-12-19,8.1
+2026 rookie draft,10,2026-12-20,5
+2026 rookie draft,10,2026-12-21,2.1
+2026 rookie draft,10,2026-12-22,-13.7
+2026 rookie draft,10,2026-12-23,-17
+2026 rookie draft,10,2026-12-24,-17.7
+2026 rookie draft,10,2026-12-25,-18.3
 2026 rookie draft,1,2026-07-21,-69.7
 2026 rookie draft,1,2026-07-28,-69.9
 2026 rookie draft,1,2026-08-04,-72.4
@@ -4241,12 +4284,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,1,2026-12-15,191.6
 2026 rookie draft,1,2026-12-16,190
 2026 rookie draft,1,2026-12-17,188.5
-2026 rookie draft,1,2026-12-19,185
-2026 rookie draft,1,2026-12-20,183.6
-2026 rookie draft,1,2026-12-21,183.2
-2026 rookie draft,1,2026-12-22,183.7
-2026 rookie draft,1,2026-12-23,184.4
-2026 rookie draft,1,2026-12-24,185.7
+2026 rookie draft,1,2026-12-19,186.5
+2026 rookie draft,1,2026-12-20,185.6
+2026 rookie draft,1,2026-12-21,185.3
+2026 rookie draft,1,2026-12-22,185.8
+2026 rookie draft,1,2026-12-23,186.8
+2026 rookie draft,1,2026-12-24,187.8
+2026 rookie draft,1,2026-12-25,189.2
 2026 rookie draft,4,2026-07-21,12.1
 2026 rookie draft,4,2026-07-28,7.6
 2026 rookie draft,4,2026-08-04,7.8
@@ -4289,12 +4333,13 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,4,2026-12-15,-76.8
 2026 rookie draft,4,2026-12-16,-76.2
 2026 rookie draft,4,2026-12-17,-75.1
-2026 rookie draft,4,2026-12-19,-74.4
-2026 rookie draft,4,2026-12-20,-73.8
-2026 rookie draft,4,2026-12-21,-73.8
-2026 rookie draft,4,2026-12-22,-72.6
-2026 rookie draft,4,2026-12-23,-71.2
-2026 rookie draft,4,2026-12-24,-70.5
+2026 rookie draft,4,2026-12-19,-73.5
+2026 rookie draft,4,2026-12-20,-72.9
+2026 rookie draft,4,2026-12-21,-72.3
+2026 rookie draft,4,2026-12-22,-71.9
+2026 rookie draft,4,2026-12-23,-70.2
+2026 rookie draft,4,2026-12-24,-69.2
+2026 rookie draft,4,2026-12-25,-68.9
 2026 rookie draft,6,2026-07-21,-117.5
 2026 rookie draft,6,2026-07-28,-118.2
 2026 rookie draft,6,2026-08-04,-116.7
@@ -4343,6 +4388,7 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,6,2026-12-22,-137.3
 2026 rookie draft,6,2026-12-23,-137.5
 2026 rookie draft,6,2026-12-24,-137.6
+2026 rookie draft,6,2026-12-25,-137.7
 2026 rookie draft,5,2026-07-21,-113.2
 2026 rookie draft,5,2026-07-28,-113.9
 2026 rookie draft,5,2026-08-04,-114.4
@@ -4391,6 +4437,7 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,5,2026-12-22,-116.6
 2026 rookie draft,5,2026-12-23,-116.7
 2026 rookie draft,5,2026-12-24,-116.7
+2026 rookie draft,5,2026-12-25,-116.7
 2026 rookie draft,2,2026-07-21,-45.8
 2026 rookie draft,2,2026-07-28,-46.1
 2026 rookie draft,2,2026-08-04,-32.1
@@ -4433,9 +4480,10 @@ initial draft,7,2026-12-24,359.5
 2026 rookie draft,2,2026-12-15,-5.8
 2026 rookie draft,2,2026-12-16,-7.6
 2026 rookie draft,2,2026-12-17,-9.4
-2026 rookie draft,2,2026-12-19,-12.9
-2026 rookie draft,2,2026-12-20,-14.3
-2026 rookie draft,2,2026-12-21,-14.8
-2026 rookie draft,2,2026-12-22,-15
-2026 rookie draft,2,2026-12-23,-15.2
-2026 rookie draft,2,2026-12-24,-15.2
+2026 rookie draft,2,2026-12-19,-12.6
+2026 rookie draft,2,2026-12-20,-13.9
+2026 rookie draft,2,2026-12-21,-14.6
+2026 rookie draft,2,2026-12-22,-14.8
+2026 rookie draft,2,2026-12-23,-15.1
+2026 rookie draft,2,2026-12-24,-15.1
+2026 rookie draft,2,2026-12-25,-15

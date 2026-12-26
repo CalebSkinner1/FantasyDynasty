@@ -567,15 +567,15 @@ season,week,round,roster_id,points,opponent_id,opp_points
 2026,15,loser's bracket,12,94.5,9,139.2
 2026,15,loser's bracket,2,76.24,10,96.98
 2026,15,loser's bracket,9,139.2,12,94.5
-2026,16,playoffs (not played),8,0,1,0
-2026,16,playoffs (not played),11,0,2,0
-2026,16,playoffs (not played),7,0,3,0
-2026,16,playoffs (not played),6,0,4,0
-2026,16,playoffs (not played),12,0,5,0
-2026,16,playoffs (not played),4,0,6,0
-2026,16,playoffs (not played),3,0,7,0
-2026,16,playoffs (not played),1,0,8,0
-2026,16,playoffs (not played),10,0,9,0
-2026,16,playoffs (not played),9,0,10,0
-2026,16,playoffs (not played),2,0,11,0
-2026,16,playoffs (not played),5,0,12,0
+2026,16,loser's bracket,8,15.2,1,19.1
+2026,16,loser's bracket,11,12.9,2,6
+2026,16,loser's bracket,7,53.34,3,24.7
+2026,16,loser's bracket,6,23.3,4,35.6
+2026,16,loser's bracket,12,17.2,5,0
+2026,16,loser's bracket,4,35.6,6,23.3
+2026,16,loser's bracket,3,24.7,7,53.34
+2026,16,loser's bracket,1,19.1,8,15.2
+2026,16,loser's bracket,10,34.12,9,31.5
+2026,16,loser's bracket,9,31.5,10,34.12
+2026,16,loser's bracket,2,6,11,12.9
+2026,16,loser's bracket,5,0,12,17.2

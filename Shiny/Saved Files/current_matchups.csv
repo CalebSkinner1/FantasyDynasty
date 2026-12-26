@@ -1,13 +1,13 @@
 season,week,game,side,round,counts,team,opponent,win,model_win,elo_win,playoffs_now,playoffs_win,playoffs_loss,champion_now,champion_win,champion_loss,pick_now,pick_win,pick_loss,stakes
-2026,16,1,a,Semifinal,TRUE,lukestip,ElatedBroncosFan,50.7,51,50.3,100,100,100,23.8,47,0,10.5,11.5,9.6,33
-2026,16,1,b,Semifinal,TRUE,ElatedBroncosFan,lukestip,49.3,49,49.7,100,100,100,22.7,46.1,0,10.5,11.5,9.6,33
-2026,16,2,a,Semifinal,TRUE,caskinner,jzeigboi,60.3,54.2,66.5,100,100,100,33.2,55.1,0,10.9,11.6,10,37
-2026,16,2,b,Semifinal,TRUE,jzeigboi,caskinner,39.7,45.8,33.5,100,100,100,20.2,50.9,0,10,11.5,9,37
-2026,16,3,a,5th Place Game,FALSE,joeburrowmvp,obiwanginobiIi,60,59.3,60.6,100,100,100,0,0,0,8,8,8,0
-2026,16,3,b,5th Place Game,FALSE,obiwanginobiIi,joeburrowmvp,40,40.7,39.4,100,100,100,0,0,0,7,7,7,0
-2026,16,4,a,7th Place Game,FALSE,Arvs,Gretsch0401,54.2,53.5,55,0,0,0,0,0,0,6,6,6,0
-2026,16,4,b,7th Place Game,FALSE,Gretsch0401,Arvs,45.8,46.5,45,0,0,0,0,0,0,4,4,4,0
-2026,16,5,a,Toilet Bowl: Semifinal,FALSE,SFOControl,akondratieff,63.5,50.9,76,0,0,0,0,0,0,5,5,5,0
-2026,16,5,b,Toilet Bowl: Semifinal,FALSE,akondratieff,SFOControl,36.5,49.1,24,0,0,0,0,0,0,1,1,1,0
-2026,16,6,a,Toilet Bowl: Semifinal,FALSE,ngernenz,TheJandyStock,46.8,37.2,56.5,0,0,0,0,0,0,2,2,2,0
-2026,16,6,b,Toilet Bowl: Semifinal,FALSE,TheJandyStock,ngernenz,53.2,62.8,43.5,0,0,0,0,0,0,3,3,3,0
+2026,16,1,a,Semifinal,TRUE,lukestip,ElatedBroncosFan,50.6,50.9,50.3,100,100,100,23.9,47.1,0,10.5,11.5,9.6,33.1
+2026,16,1,b,Semifinal,TRUE,ElatedBroncosFan,lukestip,49.4,49.1,49.7,100,100,100,22.9,46.3,0,10.5,11.5,9.6,33.1
+2026,16,2,a,Semifinal,TRUE,caskinner,jzeigboi,60.4,54.3,66.5,100,100,100,33.2,55,0,10.9,11.5,10,36.9
+2026,16,2,b,Semifinal,TRUE,jzeigboi,caskinner,39.6,45.7,33.5,100,100,100,20.1,50.6,0,10,11.5,9,36.9
+2026,16,3,a,5th Place Game,FALSE,joeburrowmvp,obiwanginobiIi,59.9,59.3,60.6,100,100,100,0,0,0,8,8,8,0
+2026,16,3,b,5th Place Game,FALSE,obiwanginobiIi,joeburrowmvp,40.1,40.7,39.4,100,100,100,0,0,0,7,7,7,0
+2026,16,4,a,7th Place Game,FALSE,Arvs,Gretsch0401,54.3,53.6,55,0,0,0,0,0,0,6,6,6,0
+2026,16,4,b,7th Place Game,FALSE,Gretsch0401,Arvs,45.7,46.4,45,0,0,0,0,0,0,4,4,4,0
+2026,16,5,a,Toilet Bowl: Semifinal,FALSE,SFOControl,akondratieff,63.4,50.8,76,0,0,0,0,0,0,5,5,5,0
+2026,16,5,b,Toilet Bowl: Semifinal,FALSE,akondratieff,SFOControl,36.6,49.2,24,0,0,0,0,0,0,1,1,1,0
+2026,16,6,a,Toilet Bowl: Semifinal,FALSE,ngernenz,TheJandyStock,46.9,37.2,56.5,0,0,0,0,0,0,2,2,2,0
+2026,16,6,b,Toilet Bowl: Semifinal,FALSE,TheJandyStock,ngernenz,53.1,62.8,43.5,0,0,0,0,0,0,3,3,3,0
