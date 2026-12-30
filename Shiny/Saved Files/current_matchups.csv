@@ -1,1 +1,9 @@
 season,week,game,side,round,counts,team,opponent,win,model_win,elo_win,playoffs_now,playoffs_win,playoffs_loss,champion_now,champion_win,champion_loss,pick_now,pick_win,pick_loss,stakes
+2026,17,1,a,Championship,TRUE,caskinner,ElatedBroncosFan,57,55,59,100,100,100,57,100,0,11.6,12,11,70
+2026,17,1,b,Championship,TRUE,ElatedBroncosFan,caskinner,43,45,41,100,100,100,43,100,0,11.4,12,11,70
+2026,17,2,a,3rd Place Game,FALSE,jzeigboi,lukestip,47.5,50,45,100,100,100,0,0,0,9,9,9,0
+2026,17,2,b,3rd Place Game,FALSE,lukestip,jzeigboi,52.5,50,55,100,100,100,0,0,0,10,10,10,0
+2026,17,3,a,9th Place Game,FALSE,SFOControl,ngernenz,58.3,62.2,54.4,0,0,0,0,0,0,5,5,5,0
+2026,17,3,b,9th Place Game,FALSE,ngernenz,SFOControl,41.7,37.8,45.6,0,0,0,0,0,0,2,2,2,0
+2026,17,4,a,Toilet Bowl Final,FALSE,akondratieff,TheJandyStock,43.5,49.2,37.7,0,0,0,0,0,0,1,1,1,0
+2026,17,4,b,Toilet Bowl Final,FALSE,TheJandyStock,akondratieff,56.5,50.8,62.3,0,0,0,0,0,0,3,3,3,0
