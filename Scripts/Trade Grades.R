@@ -62,7 +62,10 @@ player_info <- read_csv(
   distinct(player_id, .keep_all = TRUE) |>
   select(player_id, name, position)
 
-users <- read_csv(here("Shiny/Saved Files/users.csv"), show_col_types = FALSE) |>
+users <- read_csv(
+  here("Shiny/Saved Files/users.csv"),
+  show_col_types = FALSE
+) |>
   select(roster_id, display_name)
 
 # the startup draft-day pick swap: each player and the startup pick he was taken with
@@ -103,7 +106,9 @@ swap_picks <- read_csv(
   )
 
 if (anyNA(swap_picks$pick_value)) {
-  stop("a startup draft-day trade player has no startup pick value (picks_df.csv)")
+  stop(
+    "a startup draft-day trade player has no startup pick value (picks_df.csv)"
+  )
 }
 
 # Grade each trade ------------------------------------------------------------
@@ -206,7 +211,10 @@ compute_trade_value <- function(trade) {
   if (is.data.frame(picks) && nrow(picks) > 0) {
     picks <- picks |>
       mutate(season = as.numeric(season)) |>
-      left_join(pick_values, by = join_by(roster_id == pick_slot, season, round)) |>
+      left_join(
+        pick_values,
+        by = join_by(roster_id == pick_slot, season, round)
+      ) |>
       left_join(users, by = join_by(roster_id)) |>
       mutate(
         player_id = NA_character_,
@@ -223,8 +231,16 @@ compute_trade_value <- function(trade) {
       picks |> mutate(roster_id = previous_owner_id, type = "drop")
     ) |>
       select(
-        roster_id, player_id, name, position, future_value, realized_value, type,
-        pick_season, pick_round, pick_slot
+        roster_id,
+        player_id,
+        name,
+        position,
+        future_value,
+        realized_value,
+        type,
+        pick_season,
+        pick_round,
+        pick_slot
       )
   } else {
     picks <- tibble()
@@ -235,7 +251,10 @@ compute_trade_value <- function(trade) {
   # can add free agents (gained spots). Each team's own adjustment is something it
   # received ("add"); a partner's adjustment counts against the team ("drop"), split
   # evenly among the partners, so the trade sums to zero
-  trade_teams <- unique(c(players$roster_id, if (nrow(picks) > 0) picks$roster_id))
+  trade_teams <- unique(c(
+    players$roster_id,
+    if (nrow(picks) > 0) picks$roster_id
+  ))
   roster_spots <- full_join(
     count(adds, roster_id, name = "received"),
     count(drops, roster_id, name = "sent"),
@@ -259,7 +278,10 @@ compute_trade_value <- function(trade) {
         )
       partners <- setdiff(trade_teams, roster_id)
       partner_rows <- own |>
-        mutate(across(c(realized_value, future_value, total_value), ~ -.x / length(partners))) |>
+        mutate(across(
+          c(realized_value, future_value, total_value),
+          ~ -.x / length(partners)
+        )) |>
         select(-roster_id) |>
         expand_grid(roster_id = partners) |>
         mutate(position = str_c("partner ", position), type = "drop")
@@ -298,7 +320,11 @@ compute_trade_value <- function(trade) {
 
 # a traded pick's season, round, and pick_slot (the team it originally belonged to), kept
 # for its value over time; blank for players and roster spots
-pick_keys <- tibble(pick_season = double(), pick_round = integer(), pick_slot = integer())
+pick_keys <- tibble(
+  pick_season = double(),
+  pick_round = integer(),
+  pick_slot = integer()
+)
 
 trades <- transactions |>
   filter(type == "trade")
@@ -346,18 +372,31 @@ trade_partners <- comparison |>
     relationship = "many-to-many"
   ) |>
   filter(team_name != partner) |>
-  summarize(other_teams = str_flatten(partner, ", "), .by = c(trade_id, team_name))
+  summarize(
+    other_teams = str_flatten(partner, ", "),
+    .by = c(trade_id, team_name)
+  )
 
 # most valuable asset each team received (a player or pick, not a roster spot)
 top_asset <- bind_rows(total_trade_value, .id = "trade_id") |>
   filter(type == "add", name != "roster size adjustment") |>
-  slice_max(total_value, n = 1, with_ties = FALSE, by = c(trade_id, team_name)) |>
+  slice_max(
+    total_value,
+    n = 1,
+    with_ties = FALSE,
+    by = c(trade_id, team_name)
+  ) |>
   select(trade_id, team_name, name, position)
 
 # most valuable asset each team gave up (its value counts against the team, so the lowest)
 top_asset_given <- bind_rows(total_trade_value, .id = "trade_id") |>
   filter(type == "drop", name != "roster size adjustment") |>
-  slice_min(total_value, n = 1, with_ties = FALSE, by = c(trade_id, team_name)) |>
+  slice_min(
+    total_value,
+    n = 1,
+    with_ties = FALSE,
+    by = c(trade_id, team_name)
+  ) |>
   select(trade_id, team_name, top_asset_given = name, given_position = position)
 
 # most egregiously favorable trades
@@ -403,7 +442,10 @@ lopsided_trades <- individual_trades |>
 # every trade from each of its teams' sides, losses included, for Trade Grades' team filter
 team_trades <- individual_trades |>
   left_join(users, by = join_by(roster_id)) |>
-  left_join(top_asset_given, by = join_by(trade_id, display_name == team_name)) |>
+  left_join(
+    top_asset_given,
+    by = join_by(trade_id, display_name == team_name)
+  ) |>
   # a team that gave up only a roster spot (it received players for nothing)
   mutate(top_asset_given = coalesce(top_asset_given, "roster spot")) |>
   arrange(desc(total_value)) |>
@@ -499,7 +541,10 @@ future_value_time <- read_csv(
   show_col_types = FALSE,
   col_types = cols(player_id = col_character())
 )
-season_dates <- read_csv(here("Data/derived/season_dates.csv"), show_col_types = FALSE)
+season_dates <- read_csv(
+  here("Data/derived/season_dates.csv"),
+  show_col_types = FALSE
+)
 pick_values_time_path <- here("Data/model_output/pick_values_time.csv")
 pick_values_time <- if (file.exists(pick_values_time_path)) {
   read_csv(pick_values_time_path, show_col_types = FALSE)
@@ -530,7 +575,14 @@ trade_assets_time <- bind_rows(trade_assets, .id = "trade_id") |>
 # the value added rows that count for each player (as in realized_since())
 trade_counted_va <- trade_assets_time |>
   filter(!is.na(player_id)) |>
-  select(asset, player_id, roster_id, trade_season = season, trade_week = week, type) |>
+  select(
+    asset,
+    player_id,
+    roster_id,
+    trade_season = season,
+    trade_week = week,
+    type
+  ) |>
   inner_join(
     value_added |> rename(va_roster_id = roster_id),
     by = join_by(player_id),
@@ -568,7 +620,10 @@ trade_grades_time <- value_over_time(
 # unused pick, so it is left out
 n_missing <- sum(is.na(trade_grades_time$future_value))
 if (n_missing > 0) {
-  message(n_missing, " trade grade(s) over time left out: no pick values that date")
+  message(
+    n_missing,
+    " trade grade(s) over time left out: no pick values that date"
+  )
 }
 
 trade_grades_time <- trade_grades_time |>
