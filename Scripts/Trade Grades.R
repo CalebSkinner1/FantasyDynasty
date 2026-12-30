@@ -354,6 +354,12 @@ top_asset <- bind_rows(total_trade_value, .id = "trade_id") |>
   slice_max(total_value, n = 1, with_ties = FALSE, by = c(trade_id, team_name)) |>
   select(trade_id, team_name, name, position)
 
+# most valuable asset each team gave up (its value counts against the team, so the lowest)
+top_asset_given <- bind_rows(total_trade_value, .id = "trade_id") |>
+  filter(type == "drop", name != "roster size adjustment") |>
+  slice_min(total_value, n = 1, with_ties = FALSE, by = c(trade_id, team_name)) |>
+  select(trade_id, team_name, top_asset_given = name, given_position = position)
+
 # most egregiously favorable trades
 individual_trades <- comparison |>
   rename(
@@ -393,6 +399,26 @@ lopsided_trades <- individual_trades |>
     top_asset_acquired = name
   ) |>
   relocate(c(team_name, trade_details))
+
+# every trade from each of its teams' sides, losses included, for Trade Grades' team filter
+team_trades <- individual_trades |>
+  left_join(users, by = join_by(roster_id)) |>
+  left_join(top_asset_given, by = join_by(trade_id, display_name == team_name)) |>
+  # a team that gave up only a roster spot (it received players for nothing)
+  mutate(top_asset_given = coalesce(top_asset_given, "roster spot")) |>
+  arrange(desc(total_value)) |>
+  select(
+    trade_id,
+    team_name = display_name,
+    trade_details = avenue,
+    top_asset_acquired = name,
+    position,
+    top_asset_given,
+    given_position,
+    realized_value,
+    future_value,
+    total_value
+  )
 
 # by fantasy owner
 overall_trade_winners <- comparison |>
@@ -578,6 +604,7 @@ write_csv(
 )
 
 write_csv(lopsided_trades, here("Shiny/Saved Files/lopsided_trades.csv"))
+write_csv(team_trades, here("Shiny/Saved Files/team_trades.csv"))
 
 save(
   total_trade_value,

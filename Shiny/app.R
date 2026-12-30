@@ -1111,6 +1111,7 @@ ui <- dashboardPage(
         tabName = "trade",
         h2("Trade Grades"),
         panel(
+          title = uiOutput("trade_lopsided_title", inline = TRUE),
           p(
             "Trade Grades are assessed now, not at the time of the trade.
             A player's value produced after the trade counts for the team that received him, even if he later leaves."
@@ -2679,6 +2680,13 @@ server <- function(input, output, session) {
   # the trades in the table: all, one team's, or those between two teams
   trades_shown <- reactive({
     trades_with(input$trade_teams)
+  })
+
+  # whose side the table shows (nothing with no team selected)
+  output$trade_lopsided_title <- renderUI({
+    teams <- input$trade_teams
+    req(teams)
+    h3(str_c(teams[1], "'s Trades", if (length(teams) == 2) str_c(" with ", teams[2])))
   })
 
   output$trade_lopsided <- renderDT({

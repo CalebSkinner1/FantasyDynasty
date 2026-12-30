@@ -2326,19 +2326,24 @@ activity_penalty_table <- function(enter_season, enter_team = "All teams") {
 
 # Grade filters ------------------------------------------------------------------------
 
-# Trade Grades' table: every trade, or with one team its trades, or with two the trades
-# between them (trade_teams, Build App Data.R)
+# Trade Grades' table: every trade's winner (lopsided_trades), or with teams selected, the
+# trades that include them all, from the side of the team selected first (team_trades, best
+# to worst). With two teams, trade_details is only the date
 trades_with <- function(teams) {
   if (length(teams) == 0) {
     return(lopsided_trades)
   }
-  ids <- trade_teams |>
-    filter(team %in% teams) |>
-    count(trade_id) |>
-    filter(n == length(teams)) |>
-    pull(trade_id)
-  lopsided_trades |>
-    filter(as.character(trade_id) %in% ids)
+  trades <- team_trades |>
+    filter(all(teams %in% team_name), .by = trade_id) |>
+    filter(team_name == teams[1]) |>
+    select(-team_name)
+  if (length(teams) == 2) {
+    trades <- trades |>
+      mutate(trade_details = str_extract(trade_details, "^\\d+ W\\d+"))
+  }
+  trades |>
+    # two Position columns: the trailing space keeps their names different
+    rename(`position ` = given_position)
 }
 
 # Transaction Grades' table: every transaction, or one team's

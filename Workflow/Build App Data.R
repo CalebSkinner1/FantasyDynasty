@@ -86,6 +86,7 @@ app_data <- list(
   # trades
   overall_trade_winners = read_saved("overall_trade_winners.csv"),
   lopsided_trades = read_saved("lopsided_trades.csv"),
+  team_trades = read_saved("team_trades.csv"),
   total_trade_value = load_saved("total_trade_value.Rdata"),
   trade_grades_time = read_saved(
     "trade_grades_time.csv",
@@ -169,12 +170,6 @@ app_data$upcoming_season_label <- first(
 
 # the date shown on the home page
 app_data$data_updated_label <- str_squish(format(today(), "%B %e, %Y"))
-
-# the teams in each trade (a trade can have more than two), for Trade Grades' team filter
-app_data$trade_teams <- imap(app_data$total_trade_value, \(trade, id) {
-  tibble(trade_id = id, team = unique(trade$team_name))
-}) |>
-  list_rbind()
 
 # each rookie draft's date (its start), marked on Fantasy Teams' Asset Value over Time
 app_data$rookie_draft_dates <- read_csv(
