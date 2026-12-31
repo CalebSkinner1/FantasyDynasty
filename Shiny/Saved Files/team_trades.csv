@@ -1,142 +1,142 @@
 trade_id,team_name,trade_details,top_asset_acquired,position,top_asset_given,given_position,realized_value,future_value,total_value
-14,joeburrowmvp,2024 W9 trade with ngernenz,Ja'Marr Chase,WR,Alvin Kamara,RB,406.69598857822774,341.04099026966105,747.7369788478887
-24,ElatedBroncosFan,2024 W11 trade with Arvs,Christian McCaffrey,RB,Caleb Williams,QB,598.0192217116014,137.92987868675561,735.9491003983571
-9,ElatedBroncosFan,2024 W8 trade with SFOControl,Drake Maye,QB,Patrick Mahomes,QB,-65.03278535110356,731.0101140434659,665.9773286923627
-63,ElatedBroncosFan,2026 W6 trade with akondratieff,Bhayshul Tuten,RB,Puka Nacua,WR,46.17421527777778,549.6659666452954,595.8401819230733
-12,ElatedBroncosFan,2024 W8 trade with joeburrowmvp,Caleb Williams,QB,Zay Flowers,WR,130.95950444240196,249.52372106103007,380.4832255034321
-49,jzeigboi,2025 W11 trade with Arvs,Zay Flowers,WR,Michael Penix Jr.,QB,136.74445911154666,221.489656485961,358.2341155975077
-19,jzeigboi,2024 W10 trade with caskinner,D'Andre Swift,RB,Cooper Kupp,WR,152.80936698325164,199.07853200619493,351.88789898944657
-34,ElatedBroncosFan,2025 W3 trade with SFOControl,2028 1R Draft Pick,SFOControl,Juwan Johnson,TE,-13.585287455011201,360.0083467984779,346.4230593434666
-17,obiwanginobiIi,2024 W10 trade with jzeigboi,2025 1R Draft Pick,jzeigboi,2025 1R Draft Pick,caskinner,100.73601123366015,206.22777216154887,306.963783395209
-3,ElatedBroncosFan,2024 W1 trade with joeburrowmvp,Puka Nacua,WR,Justin Herbert,QB,499.6155134642558,-211.38193816406144,288.2335753001946
-20,Arvs,2024 W10 trade with caskinner,Jaxon Smith-Njigba,WR,Jonathan Taylor,RB,105.44236987765443,175.2911134528917,280.73348333054605
-33,joeburrowmvp,2025 W3 trade with ElatedBroncosFan,Jared Goff,QB,Justin Herbert,QB,47.51847104779414,225.6951978618007,273.21366890959484
-38,ElatedBroncosFan,2025 W5 trade with Arvs,Jaxon Smith-Njigba,WR,Zay Flowers,WR,279.0095802696079,-16.471441551548665,262.5381387180592
-8,TheJandyStock,2024 W6 trade with SFOControl,2025 2R Draft Pick,SFOControl,Harrison Butker,K,94.66245104759051,134.975139986545,229.63759103413554
-7,caskinner,2024 W5 trade with ElatedBroncosFan,2027 1R Draft Pick,ElatedBroncosFan,2027 1R Draft Pick,caskinner,55.21435954432254,162.61983475995876,217.83419430428128
-26,ngernenz,2024 W11 trade with Gretsch0401,Ladd McConkey,WR,Alvin Kamara,RB,26.901203073937886,188.71809599823283,215.61929907217072
-10,ElatedBroncosFan,2024 W8 trade with obiwanginobiIi,2026 2R Draft Pick,obiwanginobiIi,Amari Cooper,WR,18.722676537786587,178.53953659489017,197.26221313267678
-56,joeburrowmvp,2026 W1 trade with ElatedBroncosFan,Christian McCaffrey,RB,2029 1R Draft Pick,joeburrowmvp,198.11765538194445,-1.165693504076259,196.95196187786826
-36,jzeigboi,2025 W5 trade with Arvs,2028 2R Draft Pick,Arvs,Dillon Gabriel,QB,2.2906616238015967,192.92110860638917,195.21177023019078
-16,obiwanginobiIi,2024 W9 trade with ElatedBroncosFan,Bo Nix,QB,Garrett Wilson,WR,67.87428727532678,106.02921927127194,173.90350654659875
-23,ngernenz,"2024 W11 trade with obiwanginobiIi, akondratieff",2025 2R Draft Pick,akondratieff,Xavier Legette,WR,13.672326651181049,154.27964247485278,167.95196912603382
-18,Arvs,2024 W10 trade with caskinner,Jaylen Warren,RB,2027 1R Draft Pick,Arvs,130.87106602328433,26.370803428777975,157.24186945206233
-50,Arvs,2026 W1 trade with caskinner,Bryce Young,QB,Cameron Ward,QB,90.7711736111111,63.76979353099949,154.54096714211056
-13,ElatedBroncosFan,2024 W8 trade with Arvs,2025 3R Draft Pick,Arvs,Tyler Lockett,WR,20.986274577002273,131.58049684584563,152.56677142284792
-53,Arvs,2026 W1 trade with joeburrowmvp,Jared Goff,QB,Caleb Williams,QB,-8.008184027777787,158.1495303750636,150.14134634728578
-5,jzeigboi,2024 W2 trade with joeburrowmvp,Tee Higgins,WR,DeVonta Smith,WR,132.3342966196896,12.80668725618699,145.1409838758766
-61,ngernenz,2026 W3 trade with TheJandyStock,2027 1R Draft Pick,obiwanginobiIi,2027 2R Draft Pick,Arvs,85.91380208333334,54.4867880318494,140.40059011518272
-68,Arvs,2026 W11 trade with jzeigboi,2028 1R Draft Pick,jzeigboi,Jaylen Warren,RB,7.397847222222222,132.09800707141,139.49585429363222
-35,jzeigboi,2025 W4 trade with ElatedBroncosFan,2026 2R Draft Pick,obiwanginobiIi,2026 3R Draft Pick,jzeigboi,-19.509846762663404,142.7732591526783,123.26341239001488
-47,ngernenz,2025 W11 trade with Arvs,2028 2R Draft Pick,ElatedBroncosFan,Aaron Jones,RB,-6.200916450136313,128.33018304871223,122.12926659857591
-52,ngernenz,2026 W1 trade with jzeigboi,2027 2R Draft Pick,jzeigboi,Cyrus Allen,WR,0,121.08477858763598,121.08477858763598
-43,ElatedBroncosFan,2025 W11 trade with Arvs,2028 1R Draft Pick,Arvs,Garrett Wilson,WR,-44.938498047358536,163.79917278668762,118.86067473932904
-40,ElatedBroncosFan,2025 W8 trade with ngernenz,2028 1R Draft Pick,ngernenz,2028 1R Draft Pick,ElatedBroncosFan,49.376416321514,66.37420072105544,115.75061704256943
-37,Gretsch0401,2025 W5 trade with caskinner,Chris Olave,WR,Chase Brown,RB,58.60071726919929,51.96506199229938,110.56577926149868
+14,joeburrowmvp,2024 W9 trade with ngernenz,Ja'Marr Chase,WR,Alvin Kamara,RB,406.69598857822774,341.6341136456369,748.3301022238645
+24,ElatedBroncosFan,2024 W11 trade with Arvs,Christian McCaffrey,RB,Caleb Williams,QB,598.0192217116014,139.27936364733233,737.2985853589339
+9,ElatedBroncosFan,2024 W8 trade with SFOControl,Drake Maye,QB,Patrick Mahomes,QB,-65.03278535110356,732.3381563145956,667.3053709634922
+63,ElatedBroncosFan,2026 W6 trade with akondratieff,Bhayshul Tuten,RB,Puka Nacua,WR,46.17421527777778,547.9754613020635,594.1496765798413
+12,ElatedBroncosFan,2024 W8 trade with joeburrowmvp,Caleb Williams,QB,Zay Flowers,WR,130.95950444240196,248.60733926138334,379.56684370378525
+49,jzeigboi,2025 W11 trade with Arvs,Zay Flowers,WR,Michael Penix Jr.,QB,136.74445911154666,222.3275710246664,359.072030136213
+19,jzeigboi,2024 W10 trade with caskinner,D'Andre Swift,RB,Cooper Kupp,WR,152.80936698325164,199.00653531822772,351.81590230147935
+34,ElatedBroncosFan,2025 W3 trade with SFOControl,2028 1R Draft Pick,SFOControl,Juwan Johnson,TE,-13.585287455011201,361.1746717034671,347.58938424845593
+17,obiwanginobiIi,2024 W10 trade with jzeigboi,2025 1R Draft Pick,jzeigboi,2025 1R Draft Pick,caskinner,100.73601123366015,206.24529998844204,306.98131122210214
+3,ElatedBroncosFan,2024 W1 trade with joeburrowmvp,Puka Nacua,WR,Justin Herbert,QB,499.6155134642558,-212.99963195536924,286.61588150888684
+20,Arvs,2024 W10 trade with caskinner,Jaxon Smith-Njigba,WR,Jonathan Taylor,RB,105.44236987765443,180.46998323032804,285.91235310798237
+33,joeburrowmvp,2025 W3 trade with ElatedBroncosFan,Jared Goff,QB,Justin Herbert,QB,47.51847104779414,224.22719627365473,271.74566732144893
+38,ElatedBroncosFan,2025 W5 trade with Arvs,Jaxon Smith-Njigba,WR,Zay Flowers,WR,279.0095802696079,-17.267075729137872,261.74250454046995
+8,TheJandyStock,2024 W6 trade with SFOControl,2025 2R Draft Pick,SFOControl,Harrison Butker,K,94.66245104759051,135.0674361697666,229.72988721735712
+7,caskinner,2024 W5 trade with ElatedBroncosFan,2027 1R Draft Pick,ElatedBroncosFan,2027 1R Draft Pick,caskinner,55.21435954432254,162.77539041580616,217.98974996012873
+26,ngernenz,2024 W11 trade with Gretsch0401,Ladd McConkey,WR,Alvin Kamara,RB,26.901203073937886,190.09821571731678,216.99941879125467
+56,joeburrowmvp,2026 W1 trade with ElatedBroncosFan,Christian McCaffrey,RB,2029 1R Draft Pick,joeburrowmvp,198.11765538194445,-0.3513390176196509,197.76631636432484
+10,ElatedBroncosFan,2024 W8 trade with obiwanginobiIi,2026 2R Draft Pick,obiwanginobiIi,Amari Cooper,WR,18.722676537786587,178.63183277811174,197.35450931589835
+36,jzeigboi,2025 W5 trade with Arvs,2028 2R Draft Pick,Arvs,Dillon Gabriel,QB,2.2906616238015967,193.66669750570372,195.95735912950533
+16,obiwanginobiIi,2024 W9 trade with ElatedBroncosFan,Bo Nix,QB,Garrett Wilson,WR,67.87428727532678,106.00857114580093,173.88285842112776
+23,ngernenz,"2024 W11 trade with obiwanginobiIi, akondratieff",2025 2R Draft Pick,akondratieff,Xavier Legette,WR,13.672326651181049,154.34523559965677,168.0175622508378
+18,Arvs,2024 W10 trade with caskinner,Jaylen Warren,RB,2027 1R Draft Pick,Arvs,130.87106602328433,25.771815277578554,156.64288130086285
+50,Arvs,2026 W1 trade with caskinner,Bryce Young,QB,Cameron Ward,QB,90.7711736111111,62.696717306542155,153.46789091765322
+13,ElatedBroncosFan,2024 W8 trade with Arvs,2025 3R Draft Pick,Arvs,Tyler Lockett,WR,20.986274577002273,131.6727930290672,152.6590676060695
+53,Arvs,2026 W1 trade with joeburrowmvp,Jared Goff,QB,Caleb Williams,QB,-8.008184027777787,159.5866868478239,151.57850282004614
+5,jzeigboi,2024 W2 trade with joeburrowmvp,Tee Higgins,WR,DeVonta Smith,WR,132.3342966196896,12.45889527385367,144.79319189354328
+61,ngernenz,2026 W3 trade with TheJandyStock,2027 1R Draft Pick,obiwanginobiIi,2027 2R Draft Pick,Arvs,85.91380208333334,53.58559463277976,139.4993967161131
+68,Arvs,2026 W11 trade with jzeigboi,2028 1R Draft Pick,jzeigboi,Jaylen Warren,RB,7.397847222222222,131.13590297659894,138.53375019882117
+35,jzeigboi,2025 W4 trade with ElatedBroncosFan,2026 2R Draft Pick,obiwanginobiIi,2026 3R Draft Pick,jzeigboi,-19.509846762663404,142.7648895689972,123.25504280633382
+47,ngernenz,2025 W11 trade with Arvs,2028 2R Draft Pick,ElatedBroncosFan,Aaron Jones,RB,-6.200916450136313,129.43947135504078,123.23855490490448
+52,ngernenz,2026 W1 trade with jzeigboi,2027 2R Draft Pick,jzeigboi,Cyrus Allen,WR,0,119.98230215031356,119.98230215031356
+43,ElatedBroncosFan,2025 W11 trade with Arvs,2028 1R Draft Pick,Arvs,Garrett Wilson,WR,-44.938498047358536,164.09492546898258,119.1564274216241
+40,ElatedBroncosFan,2025 W8 trade with ngernenz,2028 1R Draft Pick,ngernenz,2028 1R Draft Pick,ElatedBroncosFan,49.376416321514,64.80911441461518,114.18553073612918
+37,Gretsch0401,2025 W5 trade with caskinner,Chris Olave,WR,Chase Brown,RB,58.60071726919929,52.17535509665984,110.77607236585914
 57,ngernenz,2026 W1 trade with akondratieff,2027 1R Draft Pick,akondratieff,2026 1R Draft Pick,ngernenz,0,109.0326654628297,109.0326654628297
-54,Arvs,2026 W1 trade with jzeigboi,D'Andre Swift,RB,Malik Nabers,WR,159.79138368055558,-52.016962192453114,107.77442148810235
-65,joeburrowmvp,2026 W8 trade with Arvs,2027 1R Draft Pick,ElatedBroncosFan,Tyler Warren,TE,-6.611875000000001,114.04982875603535,107.43795375603536
-44,ngernenz,2025 W11 trade with ElatedBroncosFan,2027 1R Draft Pick,joeburrowmvp,Kyren Williams,RB,-61.66620929123111,162.070730213759,100.40452092252785
-21,Arvs,2024 W11 trade with ElatedBroncosFan,Braelon Allen,RB,2026 2R Draft Pick,Arvs,-55.91645799203496,145.58381287261753,89.6673548805826
-60,ElatedBroncosFan,2026 W2 trade with ngernenz,Trevor Lawrence,QB,Justin Herbert,QB,88.9362890625,-1.1361766669541637,87.80011239554585
-69,Arvs,2026 W11 trade with caskinner,Jonathan Taylor,RB,D'Andre Swift,RB,6.594672743055554,76.34130411608415,82.9359768591397
+65,joeburrowmvp,2026 W8 trade with Arvs,2027 1R Draft Pick,ElatedBroncosFan,Tyler Warren,TE,-6.611875000000001,112.16334034185186,105.55146534185192
+44,ngernenz,2025 W11 trade with ElatedBroncosFan,2027 1R Draft Pick,joeburrowmvp,Kyren Williams,RB,-61.66620929123111,163.50910303315894,101.8428937419278
+21,Arvs,2024 W11 trade with ElatedBroncosFan,Braelon Allen,RB,2026 2R Draft Pick,Arvs,-55.91645799203496,146.79121314546518,90.87475515343021
+60,ElatedBroncosFan,2026 W2 trade with ngernenz,Trevor Lawrence,QB,Justin Herbert,QB,88.9362890625,-1.0954255985123638,87.84086346398766
+54,Arvs,2026 W1 trade with jzeigboi,D'Andre Swift,RB,Malik Nabers,WR,159.79138368055558,-80.56112478504267,79.23025889551292
+69,Arvs,2026 W11 trade with caskinner,Jonathan Taylor,RB,D'Andre Swift,RB,6.594672743055554,72.54156964225949,79.13624238531504
 2,caskinner,"2024 W1 trade with obiwanginobiIi, joeburrowmvp",2025 1R Draft Pick,joeburrowmvp,2025 1R Draft Pick,caskinner,0,78.11082061390115,78.11082061390115
-39,SFOControl,2025 W7 trade with obiwanginobiIi,roster spot,NA,Marshawn Lynch,RB,4.617030087853879,69.29578865714612,73.912818745
+39,SFOControl,2025 W7 trade with obiwanginobiIi,roster spot,NA,Marshawn Lynch,RB,4.617030087853879,69.83334170444354,74.45037179229742
 15,obiwanginobiIi,2024 W9 trade with TheJandyStock,2027 1R Draft Pick,TheJandyStock,2027 1R Draft Pick,obiwanginobiIi,0,72.06716782542262,72.06716782542262
-66,ElatedBroncosFan,2026 W9 trade with jzeigboi,Tony Pollard,RB,Kyle Pitts,TE,29.004797743055562,39.43143163618848,68.43622937924404
+62,jzeigboi,2026 W4 trade with ElatedBroncosFan,Ashton Jeanty,RB,Josh Allen,QB,-20.168163194444418,90.44975081642292,70.28158762197825
 32,joeburrowmvp,2025 W1 trade with ngernenz,2025 1R Draft Pick,ngernenz,2025 1R Draft Pick,ElatedBroncosFan,0,67.66483509138268,67.66483509138268
-67,jzeigboi,2026 W11 trade with Arvs,Jared Goff,QB,Jalen Hurts,QB,15.210613715277775,47.35492983373652,62.56554354901431
-6,jzeigboi,"2024 W5 trade with obiwanginobiIi, SFOControl",Rome Odunze,WR,2025 2R Draft Pick,jzeigboi,79.0980618056127,-17.157770233154125,61.94029157245855
-62,jzeigboi,2026 W4 trade with ElatedBroncosFan,Ashton Jeanty,RB,Josh Allen,QB,-20.168163194444418,78.89733641948305,58.72917322503861
-4,caskinner,2024 W1 trade with ElatedBroncosFan,2024 Initial Draft Pick 60,ElatedBroncosFan,2024 Initial Draft Pick 56,caskinner,0,57.547095694575574,57.547095694575574
-58,joeburrowmvp,2026 W1 trade with ElatedBroncosFan,Bijan Robinson,RB,Ashton Jeanty,RB,41.6382300347222,14.145065610175628,55.78329564489794
-30,joeburrowmvp,2025 W1 trade with akondratieff,Kyle Pitts,TE,Spencer Rattler,QB,-1.2025973120644253,52.4716680508215,51.26907073875705
-64,jzeigboi,2026 W7 trade with ngernenz,Kirk Cousins,QB,2028 2R Draft Pick,Arvs,51.36681857638889,-3.7126648698757094,47.65415370651317
+67,jzeigboi,2026 W11 trade with Arvs,Jared Goff,QB,Jalen Hurts,QB,15.210613715277775,48.42240805138715,63.63302176666494
+6,jzeigboi,"2024 W5 trade with obiwanginobiIi, SFOControl",Rome Odunze,WR,2025 2R Draft Pick,jzeigboi,79.0980618056127,-17.17381479429626,61.92424701131642
+66,ElatedBroncosFan,2026 W9 trade with jzeigboi,Tony Pollard,RB,Kyle Pitts,TE,29.004797743055562,29.680574994758942,58.685372737814504
+4,caskinner,2024 W1 trade with ElatedBroncosFan,2024 Initial Draft Pick 60,ElatedBroncosFan,2024 Initial Draft Pick 56,caskinner,0,56.622186470610956,56.622186470610956
+30,joeburrowmvp,2025 W1 trade with akondratieff,Kyle Pitts,TE,Spencer Rattler,QB,-1.2025973120644253,51.573505782770326,50.370908470705885
+64,jzeigboi,2026 W7 trade with ngernenz,Kirk Cousins,QB,2028 2R Draft Pick,Arvs,51.36681857638889,-3.7761095522855896,47.59070902410329
 2,joeburrowmvp,"2024 W1 trade with obiwanginobiIi, caskinner",2025 1R Draft Pick,obiwanginobiIi,2025 1R Draft Pick,joeburrowmvp,0,47.013897933533315,47.013897933533315
-46,jzeigboi,2025 W11 trade with obiwanginobiIi,Jalen Hurts,QB,2026 1R Draft Pick,jzeigboi,96.41515217731464,-53.475410175294044,42.939742002020566
+46,jzeigboi,2025 W11 trade with obiwanginobiIi,Jalen Hurts,QB,2026 1R Draft Pick,jzeigboi,96.41515217731464,-53.161403702792434,43.2537484745222
 11,caskinner,2024 W8 trade with obiwanginobiIi,Minnesota Vikings,DST,Denver Broncos,DST,42.04587418300652,0,42.04587418300652
-28,ngernenz,2025 W1 trade with TheJandyStock,Aaron Jones,RB,Stefon Diggs,WR,19.832690410539204,21.062522383580884,40.89521279412009
-45,ngernenz,2025 W11 trade with ElatedBroncosFan,Gunnar Helm,TE,Geno Smith,QB,-26.443436274509803,65.95981460855812,39.516378334048326
-29,akondratieff,2025 W1 trade with ElatedBroncosFan,James Conner,RB,Chigoziem Okonkwo,TE,20.480370212445383,16.541685007929686,37.022055220375066
-25,akondratieff,2024 W11 trade with Arvs,Jauan Jennings,WR,Najee Harris,RB,27.52069607843137,4.420002157160465,31.940698235591835
-59,ElatedBroncosFan,2026 W1 trade with ngernenz,roster spot,NA,Kendre Miller,RB,3.2608680555555543,25.963016355363642,29.223884410919197
-1,TheJandyStock,2024 W1 trade with jzeigboi,Carson Steele,RB,Devin Singletary,RB,46.05093096405229,-18.45039627672753,27.60053468732476
-6,obiwanginobiIi,"2024 W5 trade with jzeigboi, SFOControl",2025 1R Draft Pick,SFOControl,Rome Odunze,WR,-52.23466496765425,78.76905366954267,26.534388701888446
-41,Arvs,2025 W9 trade with joeburrowmvp,2026 3R Draft Pick,joeburrowmvp,Brandon Aiyuk,WR,-50.540406862745094,73.53926110740068,22.998854244655575
-42,jzeigboi,2025 W11 trade with Arvs,Khalil Shakir,WR,Xavier Worthy,WR,27.368807751225493,-11.227731209836762,16.141076541388735
-48,ngernenz,2025 W11 trade with caskinner,2026 2R Draft Pick,caskinner,2026 3R Draft Pick,ngernenz,-17.218529411764706,32.25101665811529,15.032487246350584
-27,obiwanginobiIi,2025 W1 trade with TheJandyStock,2028 2R Draft Pick,TheJandyStock,2028 2R Draft Pick,obiwanginobiIi,0,10.630643767434634,10.630643767434634
+58,joeburrowmvp,2026 W1 trade with ElatedBroncosFan,Bijan Robinson,RB,Ashton Jeanty,RB,41.6382300347222,0.3629023513813934,42.00113238610359
+28,ngernenz,2025 W1 trade with TheJandyStock,Aaron Jones,RB,Stefon Diggs,WR,19.832690410539204,20.51787661912629,40.35056702966549
+45,ngernenz,2025 W11 trade with ElatedBroncosFan,Gunnar Helm,TE,Geno Smith,QB,-26.443436274509803,65.43740006463004,38.99396379012023
+29,akondratieff,2025 W1 trade with ElatedBroncosFan,James Conner,RB,Chigoziem Okonkwo,TE,20.480370212445383,16.936988225334012,37.4173584377794
+25,akondratieff,2024 W11 trade with Arvs,Jauan Jennings,WR,Najee Harris,RB,27.52069607843137,4.426782764906786,31.947478843338157
+59,ElatedBroncosFan,2026 W1 trade with ngernenz,roster spot,NA,Kendre Miller,RB,3.2608680555555543,25.902611307645905,29.16347936320146
+1,TheJandyStock,2024 W1 trade with jzeigboi,Carson Steele,RB,Devin Singletary,RB,46.05093096405229,-18.443720541246876,27.607210422805416
+6,obiwanginobiIi,"2024 W5 trade with jzeigboi, SFOControl",2025 1R Draft Pick,SFOControl,Rome Odunze,WR,-52.23466496765425,78.9562707878617,26.72160582020747
+41,Arvs,2025 W9 trade with joeburrowmvp,2026 3R Draft Pick,joeburrowmvp,Brandon Aiyuk,WR,-50.540406862745094,73.23597826973035,22.69557140698526
+42,jzeigboi,2025 W11 trade with Arvs,Khalil Shakir,WR,Xavier Worthy,WR,27.368807751225493,-9.919583292288479,17.44922445893701
+48,ngernenz,2025 W11 trade with caskinner,2026 2R Draft Pick,caskinner,2026 3R Draft Pick,ngernenz,-17.218529411764706,32.2337468867121,15.015217474947391
+27,obiwanginobiIi,2025 W1 trade with TheJandyStock,2028 2R Draft Pick,TheJandyStock,2028 2R Draft Pick,obiwanginobiIi,0,10.886218968394047,10.886218968394047
 22,Arvs,2024 W11 trade with obiwanginobiIi,Ray-Ray McCloud,WR,Tyler Lockett,WR,5.906565359477124,0,5.906565359477124
 31,obiwanginobiIi,2025 W1 trade with caskinner,2025 2R Draft Pick,ElatedBroncosFan,2025 2R Draft Pick,obiwanginobiIi,0,2.7050318319022324,2.7050318319022324
-55,caskinner,"2026 W1 trade with obiwanginobiIi, jzeigboi, joeburrowmvp",2029 3R Draft Pick,joeburrowmvp,2029 3R Draft Pick,caskinner,0,1.4325951698446246,1.4325951698446246
-55,obiwanginobiIi,"2026 W1 trade with jzeigboi, joeburrowmvp, caskinner",2029 3R Draft Pick,jzeigboi,2029 3R Draft Pick,obiwanginobiIi,0,-0.4373395342085402,-0.4373395342085402
-55,joeburrowmvp,"2026 W1 trade with obiwanginobiIi, jzeigboi, caskinner",2029 3R Draft Pick,obiwanginobiIi,2029 3R Draft Pick,joeburrowmvp,0,-0.4759531360781395,-0.4759531360781395
-55,jzeigboi,"2026 W1 trade with obiwanginobiIi, joeburrowmvp, caskinner",2029 3R Draft Pick,caskinner,2029 3R Draft Pick,jzeigboi,0,-0.5193024995579449,-0.5193024995579449
+55,caskinner,"2026 W1 trade with obiwanginobiIi, jzeigboi, joeburrowmvp",2029 3R Draft Pick,joeburrowmvp,2029 3R Draft Pick,caskinner,0,1.434108696128476,1.434108696128476
+55,jzeigboi,"2026 W1 trade with obiwanginobiIi, joeburrowmvp, caskinner",2029 3R Draft Pick,caskinner,2029 3R Draft Pick,jzeigboi,0,-0.4269900674941809,-0.4269900674941809
+55,joeburrowmvp,"2026 W1 trade with obiwanginobiIi, jzeigboi, caskinner",2029 3R Draft Pick,obiwanginobiIi,2029 3R Draft Pick,joeburrowmvp,0,-0.49421248739260903,-0.49421248739260903
+55,obiwanginobiIi,"2026 W1 trade with jzeigboi, joeburrowmvp, caskinner",2029 3R Draft Pick,jzeigboi,2029 3R Draft Pick,obiwanginobiIi,0,-0.512906141241686,-0.512906141241686
 31,caskinner,2025 W1 trade with obiwanginobiIi,2025 2R Draft Pick,obiwanginobiIi,2025 2R Draft Pick,ElatedBroncosFan,0,-2.705031831902218,-2.705031831902218
 22,obiwanginobiIi,2024 W11 trade with Arvs,Tyler Lockett,WR,Ray-Ray McCloud,WR,-5.906565359477124,0,-5.906565359477124
-27,TheJandyStock,2025 W1 trade with obiwanginobiIi,2028 2R Draft Pick,obiwanginobiIi,2028 2R Draft Pick,TheJandyStock,0,-10.630643767434634,-10.630643767434634
-48,caskinner,2025 W11 trade with ngernenz,2026 3R Draft Pick,ngernenz,2026 2R Draft Pick,caskinner,17.218529411764706,-32.25101665811529,-15.032487246350584
-42,Arvs,2025 W11 trade with jzeigboi,Xavier Worthy,WR,Khalil Shakir,WR,-27.368807751225493,11.227731209836762,-16.141076541388735
-41,joeburrowmvp,2025 W9 trade with Arvs,Brandon Aiyuk,WR,2026 3R Draft Pick,joeburrowmvp,50.540406862745094,-73.53926110740068,-22.998854244655575
-1,jzeigboi,2024 W1 trade with TheJandyStock,Devin Singletary,RB,Carson Steele,RB,-46.05093096405229,18.45039627672753,-27.60053468732476
-59,ngernenz,2026 W1 trade with ElatedBroncosFan,Kendre Miller,RB,roster spot,NA,-3.2608680555555543,-25.963016355363642,-29.223884410919197
-25,Arvs,2024 W11 trade with akondratieff,Najee Harris,RB,Jauan Jennings,WR,-27.52069607843137,-4.420002157160465,-31.940698235591835
-29,ElatedBroncosFan,2025 W1 trade with akondratieff,Chigoziem Okonkwo,TE,James Conner,RB,-20.480370212445383,-16.541685007929686,-37.022055220375066
-45,ElatedBroncosFan,2025 W11 trade with ngernenz,Geno Smith,QB,Gunnar Helm,TE,26.443436274509803,-65.95981460855812,-39.516378334048326
-28,TheJandyStock,2025 W1 trade with ngernenz,Stefon Diggs,WR,Aaron Jones,RB,-19.832690410539204,-21.062522383580884,-40.89521279412009
+27,TheJandyStock,2025 W1 trade with obiwanginobiIi,2028 2R Draft Pick,obiwanginobiIi,2028 2R Draft Pick,TheJandyStock,0,-10.886218968394047,-10.886218968394047
+48,caskinner,2025 W11 trade with ngernenz,2026 3R Draft Pick,ngernenz,2026 2R Draft Pick,caskinner,17.218529411764706,-32.2337468867121,-15.015217474947391
+42,Arvs,2025 W11 trade with jzeigboi,Xavier Worthy,WR,Khalil Shakir,WR,-27.368807751225493,9.919583292288479,-17.44922445893701
+41,joeburrowmvp,2025 W9 trade with Arvs,Brandon Aiyuk,WR,2026 3R Draft Pick,joeburrowmvp,50.540406862745094,-73.23597826973035,-22.69557140698526
+1,jzeigboi,2024 W1 trade with TheJandyStock,Devin Singletary,RB,Carson Steele,RB,-46.05093096405229,18.443720541246876,-27.607210422805416
+59,ngernenz,2026 W1 trade with ElatedBroncosFan,Kendre Miller,RB,roster spot,NA,-3.2608680555555543,-25.902611307645905,-29.16347936320146
+25,Arvs,2024 W11 trade with akondratieff,Najee Harris,RB,Jauan Jennings,WR,-27.52069607843137,-4.426782764906786,-31.947478843338157
+29,ElatedBroncosFan,2025 W1 trade with akondratieff,Chigoziem Okonkwo,TE,James Conner,RB,-20.480370212445383,-16.936988225334012,-37.4173584377794
+45,ElatedBroncosFan,2025 W11 trade with ngernenz,Geno Smith,QB,Gunnar Helm,TE,26.443436274509803,-65.43740006463004,-38.99396379012023
+28,TheJandyStock,2025 W1 trade with ngernenz,Stefon Diggs,WR,Aaron Jones,RB,-19.832690410539204,-20.51787661912629,-40.35056702966549
+58,ElatedBroncosFan,2026 W1 trade with joeburrowmvp,Ashton Jeanty,RB,Bijan Robinson,RB,-41.6382300347222,-0.3629023513814076,-42.00113238610355
 11,obiwanginobiIi,2024 W8 trade with caskinner,Denver Broncos,DST,Minnesota Vikings,DST,-42.04587418300652,0,-42.04587418300652
-46,obiwanginobiIi,2025 W11 trade with jzeigboi,2026 1R Draft Pick,jzeigboi,Jalen Hurts,QB,-96.41515217731465,53.47541017529407,-42.93974200202055
-23,akondratieff,"2024 W11 trade with obiwanginobiIi, ngernenz",2025 3R Draft Pick,obiwanginobiIi,2025 2R Draft Pick,akondratieff,3.60593628281816,-47.797073802000426,-44.19113751918228
-64,ngernenz,2026 W7 trade with jzeigboi,2028 2R Draft Pick,Arvs,Kirk Cousins,QB,-51.36681857638889,3.7126648698757094,-47.65415370651317
-30,akondratieff,2025 W1 trade with joeburrowmvp,Spencer Rattler,QB,Kyle Pitts,TE,1.2025973120644253,-52.4716680508215,-51.26907073875705
-58,ElatedBroncosFan,2026 W1 trade with joeburrowmvp,Ashton Jeanty,RB,Bijan Robinson,RB,-41.6382300347222,-14.145065610175642,-55.7832956448979
-4,ElatedBroncosFan,2024 W1 trade with caskinner,2024 Initial Draft Pick 56,caskinner,2024 Initial Draft Pick 60,ElatedBroncosFan,0,-57.547095694575546,-57.547095694575546
-62,ElatedBroncosFan,2026 W4 trade with jzeigboi,Josh Allen,QB,Ashton Jeanty,RB,20.168163194444418,-78.897336419483,-58.729173225038494
-67,Arvs,2026 W11 trade with jzeigboi,Jalen Hurts,QB,Jared Goff,QB,-15.210613715277775,-47.35492983373652,-62.56554354901431
+46,obiwanginobiIi,2025 W11 trade with jzeigboi,2026 1R Draft Pick,jzeigboi,Jalen Hurts,QB,-96.41515217731465,53.161403702792434,-43.25374847452218
+23,akondratieff,"2024 W11 trade with obiwanginobiIi, ngernenz",2025 3R Draft Pick,obiwanginobiIi,2025 2R Draft Pick,akondratieff,3.60593628281816,-48.65282458920115,-45.04688830638299
+64,ngernenz,2026 W7 trade with jzeigboi,2028 2R Draft Pick,Arvs,Kirk Cousins,QB,-51.36681857638889,3.7761095522855896,-47.59070902410329
+30,akondratieff,2025 W1 trade with joeburrowmvp,Spencer Rattler,QB,Kyle Pitts,TE,1.2025973120644253,-51.573505782770326,-50.370908470705885
+4,ElatedBroncosFan,2024 W1 trade with caskinner,2024 Initial Draft Pick 56,caskinner,2024 Initial Draft Pick 60,ElatedBroncosFan,0,-56.62218647061097,-56.62218647061097
+66,jzeigboi,2026 W9 trade with ElatedBroncosFan,Kyle Pitts,TE,Tony Pollard,RB,-29.004797743055562,-29.680574994758942,-58.685372737814504
+67,Arvs,2026 W11 trade with jzeigboi,Jalen Hurts,QB,Jared Goff,QB,-15.210613715277775,-48.42240805138715,-63.63302176666494
 32,ngernenz,2025 W1 trade with joeburrowmvp,2025 1R Draft Pick,ElatedBroncosFan,2025 1R Draft Pick,ngernenz,0,-67.66483509138266,-67.66483509138266
-66,jzeigboi,2026 W9 trade with ElatedBroncosFan,Kyle Pitts,TE,Tony Pollard,RB,-29.004797743055562,-39.43143163618848,-68.43622937924404
+62,ElatedBroncosFan,2026 W4 trade with jzeigboi,Josh Allen,QB,Ashton Jeanty,RB,20.168163194444418,-90.44975081642286,-70.28158762197836
 15,TheJandyStock,2024 W9 trade with obiwanginobiIi,2027 1R Draft Pick,obiwanginobiIi,2027 1R Draft Pick,TheJandyStock,0,-72.06716782542262,-72.06716782542262
-39,obiwanginobiIi,2025 W7 trade with SFOControl,Marshawn Lynch,RB,roster spot,NA,-4.617030087853879,-69.29578865714612,-73.912818745
-69,caskinner,2026 W11 trade with Arvs,D'Andre Swift,RB,Jonathan Taylor,RB,-6.594672743055554,-76.3413041160841,-82.93597685913969
-60,ngernenz,2026 W2 trade with ElatedBroncosFan,Justin Herbert,QB,Trevor Lawrence,QB,-88.9362890625,1.1361766669541637,-87.80011239554585
-6,SFOControl,"2024 W5 trade with obiwanginobiIi, jzeigboi",2025 2R Draft Pick,jzeigboi,2025 1R Draft Pick,SFOControl,-26.863396837958447,-61.61128343638856,-88.47468027434698
-21,ElatedBroncosFan,2024 W11 trade with Arvs,2026 2R Draft Pick,Arvs,Braelon Allen,RB,55.916457992034964,-145.5838128726175,-89.66735488058256
-44,ElatedBroncosFan,2025 W11 trade with ngernenz,Kyren Williams,RB,2027 1R Draft Pick,joeburrowmvp,61.66620929123111,-162.070730213759,-100.40452092252785
-65,Arvs,2026 W8 trade with joeburrowmvp,Tyler Warren,TE,2027 1R Draft Pick,ElatedBroncosFan,6.611875000000001,-114.04982875603535,-107.43795375603536
-54,jzeigboi,2026 W1 trade with Arvs,Malik Nabers,WR,D'Andre Swift,RB,-159.79138368055555,52.01696219245314,-107.77442148810238
+39,obiwanginobiIi,2025 W7 trade with SFOControl,Marshawn Lynch,RB,roster spot,NA,-4.617030087853879,-69.83334170444354,-74.45037179229742
+69,caskinner,2026 W11 trade with Arvs,D'Andre Swift,RB,Jonathan Taylor,RB,-6.594672743055554,-72.54156964225947,-79.13624238531506
+54,jzeigboi,2026 W1 trade with Arvs,Malik Nabers,WR,D'Andre Swift,RB,-159.79138368055555,80.56112478504258,-79.23025889551295
+60,ngernenz,2026 W2 trade with ElatedBroncosFan,Justin Herbert,QB,Trevor Lawrence,QB,-88.9362890625,1.0954255985123638,-87.84086346398766
+6,SFOControl,"2024 W5 trade with obiwanginobiIi, jzeigboi",2025 2R Draft Pick,jzeigboi,2025 1R Draft Pick,SFOControl,-26.863396837958447,-61.78245599356545,-88.64585283152387
+21,ElatedBroncosFan,2024 W11 trade with Arvs,2026 2R Draft Pick,Arvs,Braelon Allen,RB,55.916457992034964,-146.79121314546518,-90.87475515343021
+44,ElatedBroncosFan,2025 W11 trade with ngernenz,Kyren Williams,RB,2027 1R Draft Pick,joeburrowmvp,61.66620929123111,-163.50910303315894,-101.8428937419278
+65,Arvs,2026 W8 trade with joeburrowmvp,Tyler Warren,TE,2027 1R Draft Pick,ElatedBroncosFan,6.611875000000001,-112.16334034185186,-105.55146534185192
 57,akondratieff,2026 W1 trade with ngernenz,2026 1R Draft Pick,ngernenz,2027 1R Draft Pick,akondratieff,0,-109.0326654628297,-109.0326654628297
-37,caskinner,2025 W5 trade with Gretsch0401,Chase Brown,RB,Chris Olave,WR,-58.60071726919929,-51.96506199229938,-110.56577926149868
-40,ngernenz,2025 W8 trade with ElatedBroncosFan,2028 1R Draft Pick,ElatedBroncosFan,2028 1R Draft Pick,ngernenz,-49.376416321514,-66.37420072105544,-115.75061704256943
-43,Arvs,2025 W11 trade with ElatedBroncosFan,Garrett Wilson,WR,2028 1R Draft Pick,Arvs,44.938498047358536,-163.79917278668762,-118.86067473932904
-52,jzeigboi,2026 W1 trade with ngernenz,Cyrus Allen,WR,2027 2R Draft Pick,jzeigboi,0,-121.08477858763598,-121.08477858763598
-47,Arvs,2025 W11 trade with ngernenz,Aaron Jones,RB,2028 2R Draft Pick,ElatedBroncosFan,6.200916450136313,-128.33018304871223,-122.12926659857591
-35,ElatedBroncosFan,2025 W4 trade with jzeigboi,2026 3R Draft Pick,jzeigboi,2026 2R Draft Pick,obiwanginobiIi,19.509846762663404,-142.7732591526783,-123.26341239001488
-23,obiwanginobiIi,"2024 W11 trade with ngernenz, akondratieff",Xavier Legette,WR,2025 3R Draft Pick,obiwanginobiIi,-17.278262933999212,-106.48256867285234,-123.76083160685155
+37,caskinner,2025 W5 trade with Gretsch0401,Chase Brown,RB,Chris Olave,WR,-58.60071726919929,-52.17535509665984,-110.77607236585914
+40,ngernenz,2025 W8 trade with ElatedBroncosFan,2028 1R Draft Pick,ElatedBroncosFan,2028 1R Draft Pick,ngernenz,-49.376416321514,-64.80911441461518,-114.18553073612918
+43,Arvs,2025 W11 trade with ElatedBroncosFan,Garrett Wilson,WR,2028 1R Draft Pick,Arvs,44.938498047358536,-164.0949254689826,-119.1564274216241
+52,jzeigboi,2026 W1 trade with ngernenz,Cyrus Allen,WR,2027 2R Draft Pick,jzeigboi,0,-119.98230215031356,-119.98230215031356
+23,obiwanginobiIi,"2024 W11 trade with ngernenz, akondratieff",Xavier Legette,WR,2025 3R Draft Pick,obiwanginobiIi,-17.278262933999212,-105.69241101045561,-122.97067394445484
+47,Arvs,2025 W11 trade with ngernenz,Aaron Jones,RB,2028 2R Draft Pick,ElatedBroncosFan,6.200916450136313,-129.43947135504078,-123.23855490490448
+35,ElatedBroncosFan,2025 W4 trade with jzeigboi,2026 3R Draft Pick,jzeigboi,2026 2R Draft Pick,obiwanginobiIi,19.509846762663404,-142.7648895689972,-123.2550428063338
 2,obiwanginobiIi,"2024 W1 trade with joeburrowmvp, caskinner",2025 1R Draft Pick,caskinner,2025 1R Draft Pick,obiwanginobiIi,0,-125.12471854743447,-125.12471854743447
-68,jzeigboi,2026 W11 trade with Arvs,Jaylen Warren,RB,2028 1R Draft Pick,jzeigboi,-7.397847222222222,-132.09800707141,-139.49585429363222
-61,TheJandyStock,2026 W3 trade with ngernenz,2027 2R Draft Pick,Arvs,2027 1R Draft Pick,obiwanginobiIi,-85.91380208333334,-54.48678803184943,-140.40059011518275
-5,joeburrowmvp,2024 W2 trade with jzeigboi,DeVonta Smith,WR,Tee Higgins,WR,-132.3342966196896,-12.80668725618699,-145.1409838758766
-53,joeburrowmvp,2026 W1 trade with Arvs,Caleb Williams,QB,Jared Goff,QB,8.008184027777787,-158.1495303750636,-150.14134634728578
-13,Arvs,2024 W8 trade with ElatedBroncosFan,Tyler Lockett,WR,2025 3R Draft Pick,Arvs,-20.986274577002273,-131.58049684584563,-152.56677142284792
-50,caskinner,2026 W1 trade with Arvs,Cameron Ward,QB,Bryce Young,QB,-90.7711736111111,-63.76979353099949,-154.54096714211056
-18,caskinner,2024 W10 trade with Arvs,2027 1R Draft Pick,Arvs,Jaylen Warren,RB,-130.87106602328433,-26.370803428777975,-157.2418694520623
-16,ElatedBroncosFan,2024 W9 trade with obiwanginobiIi,Garrett Wilson,WR,Bo Nix,QB,-67.87428727532678,-106.02921927127194,-173.90350654659875
-36,Arvs,2025 W5 trade with jzeigboi,Dillon Gabriel,QB,2028 2R Draft Pick,Arvs,-2.2906616238015967,-192.92110860638917,-195.21177023019078
-56,ElatedBroncosFan,2026 W1 trade with joeburrowmvp,2029 1R Draft Pick,joeburrowmvp,Christian McCaffrey,RB,-198.11765538194445,1.1656935040762875,-196.9519618778682
-10,obiwanginobiIi,2024 W8 trade with ElatedBroncosFan,Amari Cooper,WR,2026 2R Draft Pick,obiwanginobiIi,-18.722676537786587,-178.53953659489017,-197.26221313267678
-26,Gretsch0401,2024 W11 trade with ngernenz,Alvin Kamara,RB,Ladd McConkey,WR,-26.901203073937886,-188.71809599823283,-215.61929907217072
-7,ElatedBroncosFan,2024 W5 trade with caskinner,2027 1R Draft Pick,caskinner,2027 1R Draft Pick,ElatedBroncosFan,-55.21435954432254,-162.61983475995874,-217.83419430428128
-8,SFOControl,2024 W6 trade with TheJandyStock,Harrison Butker,K,2025 2R Draft Pick,SFOControl,-94.66245104759051,-134.975139986545,-229.63759103413554
-38,Arvs,2025 W5 trade with ElatedBroncosFan,Zay Flowers,WR,Jaxon Smith-Njigba,WR,-279.0095802696079,16.471441551548665,-262.5381387180592
-33,ElatedBroncosFan,2025 W3 trade with joeburrowmvp,Justin Herbert,QB,Jared Goff,QB,-47.51847104779414,-225.69519786180064,-273.21366890959484
-20,caskinner,2024 W10 trade with Arvs,Jonathan Taylor,RB,Jaxon Smith-Njigba,WR,-105.44236987765443,-175.29111345289166,-280.73348333054605
-3,joeburrowmvp,2024 W1 trade with ElatedBroncosFan,Justin Herbert,QB,Puka Nacua,WR,-499.6155134642559,211.38193816406144,-288.23357530019445
-17,jzeigboi,2024 W10 trade with obiwanginobiIi,2025 1R Draft Pick,caskinner,2025 1R Draft Pick,jzeigboi,-100.73601123366015,-206.22777216154884,-306.963783395209
-34,SFOControl,2025 W3 trade with ElatedBroncosFan,Juwan Johnson,TE,2028 1R Draft Pick,SFOControl,13.585287455011201,-360.0083467984779,-346.4230593434666
-19,caskinner,2024 W10 trade with jzeigboi,Cooper Kupp,WR,D'Andre Swift,RB,-152.80936698325164,-199.07853200619493,-351.88789898944657
-49,Arvs,2025 W11 trade with jzeigboi,Michael Penix Jr.,QB,Zay Flowers,WR,-136.74445911154666,-221.489656485961,-358.2341155975077
-12,joeburrowmvp,2024 W8 trade with ElatedBroncosFan,Zay Flowers,WR,Caleb Williams,QB,-130.95950444240194,-249.5237210610301,-380.4832255034321
-63,akondratieff,2026 W6 trade with ElatedBroncosFan,Puka Nacua,WR,Bhayshul Tuten,RB,-46.17421527777778,-549.6659666452955,-595.8401819230731
-9,SFOControl,2024 W8 trade with ElatedBroncosFan,Patrick Mahomes,QB,Drake Maye,QB,65.03278535110353,-731.0101140434659,-665.9773286923624
-24,Arvs,2024 W11 trade with ElatedBroncosFan,Caleb Williams,QB,Christian McCaffrey,RB,-598.0192217116014,-137.92987868675561,-735.9491003983571
-14,ngernenz,2024 W9 trade with joeburrowmvp,Alvin Kamara,RB,Ja'Marr Chase,WR,-406.69598857822774,-341.04099026966105,-747.7369788478887
+68,jzeigboi,2026 W11 trade with Arvs,Jaylen Warren,RB,2028 1R Draft Pick,jzeigboi,-7.397847222222222,-131.13590297659894,-138.53375019882117
+61,TheJandyStock,2026 W3 trade with ngernenz,2027 2R Draft Pick,Arvs,2027 1R Draft Pick,obiwanginobiIi,-85.91380208333334,-53.58559463277973,-139.4993967161131
+5,joeburrowmvp,2024 W2 trade with jzeigboi,DeVonta Smith,WR,Tee Higgins,WR,-132.3342966196896,-12.45889527385367,-144.79319189354325
+53,joeburrowmvp,2026 W1 trade with Arvs,Caleb Williams,QB,Jared Goff,QB,8.008184027777787,-159.58668684782384,-151.57850282004614
+13,Arvs,2024 W8 trade with ElatedBroncosFan,Tyler Lockett,WR,2025 3R Draft Pick,Arvs,-20.986274577002273,-131.6727930290672,-152.6590676060695
+50,caskinner,2026 W1 trade with Arvs,Cameron Ward,QB,Bryce Young,QB,-90.7711736111111,-62.696717306542155,-153.46789091765322
+18,caskinner,2024 W10 trade with Arvs,2027 1R Draft Pick,Arvs,Jaylen Warren,RB,-130.87106602328433,-25.771815277578554,-156.64288130086285
+16,ElatedBroncosFan,2024 W9 trade with obiwanginobiIi,Garrett Wilson,WR,Bo Nix,QB,-67.87428727532678,-106.00857114580093,-173.88285842112776
+36,Arvs,2025 W5 trade with jzeigboi,Dillon Gabriel,QB,2028 2R Draft Pick,Arvs,-2.2906616238015967,-193.66669750570372,-195.95735912950533
+10,obiwanginobiIi,2024 W8 trade with ElatedBroncosFan,Amari Cooper,WR,2026 2R Draft Pick,obiwanginobiIi,-18.722676537786587,-178.63183277811174,-197.35450931589835
+56,ElatedBroncosFan,2026 W1 trade with joeburrowmvp,2029 1R Draft Pick,joeburrowmvp,Christian McCaffrey,RB,-198.11765538194445,0.35133901761967934,-197.76631636432484
+26,Gretsch0401,2024 W11 trade with ngernenz,Alvin Kamara,RB,Ladd McConkey,WR,-26.901203073937886,-190.09821571731678,-216.99941879125467
+7,ElatedBroncosFan,2024 W5 trade with caskinner,2027 1R Draft Pick,caskinner,2027 1R Draft Pick,ElatedBroncosFan,-55.21435954432254,-162.77539041580616,-217.9897499601287
+8,SFOControl,2024 W6 trade with TheJandyStock,Harrison Butker,K,2025 2R Draft Pick,SFOControl,-94.66245104759051,-135.0674361697666,-229.72988721735712
+38,Arvs,2025 W5 trade with ElatedBroncosFan,Zay Flowers,WR,Jaxon Smith-Njigba,WR,-279.0095802696079,17.267075729137872,-261.74250454046995
+33,ElatedBroncosFan,2025 W3 trade with joeburrowmvp,Justin Herbert,QB,Jared Goff,QB,-47.51847104779414,-224.2271962736547,-271.7456673214489
+20,caskinner,2024 W10 trade with Arvs,Jonathan Taylor,RB,Jaxon Smith-Njigba,WR,-105.44236987765443,-180.469983230328,-285.91235310798237
+3,joeburrowmvp,2024 W1 trade with ElatedBroncosFan,Justin Herbert,QB,Puka Nacua,WR,-499.6155134642559,212.99963195536924,-286.6158815088868
+17,jzeigboi,2024 W10 trade with obiwanginobiIi,2025 1R Draft Pick,caskinner,2025 1R Draft Pick,jzeigboi,-100.73601123366015,-206.24529998844207,-306.9813112221022
+34,SFOControl,2025 W3 trade with ElatedBroncosFan,Juwan Johnson,TE,2028 1R Draft Pick,SFOControl,13.585287455011201,-361.1746717034671,-347.58938424845593
+19,caskinner,2024 W10 trade with jzeigboi,Cooper Kupp,WR,D'Andre Swift,RB,-152.80936698325164,-199.00653531822772,-351.81590230147935
+49,Arvs,2025 W11 trade with jzeigboi,Michael Penix Jr.,QB,Zay Flowers,WR,-136.74445911154666,-222.3275710246664,-359.0720301362131
+12,joeburrowmvp,2024 W8 trade with ElatedBroncosFan,Zay Flowers,WR,Caleb Williams,QB,-130.95950444240194,-248.60733926138337,-379.56684370378525
+63,akondratieff,2026 W6 trade with ElatedBroncosFan,Puka Nacua,WR,Bhayshul Tuten,RB,-46.17421527777778,-547.9754613020635,-594.1496765798413
+9,SFOControl,2024 W8 trade with ElatedBroncosFan,Patrick Mahomes,QB,Drake Maye,QB,65.03278535110353,-732.3381563145956,-667.3053709634921
+24,Arvs,2024 W11 trade with ElatedBroncosFan,Caleb Williams,QB,Christian McCaffrey,RB,-598.0192217116014,-139.2793636473324,-737.2985853589339
+14,ngernenz,2024 W9 trade with joeburrowmvp,Alvin Kamara,RB,Ja'Marr Chase,WR,-406.69598857822774,-341.6341136456369,-748.3301022238645
